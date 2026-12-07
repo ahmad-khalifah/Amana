@@ -13,6 +13,7 @@ import { Badge } from "@/components/ui/badge";
 import { Card } from "@/components/ui/card";
 import { Skeleton } from "@/components/ui/feedback";
 import { FormMessage } from "@/components/forms/FormParts";
+import { displayRate } from "@/services/fx/quote";
 import { CopyButton } from "@/components/wallet/CopyButton";
 
 /** Transaction details (spec 4.8): reference, type, amount, currency, date and time, status, description. The URL segment is only known at request time, so the whole page (shell included) streams. */
@@ -42,7 +43,7 @@ async function Content({
 }) {
   setRequestLocale((await params).locale as AppLocale);
   const { id } = await params;
-  const { added } = await searchParams;
+  const { added, exchanged } = await searchParams;
   await requireCompletedViewer();
   const tx = await getTransaction(id);
   if (!tx) notFound();
@@ -62,6 +63,7 @@ async function Content({
       <PageHeader title={t("detail.title")} />
       <div className="flex max-w-2xl flex-col gap-6 px-5 pb-10 md:px-8">
         {added === "1" ? <FormMessage tone="info">{t("detail.added")}</FormMessage> : null}
+        {exchanged === "1" ? <FormMessage tone="info">{t("detail.exchanged")}</FormMessage> : null}
 
         <Card className="flex flex-col items-center gap-3 py-8 text-center">
           <p className="text-base text-muted-foreground">{description}</p>
@@ -105,7 +107,7 @@ async function Content({
                 </Row>
                 <Row label={t("detail.rate")}>
                   <bdi dir="ltr" className="tabular">
-                    1 {p.from} = {p.rate} {p.to}
+                    1 {p.from} = {displayRate(p.rate ?? "")} {p.to}
                   </bdi>
                 </Row>
               </>

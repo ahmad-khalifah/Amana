@@ -1,0 +1,38 @@
+{
+  "title": "Pàṣípààrọ̀",
+  "note": "Pàṣípààrọ̀ ń lo ìdíyelé àdánwò àfarawé. Kò sí owó gidi tó ń yí padà.",
+  "from": "O ń fi ránṣẹ́",
+  "to": "O ń gbà",
+  "fromWallet": "Láti àpamọ́wọ́ náírà rẹ",
+  "toWallet": "Sí àpamọ́wọ́ riyal rẹ",
+  "available": "Tó wà: <amount></amount>",
+  "amount": "Iye ní náírà",
+  "hint": "A máa fi owó iṣẹ́ kún un. Títí dé ₦5,000,000.00 fún pàṣípààrọ̀ kọ̀ọ̀kan.",
+  "preview": "Ìṣirò ni pẹ̀lú ìdíyelé àdánwò ti òní. Ìgbésẹ̀ tó kàn yóò di ìdíyelé mú fún ìgbà díẹ̀.",
+  "rate": "Ìdíyelé àdánwò",
+  "fee": "Owó iṣẹ́",
+  "total": "Àpapọ̀ tí a ó yọ nínú náírà",
+  "receive": "Riyal tí o ó gbà",
+  "getQuote": "Ṣàyẹ̀wò pàṣípààrọ̀",
+  "review": {
+    "title": "Ṣàyẹ̀wò pàṣípààrọ̀",
+    "heldFor": "A di ìdíyelé mú fún {time}",
+    "expired": "Ìdíyelé yìí ti parí. Ìdíyelé lè yí padà, nítorí náà gba tuntun.",
+    "newQuote": "Gba ìdíyelé tuntun",
+    "confirm": "Jẹ́rìí pàṣípààrọ̀",
+    "note": "Pàṣípààrọ̀ àdánwò ni ní ìdíyelé àfarawé. Kò sí owó gidi tó ń yí padà.",
+    "balanceAfter": "Owó náírà lẹ́yìn rẹ̀"
+  },
+  "errors": {
+    "generic": "Ìṣòro kan wáyé. A kò pààrọ̀ nǹkan kan. Jọ̀ọ́ gbìyànjú lẹ́ẹ̀kan sí i.",
+    "amountInvalid": "Tẹ iye tó ju òdo lọ, fún àpẹẹrẹ 50,000",
+    "tooManyDecimals": "Iye náírà kò lè ní ju ibi méjì lẹ́yìn àmì ìdá lọ",
+    "amountTooSmall": "Iye yìí kéré jù fún pàṣípààrọ̀.",
+    "insufficient": "Náírà rẹ kò tó fún pàṣípààrọ̀ yìí àti owó iṣẹ́ rẹ̀.",
+    "limit": "Èyí ju òpin àdánwò rẹ lọ. Gbìyànjú iye tó kéré sí i.",
+    "rateUnavailable": "Pàṣípààrọ̀ kò sí lọ́wọ́lọ́wọ́. Jọ̀ọ́ gbìyànjú nígbà míì.",
+    "expired": "Ìdíyelé parí kí o tó jẹ́rìí. A kò pààrọ̀ nǹkan kan. Gba ìdíyelé tuntun.",
+    "used": "A ti lo ìdíyelé yìí tẹ́lẹ̀.",
+    "rateLimited": "Ìbéèrè ti pọ̀ jù. Dúró fún ìṣẹ́jú kan kí o tún gbìyànjú."
+  }
+}

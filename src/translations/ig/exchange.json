@@ -1,0 +1,38 @@
+{
+  "title": "Mgbanwe",
+  "note": "Mgbanwe na-eji ọnụego ule e mere atụ. Ọ dịghị ezigbo ego na-agagharị.",
+  "from": "Ị na-eziga",
+  "to": "Ị na-anata",
+  "fromWallet": "Site n'akpa ego naira gị",
+  "toWallet": "Gaa n'akpa ego riyal gị",
+  "available": "Dị: <amount></amount>",
+  "amount": "Ego na naira",
+  "hint": "A na-agbakwunye ụgwọ ọrụ. Ruo ₦5,000,000.00 n'otu mgbanwe.",
+  "preview": "Atụmatụ site na ọnụego ule nke taa. Nzọụkwụ ọzọ ga-ejide ọnụego ahụ obere oge.",
+  "rate": "Ọnụego ule",
+  "fee": "Ụgwọ ọrụ",
+  "total": "Ngụkọta a ga-ewepụ na naira",
+  "receive": "Riyal ị ga-anata",
+  "getQuote": "Lelee mgbanwe",
+  "review": {
+    "title": "Lelee mgbanwe",
+    "heldFor": "E jidere ọnụego ahụ maka {time}",
+    "expired": "Ọnụego a agwụla. Ọnụego nwere ike ịgbanwe, ya mere nweta nke ọhụrụ.",
+    "newQuote": "Nweta ọnụego ọhụrụ",
+    "confirm": "Kwado mgbanwe",
+    "note": "Mgbanwe ule na ọnụego e mere atụ. Ọ dịghị ezigbo ego na-agagharị.",
+    "balanceAfter": "Ego naira mgbe nke a gasịrị"
+  },
+  "errors": {
+    "generic": "Ihe adịghị mma mere. Agbanweghị ihe ọ bụla. Biko nwaa ọzọ.",
+    "amountInvalid": "Tinye ego karịrị efu, dịka 50,000",
+    "tooManyDecimals": "Ego naira nwere ike inwe naanị ebe ntụpọ 2",
+    "amountTooSmall": "Ego a pere mpe maka mgbanwe.",
+    "insufficient": "Naira gị ezughị maka mgbanwe a na ụgwọ ọrụ ya.",
+    "limit": "Nke a karịrị oke ule gị. Nwaa obere ego.",
+    "rateUnavailable": "Mgbanwe adịghị ugbu a. Biko nwaa ọzọ ma emechaa.",
+    "expired": "Ọnụego ahụ gwụrụ tupu i kwado. Agbanweghị ihe ọ bụla. Nweta ọnụego ọhụrụ.",
+    "used": "E jirila ọnụego a mee ihe.",
+    "rateLimited": "Arịrịọ adịla ọtụtụ. Chere otu nkeji wee nwaa ọzọ."
+  }
+}

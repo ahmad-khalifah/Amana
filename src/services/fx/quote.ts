@@ -64,3 +64,9 @@ export function computeQuote(input: QuoteInput): QuoteAmounts {
 
   return { feeMinor, totalDebitMinor: sourceMinor + feeMinor, destinationMinor };
 }
+
+/** "0.002500000000" -> "0.0025" for display. Leaves the value exact; only trailing zeros go. */
+export function displayRate(rate: string): string {
+  const s = rate.trim();
+  return s.includes(".") ? s.replace(/\.?0+$/, "") : s;
+}
