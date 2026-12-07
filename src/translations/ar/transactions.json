@@ -1,0 +1,13 @@
+{
+  "status": {
+    "pending": "قيد المعالجة",
+    "successful": "ناجحة",
+    "failed": "لم تنجح",
+    "reversed": "تم عكسها"
+  },
+  "description": {
+    "demoDeposit": "تمويل تجريبي ({currency})",
+    "exchange": "تحويل من {from} إلى {to}",
+    "reversal": "عكس العملية {original_reference}"
+  }
+}

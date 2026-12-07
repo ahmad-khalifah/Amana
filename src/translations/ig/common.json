@@ -1,0 +1,25 @@
+{
+  "app": {
+    "name": "Amana"
+  },
+  "demo": {
+    "banner": "Ngosi — ọ bụghị ezigbo ego",
+    "detail": "Ego, kaadị na nyocha njirimara dị n'ngwa a bụ ihe e mere maka ngosi."
+  },
+  "errors": {
+    "generic": "Ihe adịghị mma mere. Biko nwaa ọzọ.",
+    "reference": "Nọmba ntụaka: {code}"
+  },
+  "language": {
+    "label": "Asụsụ",
+    "en": "Bekee",
+    "ha": "Hausa",
+    "yo": "Yoruba",
+    "ig": "Igbo",
+    "ar": "Arabik"
+  },
+  "home": {
+    "title": "Amana",
+    "foundation": "Ntọala echekwara adịla. Ihuenyo ndị ahịa ga-abịa n'usoro ndị na-esote."
+  }
+}

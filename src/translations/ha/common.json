@@ -1,0 +1,25 @@
+{
+  "app": {
+    "name": "Amana"
+  },
+  "demo": {
+    "banner": "Gwaji — ba kuɗi na gaske ba",
+    "detail": "Ma'auni, katuna da tantance shaidar da ke wannan manhaja kwaikwayo ne don nuni."
+  },
+  "errors": {
+    "generic": "An sami matsala. Da fatan za a sake gwadawa.",
+    "reference": "Lambar shaida: {code}"
+  },
+  "language": {
+    "label": "Harshe",
+    "en": "Turanci",
+    "ha": "Hausa",
+    "yo": "Yarbanci",
+    "ig": "Igbo",
+    "ar": "Larabci"
+  },
+  "home": {
+    "title": "Amana",
+    "foundation": "An kafa tushe mai tsaro. Shafukan abokan ciniki za su zo a matakai na gaba."
+  }
+}

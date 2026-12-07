@@ -1,0 +1,13 @@
+{
+  "status": {
+    "pending": "Pending",
+    "successful": "Successful",
+    "failed": "Failed",
+    "reversed": "Reversed"
+  },
+  "description": {
+    "demoDeposit": "Demo funding ({currency})",
+    "exchange": "Exchange {from} to {to}",
+    "reversal": "Reversal of {original_reference}"
+  }
+}

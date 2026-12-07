@@ -1,0 +1,25 @@
+{
+  "app": {
+    "name": "Amana"
+  },
+  "demo": {
+    "banner": "Àdánwò — kì í ṣe owó gidi",
+    "detail": "Àwọn iye owó, káàdì àti àyẹ̀wò ìdánimọ̀ inú ohun èlò yìí jẹ́ àfarawé fún àfihàn."
+  },
+  "errors": {
+    "generic": "Ohun kan ṣẹlẹ̀. Jọ̀wọ́ gbìyànjú lẹ́ẹ̀kan sí i.",
+    "reference": "Nọ́ńbà ìtọ́kasí: {code}"
+  },
+  "language": {
+    "label": "Èdè",
+    "en": "Gẹ̀ẹ́sì",
+    "ha": "Hausa",
+    "yo": "Yorùbá",
+    "ig": "Igbo",
+    "ar": "Lárúbáwá"
+  },
+  "home": {
+    "title": "Amana",
+    "foundation": "Ìpìlẹ̀ tó ní ààbò ti wà ní ipò. Àwọn ojú-ìwé oníbàárà ń bọ̀ ní àwọn ìpele tó kàn."
+  }
+}

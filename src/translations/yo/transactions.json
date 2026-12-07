@@ -1,0 +1,13 @@
+{
+  "status": {
+    "pending": "Ó ń dúró",
+    "successful": "Ó yọrí sí rere",
+    "failed": "Kò yọrí",
+    "reversed": "A ti dá a padà"
+  },
+  "description": {
+    "demoDeposit": "Owó àdánwò ({currency})",
+    "exchange": "Pàṣípààrọ̀ {from} sí {to}",
+    "reversal": "Ìdápadà {original_reference}"
+  }
+}

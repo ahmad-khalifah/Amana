@@ -1,0 +1,13 @@
+{
+  "status": {
+    "pending": "Na-echere",
+    "successful": "Ọ gara nke ọma",
+    "failed": "Ọ gaghị",
+    "reversed": "Eweghachiri ya"
+  },
+  "description": {
+    "demoDeposit": "Ego ngosi ({currency})",
+    "exchange": "Mgbanwe {from} gaa na {to}",
+    "reversal": "Nweghachi {original_reference}"
+  }
+}
