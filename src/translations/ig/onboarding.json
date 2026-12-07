@@ -1,0 +1,52 @@
+{
+  "progress": "Nzọụkwụ {current} n'ime {total}",
+  "personal": {
+    "title": "Banyere gị",
+    "body": "Anyị na-eji nkọwa ndị a edozi akpa ego gị.",
+    "fullName": "Aha zuru ezu, dịka ọ dị na kaadị njirimara gị",
+    "dialCode": "Koodu mba",
+    "phone": "Nọmba ekwentị",
+    "phoneHint": "Maka nchekwa akaụntụ. Anaghị ezipu ozi ederede na ngosi.",
+    "country": "Mba ị bi",
+    "submit": "Gaa n'ihu"
+  },
+  "countries": {
+    "NG": "Naịjirịa",
+    "SA": "Saudi Arabia",
+    "GH": "Ghana",
+    "KE": "Kenya",
+    "AE": "United Arab Emirates"
+  },
+  "identity": {
+    "title": "Kwado njirimara gị",
+    "body": "N'ezigbo ọrụ, onye na-enye nyocha njirimara nwere ikike ga-enyocha BVN ma ọ bụ NIN gị tupu ị nwee ike ịkwaga ego.",
+    "demoNotice": "Nke a bụ ngosi. Anaghị anakọta ma ọ bụ ezipu nkọwa njirimara, nyocha ahụ bụkwa ihe nlereanya.",
+    "submit": "Mee nyocha nlereanya"
+  },
+  "terms": {
+    "title": "Usoro na nzuzo",
+    "intro": "Tupu ị malite, biko gụọ ma kwenye:",
+    "point1": "Amana nọ n'ọnọdụ ngosi. Ego, kaadị na ọnụego mgbanwe bụ ihe nlereanya ma enweghị uru ego.",
+    "point2": "Anyị na-echekwa aha gị, email, nọmba ekwentị na ihe ị na-eme na ngwa iji jikwaa akaụntụ gị, anyị na-echekwakwa ha n'okpuru iwu nchekwa data Naịjirịa.",
+    "point3": "Ị nwere ike ịgwa anyị ka anyị mechie akaụntụ gị ma wepụ nkọwa gị n'oge ọ bụla.",
+    "agree": "Agụọla m ma kwenye na Usoro Ojiji na Ọkwa Nzuzo (ụdị {version}).",
+    "submit": "Kwenye ma mepee akpa ego m"
+  },
+  "done": {
+    "title": "Ihe niile adịla njikere",
+    "body": "Akpa ego Naira na Riyal gị emepeela. Anyị tinyere ₦500,000.00 ego ngosi ka ị nwalee ihe.",
+    "demoNote": "Ego ngosi naanị. Enweghị ike iwepụ ya ma ọ bụ mefuo ya na mpụga ngwa a.",
+    "cta": "Gaa n'akpa ego m"
+  },
+  "errors": {
+    "nameRequired": "Tinye aha gị zuru ezu.",
+    "nameTooLong": "Ejila karịa mkpụrụedemede 200.",
+    "phoneRequired": "Tinye nọmba ekwentị gị.",
+    "phoneInvalid": "Tinye nọmba ekwentị ziri ezi, dịka 0801 234 5678.",
+    "countryRequired": "Họrọ mba.",
+    "mustAgree": "Kpaa igbe ahụ iji kwenye na usoro ahụ.",
+    "termsChanged": "E melitere usoro ahụ ugbu a. Biko gụọ ha ọzọ.",
+    "outOfOrder": "Biko buru ụzọ mechaa nzọụkwụ gara aga.",
+    "generic": "Ihe adịghị mma mere. Biko nwaa ọzọ."
+  }
+}

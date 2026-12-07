@@ -1,0 +1,52 @@
+{
+  "progress": "Ìgbésẹ̀ {current} nínú {total}",
+  "personal": {
+    "title": "Nípa rẹ",
+    "body": "A ń lo àwọn àlàyé wọ̀nyí láti ṣètò àpò owó rẹ.",
+    "fullName": "Orúkọ kíkún, bí ó ṣe wà lórí ìwé ìdánimọ̀ rẹ",
+    "dialCode": "Kóòdù orílẹ̀-èdè",
+    "phone": "Nọ́ńbà fóònù",
+    "phoneHint": "Fún ààbò àkáǹtì. A kì í fi ọ̀rọ̀ ránṣẹ́ nínú àdánwò.",
+    "country": "Orílẹ̀-èdè tí o ń gbé",
+    "submit": "Tẹ̀síwájú"
+  },
+  "countries": {
+    "NG": "Nàìjíríà",
+    "SA": "Saudi Arabia",
+    "GH": "Gánà",
+    "KE": "Kẹ́ńyà",
+    "AE": "United Arab Emirates"
+  },
+  "identity": {
+    "title": "Jẹ́rìí ìdánimọ̀ rẹ",
+    "body": "Nínú iṣẹ́ gidi, olùpèsè ìdánimọ̀ tí ó ní ìwé àṣẹ yóò ṣàyẹ̀wò BVN tàbí NIN rẹ kí o tó lè gbé owó.",
+    "demoNotice": "Àdánwò ni èyí. A kò gba tàbí fi àlàyé ìdánimọ̀ ránṣẹ́, àyẹ̀wò náà sì jẹ́ àfarawé.",
+    "submit": "Ṣe àyẹ̀wò àfarawé"
+  },
+  "terms": {
+    "title": "Àwọn òfin àti àṣírí",
+    "intro": "Kí o tó bẹ̀rẹ̀, jọ̀wọ́ ka kí o sì gbà:",
+    "point1": "Amana wà ní ipò àdánwò. Iye owó, káàdì àti iye pàṣípààrọ̀ jẹ́ àfarawé, wọn kò sì ní iye owó gidi.",
+    "point2": "A ń tọ́jú orúkọ rẹ, ímeèlì, nọ́ńbà fóònù àti ìṣe rẹ nínú ohun èlò láti ṣiṣẹ́ àkáǹtì rẹ, a sì ń dáàbò bò wọ́n lábẹ́ òfin ìdáàbòbò dátà Nàìjíríà.",
+    "point3": "O lè ní kí a pa àkáǹtì rẹ dé kí a sì yọ àlàyé rẹ kúrò nígbàkúùgbà.",
+    "agree": "Mo ti kà mo sì gbà Àwọn Òfin Ìlò àti Àkíyèsí Àṣírí (ẹ̀dà {version}).",
+    "submit": "Gbà kí o sì ṣí àpò owó mi"
+  },
+  "done": {
+    "title": "Gbogbo rẹ̀ ti ṣetán",
+    "body": "Àpò owó Naira àti Riyal rẹ ti ṣí. A fi ₦500,000.00 owó àdánwò kún un kí o lè gbìyànjú nǹkan wò.",
+    "demoNote": "Owó àdánwò nìkan ni. A kò lè yọ ọ́ tàbí ná an ní òde ohun èlò yìí.",
+    "cta": "Lọ sí àpò owó mi"
+  },
+  "errors": {
+    "nameRequired": "Tẹ orúkọ kíkún rẹ.",
+    "nameTooLong": "Má ṣe ju lẹ́tà 200 lọ.",
+    "phoneRequired": "Tẹ nọ́ńbà fóònù rẹ.",
+    "phoneInvalid": "Tẹ nọ́ńbà fóònù tó tọ́, fún àpẹẹrẹ 0801 234 5678.",
+    "countryRequired": "Yan orílẹ̀-èdè kan.",
+    "mustAgree": "Fi àmì sí àpótí náà láti gba àwọn òfin.",
+    "termsChanged": "A ṣẹ̀ṣẹ̀ ṣàtúnṣe àwọn òfin. Jọ̀wọ́ tún wọn kà.",
+    "outOfOrder": "Jọ̀wọ́ kọ́kọ́ parí ìgbésẹ̀ tó ṣáájú.",
+    "generic": "Ohun kan ṣẹlẹ̀. Jọ̀wọ́ gbìyànjú lẹ́ẹ̀kan sí i."
+  }
+}

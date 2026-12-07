@@ -42,5 +42,21 @@
     "showToast": "Fi ìfitónilétí hàn",
     "openDialog": "Ṣí àpótí ìbánisọ̀rọ̀",
     "states": "Ipò òfo, gbígbé wọlé àti àṣìṣe"
+  },
+  "home": {
+    "greeting": "Ẹ n lẹ, {name}",
+    "wallets": "Àpò owó rẹ",
+    "ngnWallet": "Àpò Naira",
+    "sarWallet": "Àpò Riyal"
+  },
+  "comingSoon": {
+    "title": "Ń bọ̀ ní ìpele tó kàn",
+    "body": "Ojú-ìwé yìí jẹ́ apá kan iṣẹ́ àpò owó àti ìwé àkọsílẹ̀ tó ń bọ̀."
+  },
+  "profile": {
+    "title": "Profáìlì",
+    "email": "Ímeèlì",
+    "phone": "Fóònù",
+    "language": "Èdè"
   }
 }

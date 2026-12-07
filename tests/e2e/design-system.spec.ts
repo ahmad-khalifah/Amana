@@ -9,7 +9,7 @@ const languages = [
 for (const lang of languages) {
   test.describe(`design system in ${lang.code}`, () => {
     test.beforeEach(async ({ context }) => {
-      await context.addCookies([{ name: "NEXT_LOCALE", value: lang.code, url: "http://localhost:3100" }]);
+      await context.addCookies([{ name: "NEXT_LOCALE", value: lang.code, url: `${test.info().project.use.baseURL}` }]);
     });
 
     test("renders in the right language and direction with the demo banner", async ({ page }) => {

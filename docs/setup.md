@@ -39,25 +39,30 @@ Do these steps yourself; they need your accounts.
 
 1. Pause `connectly-staging` in the Connectly organisation (Project settings → Pause).
 2. Create the **Amana** organisation, then a project named `amana-staging` in the region agreed with counsel.
-3. Authentication → Providers → Email: enable "Confirm email". Authentication → MFA: enable TOTP.
-4. Set the Site URL to the staging domain once it exists.
-5. Link and push **after the migration files are approved**:
+3. Authentication → Providers → Email: enable "Confirm email"; minimum password length 10 with
+   lower, upper and digits. Authentication → MFA: enable TOTP.
+4. Authentication → URL Configuration: Site URL = the staging domain; add it to Redirect URLs.
+5. Authentication → Email Templates: paste `supabase/templates/confirmation.html` into "Confirm signup"
+   and `supabase/templates/recovery.html` into "Reset password" (they use `token_hash` links, ADR-0011).
+   For real delivery, set up custom SMTP (Supabase's built-in sender is rate-limited).
+6. Link and push **after the migration files are approved**:
    ```bash
    npx supabase login
    npx supabase link --project-ref <amana-staging ref>
    npx supabase db push            # applies supabase/migrations only, never seed.sql
    ```
-6. Create the first super admin: sign up normally, confirm the email, then in the SQL editor
+7. Create the first super admin: sign up normally, confirm the email, then in the SQL editor
    `insert into public.user_roles (user_id, role) values ('<their profile id>', 'super_admin');`
    Every later role change goes through `public.grant_role()`, which is audited.
-7. Set the demo rate and fee through the admin functions (or once in the SQL editor for the first value).
+8. Set the demo rate and fee through the admin functions (or once in the SQL editor for the first value).
 
 ## 3. Vercel
 
 1. Import the GitHub repository; framework preset Next.js.
 2. Environment variables per environment (Preview and Production separately):
    `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`, `SUPABASE_SECRET_KEY`
-   (mark Sensitive), `NEXT_PUBLIC_APP_ENV=staging` or `preview`, `APP_MODE=demo`.
+   (mark Sensitive), `NEXT_PUBLIC_APP_ENV=staging` or `preview`, `APP_MODE=demo`, and
+   `NEXT_PUBLIC_SITE_URL` (the public origin used in email links).
 3. Set the function region to match the Supabase region.
 4. Add Vercel Firewall rate-limit rules for `/api/*` money endpoints when they exist (Phase 4).
 

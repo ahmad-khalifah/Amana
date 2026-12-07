@@ -1,0 +1,52 @@
+{
+  "progress": "Mataki na {current} cikin {total}",
+  "personal": {
+    "title": "Game da kai",
+    "body": "Muna amfani da waɗannan bayanai don shirya walat ɗinka.",
+    "fullName": "Cikakken suna, kamar yadda yake a katin shaida",
+    "dialCode": "Lambar ƙasa",
+    "phone": "Lambar waya",
+    "phoneHint": "Don tsaron asusu. Ba a aika saƙon tes a cikin gwajin.",
+    "country": "Ƙasar da kake zaune",
+    "submit": "Ci gaba"
+  },
+  "countries": {
+    "NG": "Najeriya",
+    "SA": "Saudiyya",
+    "GH": "Ghana",
+    "KE": "Kenya",
+    "AE": "Haɗaɗɗiyar Daular Larabawa"
+  },
+  "identity": {
+    "title": "Tabbatar da shaidarka",
+    "body": "A cikin ainihin sabis, mai bayar da tantancewa mai lasisi zai duba BVN ko NIN ɗinka kafin ka iya motsa kuɗi.",
+    "demoNotice": "Wannan gwaji ne. Ba a karɓa ko aika bayanan shaida ba, kuma tantancewar kwaikwayo ce.",
+    "submit": "Yi tantancewar kwaikwayo"
+  },
+  "terms": {
+    "title": "Sharuɗɗa da sirri",
+    "intro": "Kafin ka fara, da fatan ka karanta ka amince da:",
+    "point1": "Amana tana cikin yanayin gwaji. Ma'auni, katuna da farashin canji kwaikwayo ne kuma ba su da darajar kuɗi.",
+    "point2": "Muna adana sunanka, imel, lambar waya da ayyukan manhaja don gudanar da asusunka, kuma muna kare su ƙarƙashin dokar kare bayanai ta Najeriya.",
+    "point3": "Kana iya neman mu rufe asusunka mu cire bayanan ka a kowane lokaci.",
+    "agree": "Na karanta kuma na amince da Sharuɗɗan Amfani da Sanarwar Sirri (sigar {version}).",
+    "submit": "Amince ka buɗe walat ɗina"
+  },
+  "done": {
+    "title": "Komai ya shirya",
+    "body": "Walat ɗinka na Naira da Riyal sun buɗe. Mun ƙara ₦500,000.00 na kuɗin gwaji don ka gwada abubuwa.",
+    "demoNote": "Kuɗin gwaji ne kawai. Ba za a iya cire su ko kashe su a wajen wannan manhaja ba.",
+    "cta": "Je zuwa walat ɗina"
+  },
+  "errors": {
+    "nameRequired": "Shigar da cikakken sunanka.",
+    "nameTooLong": "Kada ya wuce haruffa 200.",
+    "phoneRequired": "Shigar da lambar wayarka.",
+    "phoneInvalid": "Shigar da ingantacciyar lambar waya, misali 0801 234 5678.",
+    "countryRequired": "Zaɓi ƙasa.",
+    "mustAgree": "Danna akwatin don amincewa da sharuɗɗan.",
+    "termsChanged": "An sabunta sharuɗɗan yanzu. Da fatan ka sake karanta su.",
+    "outOfOrder": "Da fatan ka gama matakin da ya gabata tukuna.",
+    "generic": "An sami matsala. Da fatan za a sake gwadawa."
+  }
+}

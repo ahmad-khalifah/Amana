@@ -42,5 +42,21 @@
     "showToast": "Gosi ọkwa",
     "openDialog": "Mepee igbe mkparịta ụka",
     "states": "Ọnọdụ efu, ibudata na njehie"
+  },
+  "home": {
+    "greeting": "Ndewo, {name}",
+    "wallets": "Akpa ego gị",
+    "ngnWallet": "Akpa Naira",
+    "sarWallet": "Akpa Riyal"
+  },
+  "comingSoon": {
+    "title": "Na-abịa n'usoro na-esote",
+    "body": "Ihuenyo a bụ akụkụ nke ọrụ akpa ego na akwụkwọ ndekọ na-abịa."
+  },
+  "profile": {
+    "title": "Profaịlụ",
+    "email": "Email",
+    "phone": "Ekwentị",
+    "language": "Asụsụ"
   }
 }

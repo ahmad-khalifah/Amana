@@ -2,7 +2,7 @@
 
 Cross-border money for African travellers, starting with Nigerians travelling to Saudi Arabia.
 
-**Status: Phase 2 (design system), demo mode only.** Nothing in this repository moves real money.
+**Status: Phase 3 (accounts and onboarding), demo mode only.** Nothing in this repository moves real money.
 Balances, exchange rates, cards and identity checks are simulated and labelled as such.
 
 ## What Phase 1 contains

@@ -1,0 +1,52 @@
+{
+  "progress": "Step {current} of {total}",
+  "personal": {
+    "title": "About you",
+    "body": "We use these details to set up your wallets.",
+    "fullName": "Full name, as on your ID",
+    "dialCode": "Country code",
+    "phone": "Phone number",
+    "phoneHint": "For account security. No text messages are sent in the demo.",
+    "country": "Country where you live",
+    "submit": "Continue"
+  },
+  "countries": {
+    "NG": "Nigeria",
+    "SA": "Saudi Arabia",
+    "GH": "Ghana",
+    "KE": "Kenya",
+    "AE": "United Arab Emirates"
+  },
+  "identity": {
+    "title": "Verify your identity",
+    "body": "In the live service, a licensed identity provider will check your BVN or NIN before you can move money.",
+    "demoNotice": "This is a demonstration. No identity details are collected or sent, and the check is simulated.",
+    "submit": "Run the simulated check"
+  },
+  "terms": {
+    "title": "Terms and privacy",
+    "intro": "Before you start, please read and accept:",
+    "point1": "Amana is in demonstration mode. Balances, cards and exchange rates are simulated and have no cash value.",
+    "point2": "We store your name, email, phone number and app activity to run your account, and protect them under Nigerian data protection law.",
+    "point3": "You can ask us to close your account and remove your personal details at any time.",
+    "agree": "I have read and agree to the Terms of Use and Privacy Notice (version {version}).",
+    "submit": "Accept and open my wallets"
+  },
+  "done": {
+    "title": "You are all set",
+    "body": "Your naira and riyal wallets are open. We added ₦500,000.00 of demo money so you can try things out.",
+    "demoNote": "Demo money only. It cannot be withdrawn or spent outside this app.",
+    "cta": "Go to my wallets"
+  },
+  "errors": {
+    "nameRequired": "Enter your full name.",
+    "nameTooLong": "Use 200 characters or fewer.",
+    "phoneRequired": "Enter your phone number.",
+    "phoneInvalid": "Enter a valid phone number, for example 0801 234 5678.",
+    "countryRequired": "Choose a country.",
+    "mustAgree": "Tick the box to accept the terms.",
+    "termsChanged": "The terms were just updated. Please read them again.",
+    "outOfOrder": "Please finish the previous step first.",
+    "generic": "Something went wrong. Please try again."
+  }
+}
