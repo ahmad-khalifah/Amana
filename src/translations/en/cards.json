@@ -1,0 +1,94 @@
+{
+  "title": "Cards",
+  "demoLabel": "Demo",
+  "notPayment": "Fictional demo card. It cannot be used to pay anywhere, and no card has been issued.",
+  "types": {
+    "virtual": "Virtual card",
+    "physical": "Physical card"
+  },
+  "typeHint": {
+    "virtual": "For online bookings and payments. Ready at once.",
+    "physical": "For shops, hotels and restaurants. Delivered to you."
+  },
+  "status": {
+    "requested": "Requested",
+    "in_production": "In production",
+    "dispatched": "On its way",
+    "delivered": "Delivered",
+    "active": "Active",
+    "frozen": "Frozen",
+    "cancelled": "Cancelled"
+  },
+  "masked": "Card ending {last4}",
+  "expiry": "Expiry",
+  "expiryPlaceholder": "Shown when a real card is issued",
+  "spendsFrom": "Spends from your riyal wallet",
+  "emptyTitle": "No cards yet",
+  "emptyBody": "Get a demo card to see how Amana cards will work. No real card is issued.",
+  "getVirtual": "Get a virtual card",
+  "orderPhysical": "Order a physical card",
+  "freeze": "Freeze card",
+  "unfreeze": "Unfreeze card",
+  "frozenNote": "This card is frozen. Payments are declined until you unfreeze it.",
+  "overview": {
+    "manage": "Manage cards",
+    "get": "Get a demo card"
+  },
+  "delivery": {
+    "title": "Delivery",
+    "address": "Delivering to {city}, {country}",
+    "next": "Demo: move to the next step",
+    "activate": "Activate card",
+    "demoNote": "Delivery is simulated. A real card would update as the delivery partner reports progress."
+  },
+  "pay": {
+    "title": "Try a demo payment",
+    "note": "Simulated payment from your riyal wallet. No real merchant is paid.",
+    "merchant": "Where",
+    "amount": "Amount in riyal",
+    "submit": "Pay with demo card"
+  },
+  "merchants": {
+    "hotel": "Hotel, Makkah",
+    "restaurant": "Restaurant, Madinah",
+    "groceries": "Groceries, Jeddah",
+    "transport": "Transport, Makkah",
+    "pharmacy": "Pharmacy, Madinah"
+  },
+  "history": "Card transactions",
+  "historyEmpty": "No card payments yet",
+  "physical": {
+    "title": "Order a physical card",
+    "body": "We simulate production and delivery. No card is actually made or sent.",
+    "line1": "Address",
+    "line2": "Address line 2 (optional)",
+    "city": "City",
+    "state": "State or region (optional)",
+    "country": "Country",
+    "countries": {
+      "NG": "Nigeria",
+      "SA": "Saudi Arabia"
+    },
+    "submit": "Order demo card"
+  },
+  "done": {
+    "virtual": "Your virtual demo card is ready.",
+    "physical": "Card ordered. Follow its simulated delivery below."
+  },
+  "errors": {
+    "generic": "Something went wrong. Nothing changed. Please try again.",
+    "cardExists": "You already have this type of card.",
+    "addressRequired": "Enter an address, a city and a country.",
+    "notFound": "We couldn't find that card.",
+    "notActive": "This card isn't active.",
+    "frozen": "This card is frozen. Unfreeze it to pay.",
+    "notDelivered": "This card hasn't been delivered yet.",
+    "deliveryComplete": "Delivery is already complete.",
+    "invalidMerchant": "Choose where you're paying.",
+    "amountInvalid": "Enter an amount greater than zero, for example 50",
+    "tooManyDecimals": "Riyal amounts can have at most 2 decimal places",
+    "insufficient": "Not enough riyal. Exchange some naira first.",
+    "limit": "This is above your demo limit.",
+    "rateLimited": "Too many requests. Wait a minute and try again."
+  }
+}

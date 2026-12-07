@@ -16,11 +16,23 @@ const ICONS: Record<TransactionType, typeof ArrowDownLeft> = {
   reversal: Undo2,
 };
 
+type Translate = { (key: string, values?: Record<string, string>): string; has(key: string): boolean };
+
+/** Stored values that are themselves keys (a demo merchant) become words in the reader's language. */
+export function localiseParams(t: Translate, params: Record<string, string>): Record<string, string> {
+  const out = { ...params };
+  if (out.merchant) out.merchant = t.has(`cards.merchants.${out.merchant}`) ? t(`cards.merchants.${out.merchant}`) : out.merchant;
+  return out;
+}
+
 /** Translated description from the key and values stored with the journal (never English from the DB). */
+export function describeTransaction(t: Translate, tx: Pick<TransactionView, "descriptionKey" | "descriptionParams" | "type">) {
+  return t.has(tx.descriptionKey) ? t(tx.descriptionKey, localiseParams(t, tx.descriptionParams)) : t(`transactions.types.${tx.type}`);
+}
+
 export function useTransactionDescription() {
-  const t = useTranslations();
-  return (tx: Pick<TransactionView, "descriptionKey" | "descriptionParams" | "type">) =>
-    t.has(tx.descriptionKey) ? t(tx.descriptionKey, tx.descriptionParams) : t(`transactions.types.${tx.type}`);
+  const t = useTranslations() as unknown as Translate;
+  return (tx: Pick<TransactionView, "descriptionKey" | "descriptionParams" | "type">) => describeTransaction(t, tx);
 }
 
 /** One line of history. Shows the net effect on the wallet being viewed (or each wallet touched). */

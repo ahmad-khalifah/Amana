@@ -8,7 +8,8 @@
   "description": {
     "demoDeposit": "تمويل تجريبي ({currency})",
     "exchange": "تحويل من {from} إلى {to}",
-    "reversal": "عكس العملية {original_reference}"
+    "reversal": "عكس العملية {original_reference}",
+    "cardPayment": "دفع بالبطاقة، {merchant}"
   },
   "types": {
     "deposit": "إيداع",
@@ -47,6 +48,8 @@
     "date": "التاريخ والوقت",
     "status": "الحالة",
     "demoNote": "معاملة تجريبية. لم تنتقل أموال حقيقية. اذكر المرجع عند التواصل مع الدعم.",
-    "exchanged": "اكتمل التحويل. تمت إضافة الريال إلى محفظتك."
+    "exchanged": "اكتمل التحويل. تمت إضافة الريال إلى محفظتك.",
+    "paid": "اكتملت الدفعة التجريبية بالبطاقة.",
+    "card": "البطاقة"
   }
 }

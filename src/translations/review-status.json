@@ -4,7 +4,8 @@
     "transactions",
     "onboarding",
     "wallet",
-    "exchange"
+    "exchange",
+    "cards"
   ],
   "status": {
     "en": {
@@ -15,7 +16,8 @@
       "onboarding": "source",
       "wallet": "source",
       "notifications": "source",
-      "exchange": "source"
+      "exchange": "source",
+      "cards": "source"
     },
     "ha": {
       "common": "draft",
@@ -25,7 +27,8 @@
       "onboarding": "draft",
       "wallet": "draft",
       "notifications": "draft",
-      "exchange": "draft"
+      "exchange": "draft",
+      "cards": "draft"
     },
     "yo": {
       "common": "draft",
@@ -35,7 +38,8 @@
       "onboarding": "draft",
       "wallet": "draft",
       "notifications": "draft",
-      "exchange": "draft"
+      "exchange": "draft",
+      "cards": "draft"
     },
     "ig": {
       "common": "draft",
@@ -45,7 +49,8 @@
       "onboarding": "draft",
       "wallet": "draft",
       "notifications": "draft",
-      "exchange": "draft"
+      "exchange": "draft",
+      "cards": "draft"
     },
     "ar": {
       "common": "draft",
@@ -55,7 +60,8 @@
       "onboarding": "draft",
       "wallet": "draft",
       "notifications": "draft",
-      "exchange": "draft"
+      "exchange": "draft",
+      "cards": "draft"
     }
   }
 }

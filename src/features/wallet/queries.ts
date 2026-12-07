@@ -44,6 +44,11 @@ type Row = {
   completed_at: string | null;
 };
 
+/** Maps rows from list_my_transactions, get_my_transaction and list_my_card_transactions. */
+export function toTransactionViews(rows: unknown): TransactionView[] {
+  return ((rows ?? []) as Row[]).map(toView);
+}
+
 function toView(r: Row): TransactionView {
   return {
     id: r.transaction_id,

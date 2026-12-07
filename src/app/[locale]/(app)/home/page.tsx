@@ -6,6 +6,9 @@ import type { AppLocale } from "@/lib/i18n/config";
 import { requireCompletedViewer } from "@/features/onboarding/state";
 import { getDemoRate, getWallets, listTransactions } from "@/features/wallet/queries";
 import { getUnreadCount } from "@/features/notifications/queries";
+import { listCards } from "@/features/cards/queries";
+import { CardFace } from "@/components/cards/CardFace";
+import { CardStatusBadge } from "@/components/cards/CardStatusBadge";
 import { estimateInBase } from "@/lib/money/convert";
 import { AppShell, PageHeader } from "@/components/layout/AppShell";
 import { MoneyAmount } from "@/components/brand/MoneyAmount";
@@ -29,12 +32,14 @@ export default function Home({ params }: PageProps<"/[locale]/home">) {
 
 async function Dashboard() {
   const viewer = await requireCompletedViewer();
-  const [wallets, recent, unread, rate] = await Promise.all([
+  const [wallets, recent, unread, rate, cards] = await Promise.all([
     getWallets(),
     listTransactions({ limit: 5 }),
     getUnreadCount(),
     getDemoRate("NGN", "SAR"),
+    listCards(),
   ]);
+  const tc = await getTranslations("cards");
   const t = await getTranslations("ui.home");
   const tn = await getTranslations("ui.nav");
   const ta = await getTranslations("ui.actions");
@@ -114,13 +119,30 @@ async function Dashboard() {
             </Card>
           </section>
           <section aria-labelledby="card-heading" className="flex flex-col gap-2">
-            <h2 id="card-heading" className="text-lg font-semibold">
-              {t("cardTitle")}
-            </h2>
-            <Card className="flex items-start gap-4">
-              <CreditCard aria-hidden className="mt-1 size-8 shrink-0 text-muted-foreground" />
-              <p className="text-base text-muted-foreground">{t("cardBody")}</p>
-            </Card>
+            <div className="flex items-center justify-between">
+              <h2 id="card-heading" className="text-lg font-semibold">
+                {t("cardTitle")}
+              </h2>
+              {cards.length ? (
+                <Link href="/cards" className="inline-flex min-h-11 items-center text-sm font-semibold text-interactive underline">
+                  {tc("overview.manage")}
+                </Link>
+              ) : null}
+            </div>
+            {cards.length ? (
+              <Link href={`/cards/${cards[0].id}`} className="flex flex-col gap-2" data-testid="card-overview">
+                <CardFace card={cards[0]} />
+                <CardStatusBadge status={cards[0].status} />
+              </Link>
+            ) : (
+              <Card className="flex flex-col items-start gap-3">
+                <CreditCard aria-hidden className="size-8 text-muted-foreground" />
+                <p className="text-base text-muted-foreground">{tc("emptyBody")}</p>
+                <Link href="/cards" className="inline-flex min-h-11 items-center font-semibold text-interactive underline">
+                  {tc("overview.get")}
+                </Link>
+              </Card>
+            )}
           </section>
         </div>
       </div>

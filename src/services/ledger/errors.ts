@@ -24,6 +24,16 @@ export const LEDGER_ERROR_CODES = [
   "not_reversible",
   "reason_required",
   "forbidden",
+  "card_exists",
+  "address_required",
+  "card_not_found",
+  "card_not_active",
+  "card_not_frozen",
+  "card_frozen",
+  "card_not_delivered",
+  "delivery_complete",
+  "not_a_demo_delivery",
+  "invalid_merchant",
 ] as const;
 
 export type LedgerErrorCode = (typeof LEDGER_ERROR_CODES)[number] | "unexpected";
