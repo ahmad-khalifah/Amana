@@ -1,0 +1,38 @@
+{
+  "title": "Musaya",
+  "note": "Musaya tana amfani da farashin gwaji na kwaikwayo. Babu kuɗi na gaske da ke motsawa.",
+  "from": "Kuna aikawa",
+  "to": "Kuna karɓa",
+  "fromWallet": "Daga walat ɗin naira",
+  "toWallet": "Zuwa walat ɗin riyal",
+  "available": "Akwai: <amount></amount>",
+  "amount": "Adadi a naira",
+  "hint": "Ana ƙara kuɗin sabis a kai. Har zuwa ₦5,000,000.00 a kowace musaya.",
+  "preview": "Ƙiyasi ne bisa farashin gwaji na yau. Mataki na gaba zai riƙe farashin na ɗan lokaci.",
+  "rate": "Farashin gwaji",
+  "fee": "Kuɗin sabis",
+  "total": "Jimillar da za a cire daga naira",
+  "receive": "Riyal da za ku karɓa",
+  "getQuote": "Duba musaya",
+  "review": {
+    "title": "Duba musaya",
+    "heldFor": "An riƙe farashin na {time}",
+    "expired": "Wannan farashin ya ƙare. Farashi na iya canzawa, don haka ku nemi sabon farashi.",
+    "newQuote": "Nemi sabon farashi",
+    "confirm": "Tabbatar da musaya",
+    "note": "Musayar gwaji ce a farashin kwaikwayo. Babu kuɗi na gaske da ke motsawa.",
+    "balanceAfter": "Kuɗin naira bayan haka"
+  },
+  "errors": {
+    "generic": "An sami matsala. Ba a musanya komai ba. Da fatan a sake gwadawa.",
+    "amountInvalid": "Shigar da adadi fiye da sifili, misali 50,000",
+    "tooManyDecimals": "Adadin naira zai iya samun wuraren goma 2 kawai",
+    "amountTooSmall": "Adadin ya yi ƙanƙanta don musaya.",
+    "insufficient": "Ba ku da isasshen naira don wannan musaya da kuɗin sabis ɗinta.",
+    "limit": "Wannan ya wuce iyakar gwajin ku. Gwada ƙaramin adadi.",
+    "rateUnavailable": "Musaya ba ta samuwa a yanzu. Da fatan a sake gwadawa daga baya.",
+    "expired": "Farashin ya ƙare kafin a tabbatar. Ba a musanya komai ba. Nemi sabon farashi.",
+    "used": "An riga an yi amfani da wannan farashin.",
+    "rateLimited": "Buƙatu sun yi yawa. Jira minti ɗaya sannan a sake gwadawa."
+  }
+}

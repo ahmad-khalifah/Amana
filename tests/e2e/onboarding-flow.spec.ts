@@ -148,6 +148,54 @@ test("wallets, demo money, history and notifications", async ({ page, context },
   await shot(page, "15-history-ar");
 });
 
+test("exchange naira to riyal", async ({ page }, info) => {
+  test.skip(info.project.name !== "phone", "one journey is enough");
+  await page.goto("/sign-in");
+  await page.getByLabel("Email address").fill(email);
+  await page.getByLabel("Password").fill(password);
+  await page.getByRole("button", { name: "Sign in" }).click();
+  await expect(page).toHaveURL(/\/home$/);
+
+  await page.getByRole("link", { name: "Exchange" }).first().click();
+  await expect(page).toHaveURL(/\/exchange$/);
+  await expect(page.getByTestId("rate")).toHaveText("1 NGN = 0.0025 SAR");
+
+  // More than the balance: warned and blocked before any quote is made.
+  await page.getByLabel("Amount in naira").fill("600000");
+  await expect(page.getByText("You don't have enough naira for this exchange and its fee.")).toBeVisible();
+  await expect(page.getByRole("button", { name: "Review exchange" })).toBeDisabled();
+
+  // ₦100,000 plus a ₦1,000 fee buys SAR 250.00 at the demo rate.
+  await page.getByLabel("Amount in naira").fill("100,000");
+  await expect(page.getByTestId("estimate")).toContainText("₦101,000.00");
+  await expect(page.getByTestId("estimate")).toContainText("250.00");
+  await shot(page, "16-exchange");
+  await page.getByRole("button", { name: "Review exchange" }).click();
+
+  await expect(page).toHaveURL(/\/exchange\/[0-9a-f-]{36}$/);
+  const quoteUrl = page.url();
+  await expect(page.getByTestId("quote")).toContainText("₦101,000.00");
+  await expect(page.getByTestId("quote")).toContainText("₦424,000.50");
+  await expect(page.getByTestId("countdown")).toContainText(/Rate held for [01]:\d\d/);
+  await shot(page, "17-exchange-review");
+  await page.getByRole("button", { name: "Confirm exchange" }).click();
+
+  await expect(page).toHaveURL(/\/transactions\/[0-9a-f-]{36}\?exchanged=1$/);
+  await expect(page.getByText("Exchange complete. Riyal added to your wallet.")).toBeVisible();
+  await expect(page.getByTestId("receipt")).toContainText("1 NGN = 0.0025 SAR");
+  await expect(page.getByTestId("receipt")).toContainText("250.00");
+  await shot(page, "18-exchange-receipt");
+
+  // The used quote cannot be confirmed again; it leads to its receipt.
+  await page.goto(quoteUrl);
+  await expect(page).toHaveURL(/\/transactions\/[0-9a-f-]{36}$/);
+
+  await page.goto("/wallet/SAR");
+  await expect(page.getByTestId("wallet-balance")).toContainText("250.00");
+  await page.goto("/wallet/NGN");
+  await expect(page.getByTestId("wallet-balance")).toContainText("₦424,000.50");
+});
+
 test("reset the password by email link", async ({ page }, info) => {
   test.skip(info.project.name !== "phone", "one journey is enough");
   await page.goto("/forgot-password");

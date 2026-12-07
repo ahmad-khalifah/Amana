@@ -1,0 +1,38 @@
+{
+  "title": "Exchange",
+  "note": "Exchange uses simulated demo rates. No real money moves.",
+  "from": "You send",
+  "to": "You receive",
+  "fromWallet": "From your naira wallet",
+  "toWallet": "To your riyal wallet",
+  "available": "Available: <amount></amount>",
+  "amount": "Amount in naira",
+  "hint": "The fee is added on top. Up to ₦5,000,000.00 per exchange.",
+  "preview": "Estimate at today's demo rate. The next step holds the rate for a short time.",
+  "rate": "Demo rate",
+  "fee": "Fee",
+  "total": "Total from naira wallet",
+  "receive": "Riyal you receive",
+  "getQuote": "Review exchange",
+  "review": {
+    "title": "Review exchange",
+    "heldFor": "Rate held for {time}",
+    "expired": "This quote has expired. Rates can change, so get a new quote.",
+    "newQuote": "Get a new quote",
+    "confirm": "Confirm exchange",
+    "note": "Demo exchange at a simulated rate. No real money moves.",
+    "balanceAfter": "Naira balance after"
+  },
+  "errors": {
+    "generic": "Something went wrong. Nothing was exchanged. Please try again.",
+    "amountInvalid": "Enter an amount greater than zero, for example 50,000",
+    "tooManyDecimals": "Naira amounts can have at most 2 decimal places",
+    "amountTooSmall": "This amount is too small to exchange.",
+    "insufficient": "You don't have enough naira for this exchange and its fee.",
+    "limit": "This is above your demo limit. Try a smaller amount.",
+    "rateUnavailable": "Exchange isn't available right now. Please try again later.",
+    "expired": "The quote expired before you confirmed. Nothing was exchanged. Get a new quote.",
+    "used": "This quote has already been used.",
+    "rateLimited": "Too many requests. Wait a minute and try again."
+  }
+}

@@ -3,7 +3,8 @@
   "financialNamespaces": [
     "transactions",
     "onboarding",
-    "wallet"
+    "wallet",
+    "exchange"
   ],
   "status": {
     "en": {
@@ -13,7 +14,8 @@
       "auth": "source",
       "onboarding": "source",
       "wallet": "source",
-      "notifications": "source"
+      "notifications": "source",
+      "exchange": "source"
     },
     "ha": {
       "common": "draft",
@@ -22,7 +24,8 @@
       "auth": "draft",
       "onboarding": "draft",
       "wallet": "draft",
-      "notifications": "draft"
+      "notifications": "draft",
+      "exchange": "draft"
     },
     "yo": {
       "common": "draft",
@@ -31,7 +34,8 @@
       "auth": "draft",
       "onboarding": "draft",
       "wallet": "draft",
-      "notifications": "draft"
+      "notifications": "draft",
+      "exchange": "draft"
     },
     "ig": {
       "common": "draft",
@@ -40,7 +44,8 @@
       "auth": "draft",
       "onboarding": "draft",
       "wallet": "draft",
-      "notifications": "draft"
+      "notifications": "draft",
+      "exchange": "draft"
     },
     "ar": {
       "common": "draft",
@@ -49,7 +54,8 @@
       "auth": "draft",
       "onboarding": "draft",
       "wallet": "draft",
-      "notifications": "draft"
+      "notifications": "draft",
+      "exchange": "draft"
     }
   }
 }

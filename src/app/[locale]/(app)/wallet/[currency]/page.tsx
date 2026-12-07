@@ -2,7 +2,7 @@ import { Suspense } from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { Plus, ReceiptText } from "lucide-react";
+import { ArrowLeftRight, Plus, ReceiptText } from "lucide-react";
 import type { AppLocale } from "@/lib/i18n/config";
 import { CURRENCIES, isCurrencyCode } from "@/lib/money/currencies";
 import { requireCompletedViewer } from "@/features/onboarding/state";
@@ -28,11 +28,12 @@ async function Content({ params }: { params: PageProps<"/[locale]/wallet/[curren
   const { currency } = await params;
   if (!isCurrencyCode(currency)) notFound();
   await requireCompletedViewer();
-  const [wallets, activity, t, th] = await Promise.all([
+  const [wallets, activity, t, th, ta] = await Promise.all([
     getWallets(),
     listTransactions({ currency, limit: 20 }),
     getTranslations("wallet"),
     getTranslations("ui.states"),
+    getTranslations("ui.actions"),
   ]);
   const wallet = wallets.find((w) => w.currency === currency);
   if (!wallet) notFound();
@@ -53,7 +54,15 @@ async function Content({ params }: { params: PageProps<"/[locale]/wallet/[curren
               </Link>
             </Button>
           ) : (
-            <p className="text-sm text-[#d3ded8]">{t("sarByExchange")}</p>
+            <div className="flex flex-col items-start gap-3">
+              <p className="text-sm text-[#d3ded8]">{t("sarByExchange")}</p>
+              <Button asChild variant="accent">
+                <Link href="/exchange">
+                  <ArrowLeftRight aria-hidden className="rtl:-scale-x-100" />
+                  {ta("exchange")}
+                </Link>
+              </Button>
+            </div>
           )}
         </Card>
 
