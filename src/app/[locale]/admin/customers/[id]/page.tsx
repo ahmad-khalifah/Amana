@@ -21,8 +21,8 @@ export default function Customer({ params }: PageProps<"/[locale]/admin/customer
 function Row({ label, children }: { label: string; children: React.ReactNode }) {
   return (
     <div className="flex justify-between gap-4 py-2">
-      <dt className="text-muted-foreground">{label}</dt>
-      <dd className="text-end font-medium">{children}</dd>
+      <dt className="shrink-0 text-muted-foreground">{label}</dt>
+      <dd className="min-w-0 break-words text-end font-medium">{children}</dd>
     </div>
   );
 }

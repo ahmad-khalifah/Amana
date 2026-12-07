@@ -27,8 +27,8 @@ export default function AdminTransaction({ params }: PageProps<"/[locale]/admin/
 function Row({ label, children }: { label: string; children: React.ReactNode }) {
   return (
     <div className="flex justify-between gap-4 py-2">
-      <dt className="text-muted-foreground">{label}</dt>
-      <dd className="text-end font-medium">{children}</dd>
+      <dt className="shrink-0 text-muted-foreground">{label}</dt>
+      <dd className="min-w-0 break-words text-end font-medium">{children}</dd>
     </div>
   );
 }
@@ -50,7 +50,7 @@ async function Content({ params }: { params: PageProps<"/[locale]/admin/transact
         <section className="rounded-[var(--radius-card)] border border-border bg-surface p-5">
           <dl className="flex flex-col divide-y divide-border" data-testid="admin-transaction">
             <Row label={t("transactions.reference")}>
-              <bdi dir="ltr" className="font-mono text-sm">
+              <bdi dir="ltr" className="break-all font-mono text-sm">
                 {tx.reference}
               </bdi>
             </Row>
@@ -74,7 +74,7 @@ async function Content({ params }: { params: PageProps<"/[locale]/admin/transact
             <Row label={t("transactions.mode")}>{tx.mode}</Row>
             <Row label={t("transactions.when")}>{date(tx.created_at)}</Row>
             <Row label={t("transactions.idempotencyKey")}>
-              <code dir="ltr" className="text-xs">
+              <code dir="ltr" className="break-all text-xs">
                 {tx.idempotency_key}
               </code>
             </Row>

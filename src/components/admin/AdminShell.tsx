@@ -28,7 +28,7 @@ export function AdminShell({ active, roles, title, children }: { active: AdminNa
   const items = NAV.filter((n) => !n.roles || n.roles.some((r) => roles.includes(r)));
   return (
     <div className="min-h-dvh bg-background">
-      <header className="flex items-center justify-between gap-3 border-b border-border bg-surface px-5 py-3 md:px-8">
+      <header className="flex flex-wrap items-center justify-between gap-3 border-b border-border bg-surface px-5 py-3 md:px-8">
         <div className="flex items-center gap-3">
           <Logo className="h-7" />
           <span className="rounded-full bg-primary px-2.5 py-0.5 text-xs font-semibold text-primary-foreground">{t("badge")}</span>
@@ -60,7 +60,7 @@ export function AdminShell({ active, roles, title, children }: { active: AdminNa
           </ul>
         </nav>
         <main className="min-w-0 flex-1 px-5 py-6 md:px-8">
-          <h1 className="mb-6 text-2xl font-semibold">{title}</h1>
+          <h1 className="mb-6 break-words text-2xl font-semibold">{title}</h1>
           {children}
         </main>
       </div>

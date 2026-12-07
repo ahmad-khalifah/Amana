@@ -33,7 +33,8 @@
       "enrol": "A kò lè bẹ̀rẹ̀ ìṣètò náà. Jọ̀ọ́ gbìyànjú lẹ́ẹ̀kan sí i.",
       "format": "Tẹ nọ́mbà 6 láti inú ìṣàfilọ́lẹ̀ rẹ.",
       "wrong": "Kóòdù yẹn kò ṣiṣẹ́. Ṣàyẹ̀wò àkókò lórí fóònù rẹ kí o gbìyànjú kóòdù tuntun."
-    }
+    },
+    "resetIntro": "Àkáǹtì rẹ ń lo ìwọlé onígbésẹ̀ méjì. Tẹ kóòdù láti inú ìṣàfilọ́lẹ̀ ìjẹ́rìísí rẹ láti yí ọ̀rọ̀ aṣínà rẹ padà."
   },
   "overview": {
     "title": "Àkópọ̀",

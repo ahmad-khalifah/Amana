@@ -33,7 +33,8 @@
       "enrol": "Anyị enweghị ike ịmalite nhazi ahụ. Biko nwaa ọzọ.",
       "format": "Tinye nọmba 6 sitere na ngwa gị.",
       "wrong": "Koodu ahụ arụghị ọrụ. Lelee oge na ekwentị gị wee nwaa koodu kachasị ọhụrụ."
-    }
+    },
+    "resetIntro": "Akaụntụ gị na-eji ịbanye nzọụkwụ abụọ. Tinye koodu sitere na ngwa nkwenye gị iji gbanwee okwuntughe gị."
   },
   "overview": {
     "title": "Nchịkọta",

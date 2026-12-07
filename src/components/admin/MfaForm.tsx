@@ -8,7 +8,7 @@ import { FormMessage, SubmitButton } from "@/components/forms/FormParts";
 import { startEnrolment, verifyCode, type MfaState } from "@/features/admin/mfa";
 
 /** Set up an authenticator app (first time) or enter its current code. */
-export function MfaForm({ verifiedFactorId }: { verifiedFactorId: string | null }) {
+export function MfaForm({ verifiedFactorId, next }: { verifiedFactorId: string | null; next?: string }) {
   const t = useTranslations("admin.mfa");
   const tAll = useTranslations();
   const [enrolment, setEnrolment] = useState<MfaState | null>(null);
@@ -44,9 +44,10 @@ export function MfaForm({ verifiedFactorId }: { verifiedFactorId: string | null 
           </code>
         </div>
       ) : (
-        <p className="text-base text-muted-foreground">{t("enterIntro")}</p>
+        <p className="text-base text-muted-foreground">{next === "reset-password" ? t("resetIntro") : t("enterIntro")}</p>
       )}
       <input type="hidden" name="factorId" value={factorId} />
+      {next ? <input type="hidden" name="next" value={next} /> : null}
       <Field id="code" label={t("code")} error={state.error ? tAll(state.error) : undefined}>
         {(p) => <Input {...p} name="code" inputMode="numeric" autoComplete="one-time-code" dir="ltr" className="tabular text-start text-xl tracking-[0.3em]" maxLength={7} required />}
       </Field>

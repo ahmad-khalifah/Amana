@@ -17,14 +17,29 @@ export interface MfaState {
   secret?: string;
 }
 
-async function requireStaffIdentity() {
+/** Where a verified code may send the person next. Anything else goes to the admin overview. */
+const NEXT: Record<string, string> = { "reset-password": "/reset-password" };
+export async function nextAfterMfa(next: string | null | undefined): Promise<string> {
+  return (next && NEXT[next]) || "/admin";
+}
+
+async function hasVerifiedFactor() {
+  const supabase = await createSupabaseServerClient();
+  const { data } = await supabase.auth.mfa.listFactors();
+  return Boolean(data?.totp?.length);
+}
+
+/** Staff may enrol; anyone who already has a verified factor (for example during a password reset) may verify. */
+async function requireStaffIdentity(purpose: "enrol" | "verify") {
   const { userId, roles } = await getStaffContext();
   if (!userId) redirect("/sign-in");
-  if (!roles.length) redirect("/home");
+  if (roles.length) return;
+  if (purpose === "verify" && (await hasVerifiedFactor())) return;
+  redirect("/home");
 }
 
 export async function startEnrolment(): Promise<MfaState> {
-  await requireStaffIdentity();
+  await requireStaffIdentity("enrol");
   const supabase = await createSupabaseServerClient();
   // Clear any half-finished set-up first, so a retry never leaves stray factors behind.
   const { data: factors } = await supabase.auth.mfa.listFactors();
@@ -39,11 +54,11 @@ export async function startEnrolment(): Promise<MfaState> {
 const verifySchema = z.object({ factorId: z.uuid(), code: z.string().regex(/^\d{6}$/) });
 
 export async function verifyCode(prev: MfaState, form: FormData): Promise<MfaState> {
-  await requireStaffIdentity();
+  await requireStaffIdentity("verify");
   const parsed = verifySchema.safeParse({ factorId: form.get("factorId"), code: String(form.get("code") ?? "").replace(/\s/g, "") });
   if (!parsed.success) return { ...prev, status: prev.status === "enrolling" ? "enrolling" : "error", error: "admin.mfa.errors.format" };
   const supabase = await createSupabaseServerClient();
   const { error } = await supabase.auth.mfa.challengeAndVerify(parsed.data);
   if (error) return { ...prev, status: prev.status === "enrolling" ? "enrolling" : "error", error: "admin.mfa.errors.wrong" };
-  redirect("/admin");
+  redirect(await nextAfterMfa(String(form.get("next") ?? "")));
 }

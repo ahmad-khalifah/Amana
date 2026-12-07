@@ -33,7 +33,8 @@
       "enrol": "We couldn't start the set-up. Please try again.",
       "format": "Enter the 6 digits from your app.",
       "wrong": "That code didn't work. Check the time on your phone and try the newest code."
-    }
+    },
+    "resetIntro": "Your account uses two-step sign-in. Enter the code from your authenticator app to change your password."
   },
   "overview": {
     "title": "Overview",

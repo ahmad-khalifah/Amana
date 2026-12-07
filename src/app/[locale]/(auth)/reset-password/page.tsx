@@ -20,5 +20,8 @@ async function RequireSession() {
   const supabase = await createSupabaseServerClient();
   const { data } = await supabase.auth.getClaims();
   if (!data?.claims?.sub) redirect("/sign-in?link=expired");
+  // Accounts with two-step sign-in can only change their password after entering a code.
+  const { data: aal } = await supabase.auth.mfa.getAuthenticatorAssuranceLevel();
+  if (aal?.nextLevel === "aal2" && aal.currentLevel !== "aal2") redirect("/admin/mfa?next=reset-password");
   return <ResetPasswordForm />;
 }
