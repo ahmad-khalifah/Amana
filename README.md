@@ -1,0 +1,45 @@
+# Amana
+
+Cross-border money for African travellers, starting with Nigerians travelling to Saudi Arabia.
+
+**Status: Phase 1 (foundation), demo mode only.** Nothing in this repository moves real money.
+Balances, exchange rates, cards and identity checks are simulated and labelled as such.
+
+## What Phase 1 contains
+
+| Area | Where |
+| --- | --- |
+| Database schema, double-entry ledger, posting function, RLS policies | `supabase/migrations/` |
+| Demo seed (rate and fee only) | `supabase/seed.sql` |
+| Database tests (pgTAP, 85 assertions) | `supabase/tests/database/` |
+| Concurrency check (1,200 concurrent postings) | `scripts/db/stress-ledger.sh` |
+| Money and FX maths (BigInt, no floats) | `src/lib/money/`, `src/services/fx/quote.ts` |
+| Supabase clients (browser, server, service) | `src/lib/supabase/` |
+| Server-side auth and role checks | `src/lib/auth/require.ts` |
+| Money services (server-only) | `src/services/ledger/`, `src/services/fx/` |
+| Provider interfaces and simulators | `src/services/providers/` |
+| Five languages, right-to-left Arabic | `src/i18n/`, `src/translations/`, `src/proxy.ts` |
+| Unit tests (65) | `tests/unit/` |
+| Decision records | `docs/adr/` |
+| Setup guide | `docs/setup.md` |
+
+No customer screens yet: they start in Phase 3, after the Phase 2 design system.
+
+## Quick start
+
+```bash
+pnpm install
+cp .env.example .env.local      # fill in from `pnpm db:start`
+pnpm db:start                   # local Supabase in Docker
+pnpm db:reset                   # migrations + demo seed
+pnpm test:db                    # pgTAP database tests
+pnpm test                       # unit tests
+pnpm dev
+```
+
+Full instructions, including hosted environments: [docs/setup.md](docs/setup.md).
+
+## Rules for contributors (and for Claude)
+
+See [CLAUDE.md](CLAUDE.md). In short: no real money, no secrets in code, no edits to ledger history,
+and no destructive migration, production deployment or merge without explicit approval.
