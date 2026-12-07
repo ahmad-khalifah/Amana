@@ -1,0 +1,106 @@
+{
+  "title": "Enyemaka na nkwado",
+  "report": "Kọọ nsogbu gbasara azụmahịa a",
+  "faqTitle": "Ajụjụ a na-ajụkarị",
+  "faq": {
+    "demo": {
+      "q": "Nke a ọ bụ ezigbo ego?",
+      "a": "Ọ bụbeghị. Amana nọ n'ọnọdụ ngosi. Ego fọdụrụ, ọnụego mgbanwe na kaadị bụ ịme ka ọ dị, ha enweghị uru ego. Ọ dịghị ezigbo ego na-agagharị."
+    },
+    "addMoney": {
+      "q": "Kedu ka m ga-esi tinye ego?",
+      "a": "Mepee obere akpa ego naira gị ma họrọ Tinye ego. N'ihe ngosi, nke a na-atinye ego nnwale ka ị nwalee ngwa ahụ."
+    },
+    "exchange": {
+      "q": "Kedu ka m ga-esi gbanwee naira ka ọ bụrụ riyal?",
+      "a": "Họrọ Mgbanwe ma tinye ego. Ị ga-ahụ ụgwọ ọrụ na riyal ole ị ga-enweta tupu ị kwado. A na-ejide ọnụahịa ahụ obere oge."
+    },
+    "rate": {
+      "q": "Ebee ka ọnụego mgbanwe si?",
+      "a": "N'ihe ngosi, otu anyị na-edozi ọnụego maka nnwale. Ọ bụghị ọnụego ahịa."
+    },
+    "cards": {
+      "q": "Enwere m ike iji kaadị kwụọ ụgwọ na Saudi Arabia?",
+      "a": "Ọ bụbeghị. Kaadị ngosi enweghị ike ịkwụ ụgwọ n'ụlọ ahịa. Ị nwere ike ịnwale ịtụ, ịgbaso nnyefe, ịkpọchi na ịkwụ ụgwọ nnwale."
+    },
+    "languages": {
+      "q": "Enwere m ike ịgbanwe asụsụ?",
+      "a": "Ee. Họrọ Bekee, Hausa, Yorùbá, Igbo ma ọ bụ Arabik na Profaịlụ n'oge ọ bụla."
+    },
+    "security": {
+      "q": "Gịnị ka m ga-eme ma ekwentị m furu efu?",
+      "a": "Banye na ngwaọrụ ọzọ, gbanwee okwuntụghe gị ma họrọ Pụọ na ngwaọrụ niile na Profaịlụ, Nchekwa. Ị nwekwara ike ịkpọchi kaadị gị."
+    },
+    "close": {
+      "q": "Kedu ka m ga-esi mechie akaụntụ m?",
+      "a": "Gaa na Profaịlụ, Nzuzo ma họrọ Rịọ ka emechie akaụntụ m. Anyị ga-aza n'ime ngwa ahụ."
+    }
+  },
+  "contactTitle": "Kpọtụrụ anyị",
+  "contactNote": "Anyị na-aza ebe a n'ime ngwa ahụ, ị ga-enwetakwa ọkwa mgbe anyị zara.",
+  "topics": {
+    "transaction_issue": {
+      "label": "Kọọ nsogbu azụmahịa",
+      "hint": "Ihe yiri ka ọ ezighi ezi n'ịkwụ ụgwọ ma ọ bụ mgbanwe"
+    },
+    "account": {
+      "label": "Enyemaka akaụntụ",
+      "hint": "Ịbanye, nkọwa gị ma ọ bụ imechi akaụntụ gị"
+    },
+    "general": {
+      "label": "Ajụjụ izugbe",
+      "hint": "Ihe ọ bụla ọzọ"
+    }
+  },
+  "categories": {
+    "transaction_issue": "Nsogbu azụmahịa",
+    "account": "Akaụntụ",
+    "general": "Izugbe"
+  },
+  "status": {
+    "open": "Mepere emepe",
+    "in_progress": "A na-arụ ya",
+    "waiting_on_customer": "Na-eche gị",
+    "resolved": "Edoziela",
+    "closed": "Emechiela"
+  },
+  "myTickets": "Ozi gị",
+  "noTickets": "Enweghị ozi ka ugbu a",
+  "noTicketsBody": "Mgbe ị kpọtụrụ anyị, mkparịta ụka ahụ ga-apụta ebe a.",
+  "new": {
+    "title": "Kpọtụrụ nkwado",
+    "category": "Gbasara gịnị?",
+    "transaction": "Kedu azụmahịa?",
+    "transactionHint": "Họrọ ya n'ime ihe ị mere n'oge na-adịbeghị anya, ọ bụrụ na ọ dị ebe ahụ.",
+    "noTransaction": "Ọ dịghị ebe ahụ ma ọ bụ amaghị m nke ọma",
+    "subject": "Isiokwu",
+    "description": "Gwa anyị ihe mere",
+    "descriptionHint": "Kọwaa ihe ị tụrụ anya ya na ihe ị hụrụ. Ekekọrịtala okwuntụghe gị.",
+    "submit": "Zipu ozi",
+    "subjects": {
+      "close": "Biko mechie akaụntụ m",
+      "email": "Biko gbanwee nkọwa m"
+    }
+  },
+  "ticket": {
+    "you": "Gị",
+    "support": "Nkwado Amana",
+    "created": "Daalụ. Anyị natara ozi gị, anyị ga-azakwa ebe a.",
+    "sent": "Ezipụla ozi.",
+    "openTransaction": "Lee azụmahịa ahụ",
+    "reply": "Tinye ozi",
+    "send": "Zipu",
+    "closedNote": "Emechiela mkparịta ụka a. Malite nke ọhụrụ ma ọ bụrụ na ịchọrọ enyemaka ọzọ."
+  },
+  "errors": {
+    "generic": "Anyị enweghị ike iziga ya. Biko nwaa ọzọ.",
+    "category": "Họrọ ihe ọ gbasara.",
+    "subject": "Dee isiokwu nwere mkpụrụedemede 3 ruo 200.",
+    "description": "Gwa anyị ntakịrị ọzọ (ọ dịkarịa ala mkpụrụedemede 10).",
+    "message": "Dee ozi nwere mkpụrụedemede 2 ruo 5,000.",
+    "rateLimited": "Ị zipụla ọtụtụ ozi taa. Biko chere azịza anyị, ma ọ bụ tinye na mkparịta ụka mepere emepe.",
+    "transactionNotFound": "Anyị ahụghị azụmahịa ahụ n'akaụntụ gị.",
+    "closed": "Emechiela mkparịta ụka a.",
+    "notFound": "Anyị ahụghị mkparịta ụka ahụ."
+  }
+}

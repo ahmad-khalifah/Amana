@@ -1,4 +1,4 @@
-import { useLocale } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { formatMoney } from "@/lib/money/money";
 import type { CurrencyCode } from "@/lib/money/currencies";
 import { isAppLocale, DEFAULT_LOCALE } from "@/lib/i18n/config";
@@ -10,6 +10,8 @@ interface MoneyAmountProps {
   currency: CurrencyCode;
   /** Show + for money in and − for money out, coloured. */
   signed?: boolean;
+  /** Hide the figure (the customer's "hide balances" privacy setting). */
+  masked?: boolean;
   className?: string;
 }
 
@@ -19,8 +21,17 @@ interface MoneyAmountProps {
  *  - tabular figures,
  *  - isolated as a left-to-right run, so "SAR 4,250.00" never scrambles inside Arabic text.
  */
-export function MoneyAmount({ minor, currency, signed = false, className }: MoneyAmountProps) {
+export function MoneyAmount({ minor, currency, signed = false, masked = false, className }: MoneyAmountProps) {
   const localeValue = useLocale();
+  const t = useTranslations("common");
+  if (masked) {
+    return (
+      <span className={cn("whitespace-nowrap", className)} data-masked>
+        <span aria-hidden>{currency} ••••••</span>
+        <span className="sr-only">{t("balanceHidden")}</span>
+      </span>
+    );
+  }
   const locale = isAppLocale(localeValue) ? localeValue : DEFAULT_LOCALE;
   const value = typeof minor === "bigint" ? minor : BigInt(minor);
   const text = formatMoney(value, currency, locale, { signDisplay: signed ? "exceptZero" : "auto" });

@@ -1,0 +1,96 @@
+{
+  "title": "Profáìlì",
+  "save": "Fi pamọ́",
+  "saved": "A ti fi pamọ́.",
+  "personal": {
+    "title": "Àlàyé ara ẹni",
+    "hint": "Orúkọ, ímeèlì, fóònù àti orílẹ̀-èdè",
+    "name": "Orúkọ kíkún",
+    "email": "Ímeèlì",
+    "phone": "Fóònù",
+    "country": "Orílẹ̀-èdè",
+    "notSet": "A kò tíì fi sí i",
+    "lockedNote": "Orúkọ àti orílẹ̀-èdè rẹ wá láti ìgbésẹ̀ ìdánimọ̀ rẹ, ímeèlì rẹ sì ni o fi ń wọlé. Láti yí wọn padà, kàn sí àtìlẹ́yìn.",
+    "changeEmail": "Béèrè kí wọ́n yí àlàyé mi padà",
+    "phoneTitle": "Yí nọ́mbà fóònù rẹ padà",
+    "phoneLabel": "Nọ́mbà fóònù tuntun",
+    "phoneHint": "Bẹ̀rẹ̀ pẹ̀lú + àti kóòdù orílẹ̀-èdè, tàbí tẹ nọ́mbà Nàìjíríà.",
+    "phoneSubmit": "Fi nọ́mbà fóònù pamọ́",
+    "phoneSaved": "A ti ṣe àtúnṣe nọ́mbà fóònù rẹ."
+  },
+  "security": {
+    "title": "Ààbò",
+    "hint": "Ọ̀rọ̀ aṣínà àti àwọn ẹ̀rọ tí o wọlé sí",
+    "lastSignIn": "Ìgbà tí o wọlé kẹ́yìn {date}",
+    "passwordTitle": "Yí ọ̀rọ̀ aṣínà rẹ padà",
+    "passwordIntro": "Kọ́kọ́ tẹ ọ̀rọ̀ aṣínà rẹ lọ́wọ́lọ́wọ́, kí a lè mọ̀ pé ìwọ ni.",
+    "current": "Ọ̀rọ̀ aṣínà lọ́wọ́lọ́wọ́",
+    "new": "Ọ̀rọ̀ aṣínà tuntun",
+    "newHint": "Ó kéré tán lẹ́tà 10, pẹ̀lú lẹ́tà ńlá, lẹ́tà kékeré àti nọ́mbà.",
+    "confirm": "Tún ọ̀rọ̀ aṣínà tuntun tẹ̀",
+    "submit": "Yí ọ̀rọ̀ aṣínà padà",
+    "passwordChanged": "A ti yí ọ̀rọ̀ aṣínà rẹ padà.",
+    "everywhereTitle": "Jáde lórí gbogbo ẹ̀rọ",
+    "everywhereBody": "Lò èyí tí fóònù rẹ bá sọnù tàbí tí o bá wọlé sí ẹ̀rọ ẹlòmíràn. O máa ní láti wọlé padà níbí náà.",
+    "everywhereSubmit": "Jáde níbi gbogbo"
+  },
+  "notifications": {
+    "title": "Ìfitónilétí",
+    "hint": "Yan ohun tí a ó sọ fún ọ",
+    "intro": "Àwọn ìfitónilétí máa hàn nínú áàpù, lábẹ́ agogo lójú-ìwé àkọ́kọ́.",
+    "alwaysOn": "Ó máa ń ṣiṣẹ́ nígbà gbogbo",
+    "transactions": {
+      "label": "Owó tó wọlé àti tó jáde",
+      "hint": "Gbogbo ìfowópamọ́, pàṣípààrọ̀, ìsanwó àti ìdápadà."
+    },
+    "security": {
+      "label": "Ààbò",
+      "hint": "Ìyípadà ọ̀rọ̀ aṣínà àti ìjáde, kí o lè rí ohunkóhun tí kò wọ́pọ̀."
+    },
+    "cards": {
+      "label": "Ìròyìn káàdì",
+      "hint": "Ìfiránṣẹ́, ṣíṣe iṣẹ́, dídì àti títú."
+    },
+    "support": {
+      "label": "Èsì àtìlẹ́yìn",
+      "hint": "Nígbà tí ẹgbẹ́ wa bá dáhùn ọ̀kan lára ìfiránṣẹ́ rẹ."
+    },
+    "channelNote": "A kò fi ímeèlì tàbí àtẹ̀jíṣẹ́ ránṣẹ́ nípa ìwọ̀nyí nínú àṣefihàn."
+  },
+  "privacy": {
+    "title": "Ìkọ̀kọ̀",
+    "hint": "Fi iye owó pamọ́, data rẹ, pípa àkáǹtì",
+    "hideBalances": {
+      "label": "Fi iye owó pamọ́",
+      "hint": "Fi àmì hàn dípò iye owó lójú-ìwé àkọ́kọ́ àti àpò owó, nígbà tí àwọn mìíràn lè rí fóònù rẹ."
+    },
+    "keptTitle": "Ohun tí a ń tọ́jú",
+    "kept": {
+      "details": "Orúkọ, ímeèlì, nọ́mbà fóònù àti orílẹ̀-èdè rẹ.",
+      "activity": "Àwọn àpò owó, ìṣòwò, káàdì àti ìfiránṣẹ́ rẹ sí àtìlẹ́yìn.",
+      "identity": "Pé o parí ìgbésẹ̀ ìdánimọ̀. A kò gba nọ́mbà ìdánimọ̀ kankan nínú àṣefihàn.",
+      "device": "Àkọsílẹ̀ ìwọlé tí ń dáàbò bo àkáǹtì rẹ."
+    },
+    "keptNote": "A kì í tọ́jú nọ́mbà káàdì, CVV, BVN tàbí NIN.",
+    "closeTitle": "Pa àkáǹtì rẹ",
+    "closeBody": "Béèrè kí a pa àkáǹtì rẹ kí a sì yọ àlàyé ara ẹni rẹ kúrò. A ó jẹ́rìí sí i pẹ̀lú rẹ kí a tó yọ ohunkóhun.",
+    "closeButton": "Béèrè kí a pa àkáǹtì mi"
+  },
+  "terms": {
+    "title": "Òfin àti ìkọ̀kọ̀",
+    "hint": "Ohun tí o gbà",
+    "accepted": "O gba ẹ̀dà {version} ní {date}.",
+    "notAccepted": "A kò ní àkọsílẹ̀ pé o gba àwọn òfin náà.",
+    "draftNote": "Amana wà ní ipò àṣefihàn. A ó tẹ Òfin Ìlò àti Ìkéde Ìkọ̀kọ̀ kíkún jáde kí Amana tó máa lo owó gidi."
+  },
+  "support": {
+    "title": "Ìrànlọ́wọ́ àti àtìlẹ́yìn",
+    "hint": "Ìbéèrè, ìṣòro àti àwọn ìfiránṣẹ́ rẹ"
+  },
+  "errors": {
+    "generic": "Kò ṣiṣẹ́. Jọ̀wọ́ tún gbìyànjú.",
+    "phoneRequired": "Tẹ nọ́mbà fóònù rẹ.",
+    "phoneInvalid": "Ṣàyẹ̀wò nọ́mbà náà. Bẹ̀rẹ̀ pẹ̀lú + àti kóòdù orílẹ̀-èdè, tàbí tẹ nọ́mbà Nàìjíríà.",
+    "currentWrong": "Ìyẹn kì í ṣe ọ̀rọ̀ aṣínà rẹ lọ́wọ́lọ́wọ́."
+  }
+}

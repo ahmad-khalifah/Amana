@@ -42,6 +42,10 @@ async function Content() {
     amount: isCurrencyCode(p.currency ?? "") && p.amount_minor ? formatMoney(BigInt(p.amount_minor), p.currency as "NGN", locale) : "",
   });
 
+  // Where a notification leads: its transaction, card or support conversation.
+  const href = (p: Record<string, string>) =>
+    p.transaction_id ? `/transactions/${p.transaction_id}` : p.card_id ? `/cards/${p.card_id}` : p.ticket_id ? `/support/${p.ticket_id}` : null;
+
   return (
     <>
       <PageHeader
@@ -84,8 +88,8 @@ async function Content() {
                 );
                 return (
                   <li key={n.id}>
-                    {n.params.transaction_id ? (
-                      <Link href={`/transactions/${n.params.transaction_id}`} className="flex gap-3 py-3 hover:bg-surface-muted/60">
+                    {href(n.params) ? (
+                      <Link href={href(n.params)!} className="flex gap-3 py-3 hover:bg-surface-muted/60">
                         {inner}
                       </Link>
                     ) : (

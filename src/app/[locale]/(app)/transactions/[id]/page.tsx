@@ -1,6 +1,7 @@
 import { Suspense } from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { LifeBuoy } from "lucide-react";
 import { getFormatter, getLocale, getTranslations, setRequestLocale } from "next-intl/server";
 import type { AppLocale } from "@/lib/i18n/config";
 import { formatMoney } from "@/lib/money/money";
@@ -134,6 +135,14 @@ async function Content({
           </dl>
           <p className="mt-3 text-sm text-muted-foreground">{t("detail.demoNote")}</p>
         </Card>
+        <Link
+          href={`/support/new?category=transaction_issue&transaction=${tx.id}`}
+          className="inline-flex min-h-11 items-center gap-2 self-start text-base font-semibold text-interactive underline"
+          data-testid="report-problem"
+        >
+          <LifeBuoy aria-hidden className="size-5" />
+          {tc("support.report")}
+        </Link>
       </div>
     </AppShell>
   );

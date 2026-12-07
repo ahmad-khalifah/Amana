@@ -7,6 +7,7 @@ import type { AppLocale } from "@/lib/i18n/config";
 import { CURRENCIES, isCurrencyCode } from "@/lib/money/currencies";
 import { requireCompletedViewer } from "@/features/onboarding/state";
 import { getWallets, listTransactions } from "@/features/wallet/queries";
+import { getPreferences } from "@/features/settings/queries";
 import { AppShell, PageHeader } from "@/components/layout/AppShell";
 import { MoneyAmount } from "@/components/brand/MoneyAmount";
 import { TransactionRow } from "@/components/wallet/TransactionRow";
@@ -28,12 +29,13 @@ async function Content({ params }: { params: PageProps<"/[locale]/wallet/[curren
   const { currency } = await params;
   if (!isCurrencyCode(currency)) notFound();
   await requireCompletedViewer();
-  const [wallets, activity, t, th, ta] = await Promise.all([
+  const [wallets, activity, t, th, ta, prefs] = await Promise.all([
     getWallets(),
     listTransactions({ currency, limit: 20 }),
     getTranslations("wallet"),
     getTranslations("ui.states"),
     getTranslations("ui.actions"),
+    getPreferences(),
   ]);
   const wallet = wallets.find((w) => w.currency === currency);
   if (!wallet) notFound();
@@ -44,7 +46,7 @@ async function Content({ params }: { params: PageProps<"/[locale]/wallet/[curren
       <div className="flex flex-col gap-6 px-5 pb-10 md:px-8">
         <Card className="flex flex-col gap-4 bg-primary text-primary-foreground">
           <p className="text-4xl font-semibold" data-testid="wallet-balance">
-            <MoneyAmount minor={wallet.balanceMinor} currency={currency} />
+            <MoneyAmount minor={wallet.balanceMinor} currency={currency} masked={prefs.hideBalances} />
           </p>
           {currency === "NGN" ? (
             <Button asChild variant="accent" className="self-start">

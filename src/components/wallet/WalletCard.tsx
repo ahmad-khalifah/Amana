@@ -6,7 +6,7 @@ import { MoneyAmount } from "@/components/brand/MoneyAmount";
 import type { WalletView } from "@/features/wallet/queries";
 
 /** Emerald balance card. The naira card leads; riyal is the travel wallet. */
-export function WalletCard({ wallet }: { wallet: WalletView }) {
+export function WalletCard({ wallet, masked = false }: { wallet: WalletView; masked?: boolean }) {
   const t = useTranslations("wallet");
   return (
     <Link
@@ -20,7 +20,7 @@ export function WalletCard({ wallet }: { wallet: WalletView }) {
         <ChevronRight aria-hidden className="size-5 rtl:-scale-x-100" />
       </span>
       <span className="mt-1 block text-3xl font-semibold">
-        <MoneyAmount minor={wallet.balanceMinor} currency={wallet.currency} />
+        <MoneyAmount minor={wallet.balanceMinor} currency={wallet.currency} masked={masked} />
       </span>
     </Link>
   );

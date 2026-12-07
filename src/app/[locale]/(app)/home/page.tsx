@@ -7,6 +7,7 @@ import { requireCompletedViewer } from "@/features/onboarding/state";
 import { getDemoRate, getWallets, listTransactions } from "@/features/wallet/queries";
 import { getUnreadCount } from "@/features/notifications/queries";
 import { listCards } from "@/features/cards/queries";
+import { getPreferences } from "@/features/settings/queries";
 import { CardFace } from "@/components/cards/CardFace";
 import { CardStatusBadge } from "@/components/cards/CardStatusBadge";
 import { estimateInBase } from "@/lib/money/convert";
@@ -32,12 +33,13 @@ export default function Home({ params }: PageProps<"/[locale]/home">) {
 
 async function Dashboard() {
   const viewer = await requireCompletedViewer();
-  const [wallets, recent, unread, rate, cards] = await Promise.all([
+  const [wallets, recent, unread, rate, cards, prefs] = await Promise.all([
     getWallets(),
     listTransactions({ limit: 5 }),
     getUnreadCount(),
     getDemoRate("NGN", "SAR"),
     listCards(),
+    getPreferences(),
   ]);
   const tc = await getTranslations("cards");
   const t = await getTranslations("ui.home");
@@ -67,14 +69,14 @@ async function Dashboard() {
             {tw("total")}
           </h2>
           <p className="text-4xl font-semibold" data-testid="total-balance">
-            <MoneyAmount minor={total} currency="NGN" />
+            <MoneyAmount minor={total} currency="NGN" masked={prefs.hideBalances} />
           </p>
           <p className="text-sm text-muted-foreground">{rate ? tw("totalNote") : tw("totalNoRate")}</p>
         </section>
 
         <section aria-label={tw("title")} className="grid grid-cols-1 gap-4 md:grid-cols-2">
           {wallets.map((w) => (
-            <WalletCard key={w.walletId} wallet={w} />
+            <WalletCard key={w.walletId} wallet={w} masked={prefs.hideBalances} />
           ))}
         </section>
 

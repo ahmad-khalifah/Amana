@@ -1,0 +1,106 @@
+{
+  "title": "Help and support",
+  "report": "Report a problem with this transaction",
+  "faqTitle": "Common questions",
+  "faq": {
+    "demo": {
+      "q": "Is this real money?",
+      "a": "Not yet. Amana is in demonstration mode. Balances, exchange rates and cards are simulated and have no cash value. No real money moves."
+    },
+    "addMoney": {
+      "q": "How do I add money?",
+      "a": "Open your naira wallet and choose Add money. In the demo this adds sample money so you can try the app."
+    },
+    "exchange": {
+      "q": "How do I change naira to riyal?",
+      "a": "Choose Exchange and enter an amount. You will see the fee and how many riyal you get before you confirm. The price is held for a short time."
+    },
+    "rate": {
+      "q": "Where does the exchange rate come from?",
+      "a": "In the demo our team sets the rate for testing. It is not a market rate."
+    },
+    "cards": {
+      "q": "Can I pay with the card in Saudi Arabia?",
+      "a": "Not yet. Demo cards cannot pay in shops. You can try ordering, delivery tracking, freezing and sample payments."
+    },
+    "languages": {
+      "q": "Can I change the language?",
+      "a": "Yes. Choose English, Hausa, Yorùbá, Igbo or Arabic in Profile at any time."
+    },
+    "security": {
+      "q": "What should I do if I lose my phone?",
+      "a": "Sign in on another device, change your password and choose Sign out on all devices in Profile, Security. You can also freeze your card."
+    },
+    "close": {
+      "q": "How do I close my account?",
+      "a": "Go to Profile, Privacy and choose Ask to close my account. We will reply in the app."
+    }
+  },
+  "contactTitle": "Contact us",
+  "contactNote": "We reply here in the app, and you will get a notification when we answer.",
+  "topics": {
+    "transaction_issue": {
+      "label": "Report a transaction issue",
+      "hint": "Something looks wrong with a payment or exchange"
+    },
+    "account": {
+      "label": "Account help",
+      "hint": "Signing in, your details or closing your account"
+    },
+    "general": {
+      "label": "General enquiry",
+      "hint": "Anything else"
+    }
+  },
+  "categories": {
+    "transaction_issue": "Transaction issue",
+    "account": "Account",
+    "general": "General"
+  },
+  "status": {
+    "open": "Open",
+    "in_progress": "In progress",
+    "waiting_on_customer": "Waiting for you",
+    "resolved": "Resolved",
+    "closed": "Closed"
+  },
+  "myTickets": "Your messages",
+  "noTickets": "No messages yet",
+  "noTicketsBody": "When you contact us, the conversation will appear here.",
+  "new": {
+    "title": "Contact support",
+    "category": "What is it about?",
+    "transaction": "Which transaction?",
+    "transactionHint": "Choose it from your recent activity, if it's there.",
+    "noTransaction": "Not listed or not sure",
+    "subject": "Subject",
+    "description": "Tell us what happened",
+    "descriptionHint": "Include what you expected and what you saw. Never share your password.",
+    "submit": "Send message",
+    "subjects": {
+      "close": "Please close my account",
+      "email": "Please change my details"
+    }
+  },
+  "ticket": {
+    "you": "You",
+    "support": "Amana support",
+    "created": "Thank you. We have your message and will reply here.",
+    "sent": "Message sent.",
+    "openTransaction": "View the transaction",
+    "reply": "Add a message",
+    "send": "Send",
+    "closedNote": "This conversation is closed. Start a new one if you need more help."
+  },
+  "errors": {
+    "generic": "We couldn't send that. Please try again.",
+    "category": "Choose what it is about.",
+    "subject": "Write a subject of 3 to 200 characters.",
+    "description": "Tell us a little more (at least 10 characters).",
+    "message": "Write a message of 2 to 5,000 characters.",
+    "rateLimited": "You have sent several messages today. Please wait for our reply, or add to an open conversation.",
+    "transactionNotFound": "We couldn't find that transaction on your account.",
+    "closed": "This conversation is closed.",
+    "notFound": "We couldn't find that conversation."
+  }
+}

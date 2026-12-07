@@ -40,7 +40,7 @@ test("a malformed email link is refused without contacting Supabase", async ({ p
   await expect(page).toHaveURL(/\/sign-in\?link=invalid$/);
 });
 
-for (const path of ["/home", "/wallet", "/profile", "/onboarding/personal", "/onboarding/terms"]) {
+for (const path of ["/home", "/wallet", "/profile", "/profile/security", "/support", "/support/new", "/onboarding/personal", "/onboarding/terms"]) {
   test(`${path} requires signing in`, async ({ page }) => {
     await page.goto(path);
     await expect(page).toHaveURL(/\/sign-in$/);

@@ -1,0 +1,96 @@
+{
+  "title": "Profaịlụ",
+  "save": "Chekwaa",
+  "saved": "Echekwala ya.",
+  "personal": {
+    "title": "Nkọwa onwe gị",
+    "hint": "Aha, email, ekwentị na mba",
+    "name": "Aha zuru ezu",
+    "email": "Email",
+    "phone": "Ekwentị",
+    "country": "Mba",
+    "notSet": "Edebeghị ya",
+    "lockedNote": "Aha gị na mba gị sitere na nzọụkwụ nyocha njirimara gị, email gị bụkwa ihe ị ji abanye. Ịgbanwe ha, kpọtụrụ nkwado.",
+    "changeEmail": "Rịọ ka agbanwee nkọwa m",
+    "phoneTitle": "Gbanwee nọmba ekwentị gị",
+    "phoneLabel": "Nọmba ekwentị ọhụrụ",
+    "phoneHint": "Malite na + na koodu mba, ma ọ bụ tinye nọmba Naịjirịa.",
+    "phoneSubmit": "Chekwaa nọmba ekwentị",
+    "phoneSaved": "Emelitere nọmba ekwentị gị."
+  },
+  "security": {
+    "title": "Nchekwa",
+    "hint": "Okwuntụghe na ngwaọrụ ebe ị banyere",
+    "lastSignIn": "Oge ikpeazụ ị banyere {date}",
+    "passwordTitle": "Gbanwee okwuntụghe gị",
+    "passwordIntro": "Buru ụzọ tinye okwuntụghe gị ugbu a, ka anyị mara na ọ bụ gị.",
+    "current": "Okwuntụghe ugbu a",
+    "new": "Okwuntụghe ọhụrụ",
+    "newHint": "Ọ dịkarịa ala mkpụrụedemede 10, nwere mkpụrụedemede ukwu, nta na nọmba.",
+    "confirm": "Pịnye okwuntụghe ọhụrụ ọzọ",
+    "submit": "Gbanwee okwuntụghe",
+    "passwordChanged": "Agbanwela okwuntụghe gị.",
+    "everywhereTitle": "Pụọ na ngwaọrụ niile",
+    "everywhereBody": "Jiri nke a ma ọ bụrụ na ekwentị gị furu efu ma ọ bụ ị banyere na ngwaọrụ onye ọzọ. Ị ga-abanye ọzọ ebe a kwa.",
+    "everywhereSubmit": "Pụọ ebe niile"
+  },
+  "notifications": {
+    "title": "Ọkwa",
+    "hint": "Họrọ ihe anyị ga-agwa gị",
+    "intro": "Ọkwa na-apụta n'ime ngwa ahụ, n'okpuru mgbịrịgba na ihuenyo mbụ.",
+    "alwaysOn": "Na-agbanye mgbe niile",
+    "transactions": {
+      "label": "Ego na-abata na nke na-apụ",
+      "hint": "Ntinye ego ọ bụla, mgbanwe, ịkwụ ụgwọ na nkwụghachi."
+    },
+    "security": {
+      "label": "Nchekwa",
+      "hint": "Mgbanwe okwuntụghe na mpụ, ka ị hụ ihe ọ bụla na-adịghị ka ọ na-adị."
+    },
+    "cards": {
+      "label": "Ozi kaadị",
+      "hint": "Nnyefe, ịgbanye, ịkpọchi na imeghe."
+    },
+    "support": {
+      "label": "Azịza nkwado",
+      "hint": "Mgbe otu anyị zara otu n'ime ozi gị."
+    },
+    "channelNote": "Anaghị ezipụ email ma ọ bụ ozi ederede gbasara ndị a n'ihe ngosi."
+  },
+  "privacy": {
+    "title": "Nzuzo",
+    "hint": "Zoo ego fọdụrụ, data gị, imechi akaụntụ",
+    "hideBalances": {
+      "label": "Zoo ego fọdụrụ",
+      "hint": "Gosi ntụpọ kama ego na ihuenyo mbụ na nke obere akpa ego, mgbe ndị ọzọ nwere ike ịhụ ekwentị gị."
+    },
+    "keptTitle": "Ihe anyị na-edebe",
+    "kept": {
+      "details": "Aha gị, email, nọmba ekwentị na mba gị.",
+      "activity": "Obere akpa ego gị, azụmahịa, kaadị na ozi gị nye nkwado.",
+      "identity": "Na ị mechara nzọụkwụ njirimara. Anaghị anakọta nọmba njirimara ọ bụla n'ihe ngosi.",
+      "device": "Ndekọ mbanye na-echekwa akaụntụ gị."
+    },
+    "keptNote": "Anyị anaghị echekwa nọmba kaadị, CVV, BVN ma ọ bụ NIN.",
+    "closeTitle": "Mechie akaụntụ gị",
+    "closeBody": "Rịọ anyị ka anyị mechie akaụntụ gị wepụ nkọwa onwe gị. Anyị ga-akwado ya na gị tupu e wepụ ihe ọ bụla.",
+    "closeButton": "Rịọ ka emechie akaụntụ m"
+  },
+  "terms": {
+    "title": "Usoro na nzuzo",
+    "hint": "Ihe ị kwenyere na ya",
+    "accepted": "Ị kwenyere na ụdị {version} na {date}.",
+    "notAccepted": "Anyị enweghị ndekọ na ị kwenyere na usoro ahụ.",
+    "draftNote": "Amana nọ n'ọnọdụ ngosi. A ga-ebipụta Usoro Ojiji na Ọkwa Nzuzo zuru ezu tupu Amana amalite iji ezigbo ego."
+  },
+  "support": {
+    "title": "Enyemaka na nkwado",
+    "hint": "Ajụjụ, nsogbu na ozi gị"
+  },
+  "errors": {
+    "generic": "O rughị ọrụ. Biko nwaa ọzọ.",
+    "phoneRequired": "Tinye nọmba ekwentị gị.",
+    "phoneInvalid": "Lelee nọmba ahụ. Malite na + na koodu mba, ma ọ bụ tinye nọmba Naịjirịa.",
+    "currentWrong": "Nke ahụ abụghị okwuntụghe gị ugbu a."
+  }
+}

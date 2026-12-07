@@ -29,5 +29,33 @@
   "support_reply": {
     "title": "Support replied",
     "body": "There's a reply to \"{subject}\"."
+  },
+  "card_dispatched": {
+    "title": "Card on its way",
+    "body": "Your card ending in {last4} has been sent."
+  },
+  "card_delivered": {
+    "title": "Card delivered",
+    "body": "Your card ending in {last4} has arrived. Activate it to use it."
+  },
+  "card_activated": {
+    "title": "Card ready",
+    "body": "Your card ending in {last4} is ready to use."
+  },
+  "card_frozen": {
+    "title": "Card frozen",
+    "body": "Your card ending in {last4} is frozen. Payments are blocked."
+  },
+  "card_unfrozen": {
+    "title": "Card unfrozen",
+    "body": "Your card ending in {last4} can be used again."
+  },
+  "password_changed": {
+    "title": "Password changed",
+    "body": "Your password was changed. If this wasn't you, contact support."
+  },
+  "signed_out_everywhere": {
+    "title": "Signed out on all devices",
+    "body": "You were signed out everywhere. If this wasn't you, change your password."
   }
 }

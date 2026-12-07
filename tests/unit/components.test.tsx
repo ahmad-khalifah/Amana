@@ -29,6 +29,12 @@ describe("MoneyAmount", () => {
     expect(bdi.textContent).not.toMatch(/[٠-٩]/);
   });
 
+  it("hides the figure when balances are hidden, and says so to screen readers", () => {
+    const { container } = withLocale("en", { common: { balanceHidden: "Balance hidden" } }, <MoneyAmount minor={425000n} currency="SAR" masked />);
+    expect(container.textContent).not.toMatch(/4,?250/);
+    expect(screen.getByText("Balance hidden").className).toContain("sr-only");
+  });
+
   it("accepts the string amounts the database returns", () => {
     withLocale("en", {}, <MoneyAmount minor="125050" currency="NGN" />);
     expect(screen.getByText("₦1,250.50")).toBeTruthy();

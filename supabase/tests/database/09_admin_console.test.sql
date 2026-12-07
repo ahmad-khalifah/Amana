@@ -7,6 +7,7 @@ insert into auth.users (id, email, email_confirmed_at) values
   ('11111111-1111-4111-8111-111111111111', 'amina@example.test', now()),
   ('aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa', 'support@example.test', now()),
   ('cccccccc-cccc-4ccc-8ccc-cccccccccccc', 'super@example.test', now());
+update public.profiles set onboarding_status = 'completed';
 insert into public.user_roles (user_id, role) values
   ('aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa', 'support_agent'),
   ('cccccccc-cccc-4ccc-8ccc-cccccccccccc', 'super_admin');
@@ -21,8 +22,7 @@ grant select on dep to authenticated;
 -- The customer opens a support ticket about the deposit.
 set local role authenticated;
 set local request.jwt.claims = '{"sub": "11111111-1111-4111-8111-111111111111", "role": "authenticated", "aal": "aal1"}';
-insert into public.support_tickets (user_id, category, subject, description, related_transaction_id)
-values ('11111111-1111-4111-8111-111111111111', 'transaction_issue', 'Deposit question', 'Where did this come from?', (select id from dep));
+select public.create_support_ticket('transaction_issue', 'Deposit question', 'Where did this come from?', (select id from dep));
 
 -- Customers, even with MFA, have no access.
 set local request.jwt.claims = '{"sub": "11111111-1111-4111-8111-111111111111", "role": "authenticated", "aal": "aal2"}';
@@ -69,8 +69,8 @@ reset role;
 select is((select count(*) from public.notifications where title_key = 'notifications.support_reply.title'), 1::bigint,
   'the customer is notified of the reply');
 select is((select array_agg(action order by id)::text from public.audit_logs where action like 'admin.%' or action like 'support.%'),
-  '{admin.transaction_viewed,admin.transaction_viewed,admin.customer_viewed,support.replied,support.ticket_updated}',
-  'views, replies and ticket changes are in the audit log');
+  '{support.ticket_created,admin.transaction_viewed,admin.transaction_viewed,admin.customer_viewed,support.replied,support.ticket_updated}',
+  'the new ticket, views, replies and ticket changes are in the audit log');
 
 select * from finish();
 rollback;
