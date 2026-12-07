@@ -34,7 +34,7 @@ async function Content({ params }: { params: PageProps<"/[locale]/admin/rates">[
     <AdminShell active="rates" roles={staff.roles} title={t("rates.title")}>
       <div className="flex max-w-3xl flex-col gap-8">
         <p className="text-sm text-muted-foreground">{t("rates.note")}</p>
-        <section className="grid gap-4 md:grid-cols-2">
+        <section className="grid grid-cols-1 gap-4 md:grid-cols-2">
           <div className="flex flex-col gap-3 rounded-[var(--radius-card)] border border-border bg-surface p-5">
             <h2 className="text-lg font-semibold">{t("rates.currentRate")}</h2>
             <p className="tabular text-2xl font-semibold" data-testid="current-rate">

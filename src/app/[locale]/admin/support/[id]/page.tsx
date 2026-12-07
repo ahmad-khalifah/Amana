@@ -35,7 +35,7 @@ async function Content({ params }: { params: PageProps<"/[locale]/admin/support/
 
   return (
     <AdminShell active="support" roles={staff.roles} title={ticket.subject}>
-      <div className="grid max-w-5xl gap-8 lg:grid-cols-[2fr_1fr]">
+      <div className="grid grid-cols-1 max-w-5xl gap-8 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)]">
         <section className="flex flex-col gap-4">
           <article className="rounded-[var(--radius-card)] border border-border bg-surface p-4">
             <p className="mb-2 text-sm text-muted-foreground">

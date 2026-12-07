@@ -25,7 +25,7 @@ async function Content() {
     <>
       <PageHeader title={t("title")} />
       <div className="flex flex-col gap-4 px-5 pb-10 md:px-8">
-        <div className="grid gap-4 md:grid-cols-2">
+        <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
           {wallets.map((w) => (
             <WalletCard key={w.walletId} wallet={w} />
           ))}
