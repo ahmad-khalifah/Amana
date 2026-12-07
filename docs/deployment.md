@@ -56,6 +56,6 @@ exchange to riyal, get a virtual card, open Profile → Help and support, and se
   headers including the Content-Security-Policy are present, and there are no runtime errors.
 - The production-slot build from `main` was cancelled and is held by the Ignored Build Step until
   you approve it.
-- GitHub Actions had a major outage on 7 December, so CI (including the browser journey) did not
-  run for PRs #12 to #14. Lint, types, unit tests, the build and all pgTAP files passed locally.
-  Re-run CI on `main` once Actions recover.
+- GitHub Actions had an outage while PRs #12 to #14 merged. Once it recovered, the browser journey
+  found two test problems (the phone number moved to Personal details, and the demo banner is also a
+  status message); both were fixed in PR #15, and all three CI jobs (app, database, journey) pass.
