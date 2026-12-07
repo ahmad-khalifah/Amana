@@ -306,7 +306,7 @@ test("admin: hidden from customers, MFA for staff, then the console", async ({ p
   await expect(page.getByTestId("entries").locator("tbody tr")).toHaveCount(2);
   await expect(page.getByTestId("entries")).toContainText("Card settlement");
   const layout = await page.evaluate(() => {
-    const box = (el: Element | null) => (el ? Object.values(el.getBoundingClientRect().toJSON()).map(Math.round) : null);
+    const box = (el: Element | null) => { if (!el) return null; const r = el.getBoundingClientRect(); return [r.x, r.y, r.width, r.height].map(Math.round); };
     const button = [...document.querySelectorAll("button")].filter((b) => b.textContent?.includes("Reverse transaction"));
     return {
       buttons: button.map(box),
