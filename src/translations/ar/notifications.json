@@ -25,5 +25,9 @@
   "refund": {
     "title": "تم استرداد مبلغ",
     "body": "تم استرداد {amount} إلى محفظة {currency}."
+  },
+  "support_reply": {
+    "title": "ردّ فريق الدعم",
+    "body": "يوجد ردّ على \"{subject}\"."
   }
 }

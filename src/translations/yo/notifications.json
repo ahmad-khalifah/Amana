@@ -25,5 +25,9 @@
   "refund": {
     "title": "A ti dá owó padà",
     "body": "A ti dá {amount} padà sí àpamọ́wọ́ {currency} rẹ."
+  },
+  "support_reply": {
+    "title": "Ìrànlọ́wọ́ ti fèsì",
+    "body": "Èsì wà fún \"{subject}\"."
   }
 }

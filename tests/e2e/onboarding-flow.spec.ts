@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { latestEmailHtml, linkFrom } from "./helpers";
+import { grantRoleForTest, latestEmailHtml, linkFrom, totp } from "./helpers";
 
 /**
  * The whole customer journey against a real local Supabase stack: sign up, confirm by email link,
@@ -9,6 +9,11 @@ import { latestEmailHtml, linkFrom } from "./helpers";
 test.skip(!process.env.E2E_SUPABASE, "needs a local Supabase stack (E2E_SUPABASE=1)");
 test.describe.configure({ mode: "serial" });
 
+/** Fails if anything on the page is wider than the screen (the phone would then shrink the page). */
+async function fitsScreen(page: import("@playwright/test").Page) {
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(page.viewportSize()!.width);
+}
+
 /** Screenshots of each step, uploaded by CI for design review. */
 async function shot(page: import("@playwright/test").Page, name: string) {
   await page.screenshot({ path: `test-results/journey/${name}.png`, fullPage: true });
@@ -17,6 +22,8 @@ async function shot(page: import("@playwright/test").Page, name: string) {
 const email = `amina.${Date.now()}.${Math.floor(Math.random() * 1e6)}@example.test`;
 const password = "Kept1nTrust";
 const newPassword = "Kept1nTrust2";
+/** Set by the admin test; the password reset after it must pass the two-step code. */
+let adminTotpSecret = "";
 
 test("sign up, confirm the email and finish onboarding", async ({ page }, info) => {
   test.skip(info.project.name !== "phone", "one journey is enough");
@@ -263,6 +270,85 @@ test("demo cards: virtual, physical delivery, freeze and payments", async ({ pag
   await expect(page.getByTestId("card-overview")).toBeVisible();
 });
 
+test("admin: hidden from customers, MFA for staff, then the console", async ({ page }, info) => {
+  test.skip(info.project.name !== "phone", "one journey is enough");
+  await page.goto("/sign-in");
+  await page.getByLabel("Email address").fill(email);
+  await page.getByLabel("Password").fill(password);
+  await page.getByRole("button", { name: "Sign in" }).click();
+  await expect(page).toHaveURL(/\/home$/);
+
+  // A customer gets a plain 404, not an MFA prompt: the admin area is not advertised.
+  await page.goto("/admin");
+  await expect(page.getByText("This page could not be found.")).toBeVisible();
+  await page.goto("/admin/mfa");
+  await expect(page.getByText("This page could not be found.")).toBeVisible();
+
+  // Make this account a super admin (as an operator would, with SQL), then sign in to the admin area.
+  await grantRoleForTest(email, "super_admin");
+  await page.goto("/admin");
+  await expect(page).toHaveURL(/\/admin\/mfa$/);
+  await page.getByRole("button", { name: "Set up authenticator app" }).click();
+  const secret = (await page.getByTestId("totp-secret").textContent())!.trim();
+  adminTotpSecret = secret;
+  await shot(page, "24-admin-mfa");
+  await page.getByLabel("6-digit code").fill("000000");
+  await page.getByRole("button", { name: "Verify and continue" }).click();
+  await expect(page.getByText("That code didn't work.")).toBeVisible();
+  await page.getByLabel("6-digit code").fill(await totp(secret));
+  await page.getByRole("button", { name: "Verify and continue" }).click();
+  await expect(page).toHaveURL(/\/admin$/);
+  await expect(page.getByTestId("integrity")).toContainText("Balanced.");
+  await expect(page.getByTestId("live-postings")).toHaveText("Off: demo mode only");
+  await fitsScreen(page);
+  await shot(page, "25-admin-overview");
+
+  // Customers and their record.
+  await page.goto(`/admin/customers?q=${encodeURIComponent(email)}`);
+  await page.getByTestId("customers").getByRole("link").first().click();
+  await expect(page.getByTestId("customer-account")).toContainText(email);
+  await fitsScreen(page);
+  await shot(page, "26-admin-customer");
+
+  // Transactions and the ledger view; a reversal needs a reason.
+  await page.goto("/admin/transactions?type=card_payment");
+  await page.getByTestId("admin-transactions").getByRole("link").first().click();
+  await expect(page.getByTestId("entries").locator("tbody tr")).toHaveCount(2);
+  await expect(page.getByTestId("entries")).toContainText("Card settlement");
+  await fitsScreen(page);
+  await page.getByRole("button", { name: "Reverse transaction" }).click();
+  await expect(page.getByText("Give a reason of at least 10 characters and tick the confirmation.")).toBeVisible();
+  await shot(page, "27-admin-transaction");
+
+  // Demo rates: set a new rate, see it and its audit entry, then put the old one back.
+  await page.goto("/admin/rates");
+  await expect(page.getByTestId("current-rate")).toContainText("1 NGN = 0.0025 SAR");
+  await fitsScreen(page);
+  await page.getByLabel("New rate (riyal per naira)").fill("0.0026");
+  await page.getByRole("button", { name: "Set rate" }).click();
+  await expect(page.getByText("Rate saved. New quotes use it from now on.")).toBeVisible();
+  await expect(page.getByTestId("current-rate")).toContainText("0.0026");
+  await page.getByLabel("New rate (riyal per naira)").fill("0.0025");
+  await page.getByRole("button", { name: "Set rate" }).click();
+  await expect(page.getByTestId("current-rate")).toContainText("0.0025");
+  await page.goto("/admin/audit?action=fx.");
+  await expect(page.getByTestId("audit")).toContainText("fx.rate_set");
+  await page.goto("/admin/audit?action=admin.");
+  await expect(page.getByTestId("audit")).toContainText("admin.customer_viewed");
+  await fitsScreen(page);
+  await shot(page, "28-admin-audit");
+
+  await page.goto("/admin/staff");
+  await expect(page.getByTestId("staff")).toContainText(email);
+  await fitsScreen(page);
+  await page.goto("/admin/wallets");
+  await expect(page.getByTestId("admin-wallets")).toContainText("SAR");
+  await fitsScreen(page);
+  await page.goto("/admin/cards");
+  await expect(page.getByTestId("admin-cards")).toContainText("Virtual card");
+  await fitsScreen(page);
+});
+
 test("reset the password by email link", async ({ page }, info) => {
   test.skip(info.project.name !== "phone", "one journey is enough");
   await page.goto("/forgot-password");
@@ -272,6 +358,13 @@ test("reset the password by email link", async ({ page }, info) => {
 
   const html = await latestEmailHtml(email);
   await page.goto(linkFrom(html, "type=recovery"));
+  if (adminTotpSecret) {
+    // This account now has two-step sign-in: the code comes before the new password.
+    await expect(page).toHaveURL(/\/admin\/mfa\?next=reset-password$/);
+    await expect(page.getByText("Your account uses two-step sign-in.")).toBeVisible();
+    await page.getByLabel("6-digit code").fill(await totp(adminTotpSecret));
+    await page.getByRole("button", { name: "Verify and continue" }).click();
+  }
   await expect(page).toHaveURL(/\/reset-password$/);
   await page.getByLabel("New password", { exact: true }).fill(newPassword);
   await page.getByLabel("Repeat the new password").fill(newPassword);

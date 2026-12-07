@@ -115,6 +115,7 @@ export async function updatePassword(_prev: FormState, form: FormData): Promise<
   if (!parsed.success) return { status: "error", errors: fieldErrors(parsed.error) };
   const supabase = await createSupabaseServerClient();
   const { error } = await supabase.auth.updateUser({ password: parsed.data.password });
+  if (error?.code === "insufficient_aal") redirect("/admin/mfa?next=reset-password");
   if (error) return { status: "error", message: authMessage(error.code) };
   redirect("/onboarding");
 }

@@ -34,6 +34,12 @@ export const LEDGER_ERROR_CODES = [
   "delivery_complete",
   "not_a_demo_delivery",
   "invalid_merchant",
+  "transaction_not_found",
+  "cannot_reverse_a_reversal",
+  "cannot_revoke_own_super_admin",
+  "ticket_not_found",
+  "invalid_message",
+  "profile_not_found",
 ] as const;
 
 export type LedgerErrorCode = (typeof LEDGER_ERROR_CODES)[number] | "unexpected";

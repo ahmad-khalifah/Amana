@@ -25,5 +25,9 @@
   "refund": {
     "title": "An dawo da kuɗi",
     "body": "An dawo da {amount} cikin walat ɗin {currency} ɗinku."
+  },
+  "support_reply": {
+    "title": "Tallafi ya amsa",
+    "body": "Akwai amsa ga \"{subject}\"."
   }
 }

@@ -1,8 +1,10 @@
 import { Suspense, use } from "react";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { LogOut } from "lucide-react";
+import Link from "next/link";
+import { LogOut, ShieldCheck } from "lucide-react";
 import type { AppLocale } from "@/lib/i18n/config";
 import { requireCompletedViewer } from "@/features/onboarding/state";
+import { getStaffContext } from "@/lib/auth/require";
 import { signOut } from "@/features/auth/actions";
 import { AppShell, PageHeader } from "@/components/layout/AppShell";
 import { Card } from "@/components/ui/card";
@@ -25,6 +27,8 @@ async function Content() {
   const viewer = await requireCompletedViewer();
   const t = await getTranslations("ui.profile");
   const ta = await getTranslations("auth");
+  const { roles } = await getStaffContext();
+  const tAdmin = await getTranslations("admin");
   return (
     <>
       <PageHeader title={t("title")} />
@@ -47,6 +51,14 @@ async function Content() {
             </div>
           </dl>
         </Card>
+        {roles.length ? (
+          <Button asChild variant="secondary" block>
+            <Link href="/admin">
+              <ShieldCheck aria-hidden />
+              {tAdmin("badge")}
+            </Link>
+          </Button>
+        ) : null}
         <form action={signOut}>
           <Button type="submit" variant="secondary" block>
             <LogOut aria-hidden className="rtl:-scale-x-100" />
