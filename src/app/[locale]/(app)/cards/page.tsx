@@ -37,7 +37,7 @@ async function Content() {
         <p className="text-sm text-muted-foreground">{t("notPayment")}</p>
 
         {cards.length ? (
-          <ul className="grid gap-6 md:grid-cols-2">
+          <ul className="grid grid-cols-1 gap-6 md:grid-cols-2">
             {cards.map((card) => (
               <li key={card.id}>
                 <Link href={`/cards/${card.id}`} className="flex flex-col gap-3 rounded-2xl p-1 hover:bg-surface-muted/60">
@@ -61,7 +61,7 @@ async function Content() {
         )}
 
         {!has("virtual") || !has("physical") ? (
-          <div className="grid gap-4 md:grid-cols-2">
+          <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
             {!has("virtual") ? (
               <Card className="flex flex-col gap-3">
                 <h2 className="text-lg font-semibold">{t("types.virtual")}</h2>

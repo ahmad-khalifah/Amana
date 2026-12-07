@@ -34,7 +34,7 @@ export default function DesignSystemPage({ params }: PageProps<"/[locale]/design
         <p className="max-w-2xl text-base text-muted-foreground">{t("designSystem.intro")}</p>
 
         <Section title={t("designSystem.cards")}>
-          <div className="grid gap-4 md:grid-cols-2">
+          <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
             <div className="relative overflow-hidden rounded-[var(--radius-card)] bg-primary p-5 text-primary-foreground">
               <LogoSymbol tone="reversed" className="absolute -bottom-10 -end-6 h-40 opacity-10" />
               <p className="text-sm text-[#a9bdb3]">{t("designSystem.balanceLabel")}</p>
@@ -92,7 +92,7 @@ export default function DesignSystemPage({ params }: PageProps<"/[locale]/design
         <InteractiveExamples />
 
         <Section title={t("designSystem.states")}>
-          <div className="grid gap-4 md:grid-cols-3">
+          <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
             <Card>
               <EmptyState icon={<ReceiptText />} title={t("states.emptyTitle")} body={t("states.emptyBody")} />
             </Card>

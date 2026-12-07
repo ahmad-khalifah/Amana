@@ -72,7 +72,7 @@ async function Dashboard() {
           <p className="text-sm text-muted-foreground">{rate ? tw("totalNote") : tw("totalNoRate")}</p>
         </section>
 
-        <section aria-label={tw("title")} className="grid gap-4 md:grid-cols-2">
+        <section aria-label={tw("title")} className="grid grid-cols-1 gap-4 md:grid-cols-2">
           {wallets.map((w) => (
             <WalletCard key={w.walletId} wallet={w} />
           ))}
@@ -96,7 +96,7 @@ async function Dashboard() {
           </ul>
         </section>
 
-        <div className="grid gap-6 lg:grid-cols-[2fr_1fr]">
+        <div className="grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)]">
           <section aria-labelledby="recent-heading" className="flex flex-col gap-2">
             <div className="flex items-center justify-between">
               <h2 id="recent-heading" className="text-lg font-semibold">
@@ -155,7 +155,7 @@ function HomeSkeleton() {
     <div aria-busy="true" className="flex flex-col gap-6 px-5 pt-6 md:px-8">
       <Skeleton className="h-8 w-1/2" />
       <Skeleton className="h-12 w-2/3" />
-      <div className="grid gap-4 md:grid-cols-2">
+      <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
         <Skeleton className="h-28" />
         <Skeleton className="h-28" />
       </div>

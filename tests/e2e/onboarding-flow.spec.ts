@@ -104,6 +104,7 @@ test("wallets, demo money, history and notifications", async ({ page, context },
   await expect(page.getByTestId("total-balance")).toContainText("₦500,000.00");
   await expect(page.getByRole("link", { name: /Demo funding \(NGN\)/ })).toBeVisible();
   await expect(page.getByTestId("unread-count")).toHaveText("1");
+  await fitsScreen(page);
   await shot(page, "09-dashboard");
 
   // Add demo money, with a bad amount first.
@@ -150,9 +151,14 @@ test("wallets, demo money, history and notifications", async ({ page, context },
   await context.addCookies([{ name: "NEXT_LOCALE", value: "ar", url: page.url() }]);
   await page.goto("/transactions");
   await expect(page.locator("html")).toHaveAttribute("dir", "rtl");
+  await fitsScreen(page);
   await expect(page.getByTestId("history")).toContainText("25,000.50");
   await expect(page.getByTestId("history")).not.toContainText(/[٠-٩]/);
   await shot(page, "15-history-ar");
+  await page.goto("/home");
+  await expect(page.getByTestId("total-balance")).toBeVisible();
+  await fitsScreen(page);
+  await shot(page, "15b-home-ar");
 });
 
 test("exchange naira to riyal", async ({ page }, info) => {
@@ -184,6 +190,7 @@ test("exchange naira to riyal", async ({ page }, info) => {
   await expect(page.getByTestId("quote")).toContainText("₦101,000.00");
   await expect(page.getByTestId("quote")).toContainText("₦424,000.50");
   await expect(page.getByTestId("countdown")).toContainText(/Rate held for [01]:\d\d/);
+  await fitsScreen(page);
   await shot(page, "17-exchange-review");
   await page.getByRole("button", { name: "Confirm exchange" }).click();
 
@@ -225,6 +232,7 @@ test("demo cards: virtual, physical delivery, freeze and payments", async ({ pag
   await expect(face).toContainText(/•••• •••• •••• \d{4}/);
   await expect(face).toContainText("••/••");
   await expect(face).not.toContainText(/visa|mastercard/i);
+  await fitsScreen(page);
   await shot(page, "20-card-virtual");
 
   // Pay SAR 50.00 at a demo hotel.
@@ -268,6 +276,7 @@ test("demo cards: virtual, physical delivery, freeze and payments", async ({ pag
   await expect(page.getByTestId("wallet-balance")).toContainText("200.00");
   await page.goto("/home");
   await expect(page.getByTestId("card-overview")).toBeVisible();
+  await fitsScreen(page);
 });
 
 test("admin: hidden from customers, MFA for staff, then the console", async ({ page }, info) => {

@@ -35,7 +35,7 @@ async function Content({ params }: { params: PageProps<"/[locale]/admin">["param
           <Stat label={t("overview.openTickets")} value={o.open_tickets} />
         </section>
 
-        <section className="grid gap-4 md:grid-cols-2">
+        <section className="grid grid-cols-1 gap-4 md:grid-cols-2">
           <div className="flex flex-col gap-2 rounded-[var(--radius-card)] border border-border bg-surface p-5" data-testid="integrity">
             <h2 className="text-lg font-semibold">{t("overview.integrity")}</h2>
             <p className={integrityOk ? "font-semibold text-success" : "font-semibold text-danger"}>
@@ -52,7 +52,7 @@ async function Content({ params }: { params: PageProps<"/[locale]/admin">["param
           </div>
         </section>
 
-        <section className="grid gap-4 md:grid-cols-2">
+        <section className="grid grid-cols-1 gap-4 md:grid-cols-2">
           <div className="flex flex-col gap-2 rounded-[var(--radius-card)] border border-border bg-surface p-5">
             <h2 className="text-lg font-semibold">{t("overview.onboarding")}</h2>
             <dl className="flex flex-col divide-y divide-border">
