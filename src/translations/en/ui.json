@@ -47,7 +47,12 @@
     "greeting": "Hello, {name}",
     "wallets": "Your wallets",
     "ngnWallet": "Naira wallet",
-    "sarWallet": "Riyal wallet"
+    "sarWallet": "Riyal wallet",
+    "quickActions": "Quick actions",
+    "recent": "Recent activity",
+    "seeAll": "See all",
+    "cardTitle": "Your card",
+    "cardBody": "Virtual demo cards arrive in a later phase. No real card is issued."
   },
   "comingSoon": {
     "title": "Coming in the next phase",

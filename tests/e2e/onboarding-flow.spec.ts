@@ -85,6 +85,69 @@ test("sign in again, with a wrong password first", async ({ page }, info) => {
   await expect(page.getByTestId("wallet-NGN")).toContainText("₦500,000.00");
 });
 
+test("wallets, demo money, history and notifications", async ({ page, context }, info) => {
+  test.skip(info.project.name !== "phone", "one journey is enough");
+  await page.goto("/sign-in");
+  await page.getByLabel("Email address").fill(email);
+  await page.getByLabel("Password").fill(password);
+  await page.getByRole("button", { name: "Sign in" }).click();
+  await expect(page).toHaveURL(/\/home$/);
+
+  // Dashboard: total, recent activity and the welcome notification.
+  await expect(page.getByTestId("total-balance")).toContainText("₦500,000.00");
+  await expect(page.getByRole("link", { name: /Demo funding \(NGN\)/ })).toBeVisible();
+  await expect(page.getByTestId("unread-count")).toHaveText("1");
+  await shot(page, "09-dashboard");
+
+  // Add demo money, with a bad amount first.
+  await page.getByRole("link", { name: "Add money" }).first().click();
+  await expect(page).toHaveURL(/\/wallet\/NGN\/add$/);
+  await page.getByLabel("Amount in naira").fill("12.345");
+  await page.getByRole("button", { name: "Add demo money" }).click();
+  await expect(page.getByText("Naira amounts can have at most 2 decimal places")).toBeVisible();
+  await page.getByLabel("Amount in naira").fill("25,000.50");
+  await shot(page, "10-add-money");
+  await page.getByRole("button", { name: "Add demo money" }).click();
+
+  // Receipt.
+  await expect(page).toHaveURL(/\/transactions\/[0-9a-f-]{36}\?added=1$/);
+  await expect(page.getByText("Demo money added to your naira wallet.")).toBeVisible();
+  await expect(page.getByTestId("reference")).toHaveText(/\S{6,}/);
+  await expect(page.getByText("₦25,000.50").first()).toBeVisible();
+  await shot(page, "11-receipt");
+
+  // Wallet detail and filtered history.
+  await page.goto("/wallet/NGN");
+  await expect(page.getByTestId("wallet-balance")).toContainText("₦525,000.50");
+  await shot(page, "12-wallet-ngn");
+  await page.goto("/transactions?type=deposit");
+  await expect(page.getByTestId("history").getByRole("listitem")).toHaveCount(2);
+  await page.getByRole("link", { name: "SAR", exact: true }).click();
+  await expect(page.getByText("Nothing matches these filters")).toBeVisible();
+  await page.getByRole("link", { name: "All types" }).click();
+  await page.getByRole("link", { name: "All currencies" }).click();
+  await expect(page).toHaveURL(/\/transactions$/);
+  await shot(page, "13-history");
+
+  // Notifications: one per posting, then all read.
+  await page.goto("/notifications");
+  await expect(page.getByText("Demo money added")).toHaveCount(2);
+  await expect(page.getByText("₦25,000.50 was added to your NGN wallet.")).toBeVisible();
+  await shot(page, "14-notifications");
+  await page.getByRole("button", { name: "Mark all as read" }).click();
+  await expect(page.getByRole("button", { name: "Mark all as read" })).toHaveCount(0);
+  await page.goto("/home");
+  await expect(page.getByTestId("unread-count")).toHaveCount(0);
+
+  // Arabic: right to left, Latin digits for money.
+  await context.addCookies([{ name: "NEXT_LOCALE", value: "ar", url: page.url() }]);
+  await page.goto("/transactions");
+  await expect(page.locator("html")).toHaveAttribute("dir", "rtl");
+  await expect(page.getByTestId("history")).toContainText("25,000.50");
+  await expect(page.getByTestId("history")).not.toContainText(/[٠-٩]/);
+  await shot(page, "15-history-ar");
+});
+
 test("reset the password by email link", async ({ page }, info) => {
   test.skip(info.project.name !== "phone", "one journey is enough");
   await page.goto("/forgot-password");

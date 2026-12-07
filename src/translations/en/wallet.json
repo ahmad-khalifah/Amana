@@ -1,0 +1,30 @@
+{
+  "title": "Wallets",
+  "total": "Total balance",
+  "totalNote": "Estimated in naira at today's demo rate.",
+  "totalNoRate": "Naira balance only. No demo rate is available.",
+  "disclosure": "Demo wallet. Balances are simulated and no real money is held.",
+  "sarByExchange": "Riyal comes in by exchanging naira.",
+  "details": "Currency details",
+  "code": "Currency code",
+  "decimals": "Decimal places",
+  "activity": "Wallet activity",
+  "names": {
+    "NGN": "Naira wallet",
+    "SAR": "Riyal wallet"
+  },
+  "add": {
+    "title": "Add money",
+    "body": "Add demo naira to try Amana. This is simulated funding; no bank account or card is charged.",
+    "amount": "Amount in naira",
+    "hint": "For example 25,000. Up to ₦5,000,000.00 at a time.",
+    "submit": "Add demo money"
+  },
+  "errors": {
+    "generic": "Something went wrong. Nothing was added. Please try again.",
+    "amountInvalid": "Enter an amount greater than zero, for example 25,000",
+    "tooManyDecimals": "Naira amounts can have at most 2 decimal places",
+    "limit": "This is above your demo limit. Try a smaller amount.",
+    "rateLimited": "Too many requests. Wait a minute and try again."
+  }
+}

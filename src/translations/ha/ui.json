@@ -47,7 +47,12 @@
     "greeting": "Sannu, {name}",
     "wallets": "Walat ɗinka",
     "ngnWallet": "Walat ɗin Naira",
-    "sarWallet": "Walat ɗin Riyal"
+    "sarWallet": "Walat ɗin Riyal",
+    "quickActions": "Ayyuka masu sauri",
+    "recent": "Ayyukan baya-bayan nan",
+    "seeAll": "Duba duka",
+    "cardTitle": "Katin ku",
+    "cardBody": "Katunan gwaji na intanet za su zo a mataki na gaba. Ba a fitar da kati na gaske ba."
   },
   "comingSoon": {
     "title": "Yana zuwa a mataki na gaba",

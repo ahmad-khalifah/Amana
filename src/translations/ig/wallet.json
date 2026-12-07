@@ -1,0 +1,30 @@
+{
+  "title": "Akpa ego",
+  "total": "Ngụkọta ego",
+  "totalNote": "E mere atụmatụ ya na naira site na ọnụego ule nke taa.",
+  "totalNoRate": "Ego naira naanị. Enweghị ọnụego ule.",
+  "disclosure": "Akpa ego ule. Ego dị n'ime ya abụghị ezigbo ego.",
+  "sarByExchange": "Riyal na-abata site n'ịgbanwe naira.",
+  "details": "Nkọwa ego",
+  "code": "Koodu ego",
+  "decimals": "Ebe ntụpọ",
+  "activity": "Ihe omume akpa ego",
+  "names": {
+    "NGN": "Akpa ego naira",
+    "SAR": "Akpa ego riyal"
+  },
+  "add": {
+    "title": "Tinye ego",
+    "body": "Tinye naira ule iji nwalee Amana. Nke a bụ ego ule; ọ dịghị ihe a na-ewepụ n'ụlọ akụ ma ọ bụ kaadị.",
+    "amount": "Ego na naira",
+    "hint": "Dịka ọmụmaatụ 25,000. Ruo ₦5,000,000.00 n'otu oge.",
+    "submit": "Tinye ego ule"
+  },
+  "errors": {
+    "generic": "Ihe adịghị mma mere. Etinyeghị ihe ọ bụla. Biko nwaa ọzọ.",
+    "amountInvalid": "Tinye ego karịrị efu, dịka 25,000",
+    "tooManyDecimals": "Ego naira nwere ike inwe naanị ebe ntụpọ 2",
+    "limit": "Nke a karịrị oke ule gị. Nwaa obere ego.",
+    "rateLimited": "Arịrịọ adịla ọtụtụ. Chere otu nkeji wee nwaa ọzọ."
+  }
+}

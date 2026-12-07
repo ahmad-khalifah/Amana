@@ -9,6 +9,7 @@ export const CURRENCIES = {
 } as const;
 
 export type CurrencyCode = keyof typeof CURRENCIES;
+export const CURRENCY_CODES = Object.keys(CURRENCIES) as CurrencyCode[];
 
 export function isCurrencyCode(value: string): value is CurrencyCode {
   return Object.prototype.hasOwnProperty.call(CURRENCIES, value);

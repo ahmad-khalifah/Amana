@@ -1,0 +1,30 @@
+{
+  "title": "Àwọn àpamọ́wọ́",
+  "total": "Àpapọ̀ owó",
+  "totalNote": "A ṣe ìṣirò rẹ̀ ní náírà pẹ̀lú ìdíyelé àdánwò ti òní.",
+  "totalNoRate": "Owó náírà nìkan. Kò sí ìdíyelé àdánwò.",
+  "disclosure": "Àpamọ́wọ́ àdánwò ni. Owó inú rẹ̀ kì í ṣe ti gidi.",
+  "sarByExchange": "Riyal máa ń wọlé nípa pípààrọ̀ náírà.",
+  "details": "Àlàyé owó",
+  "code": "Kóòdù owó",
+  "decimals": "Ibi lẹ́yìn àmì ìdá",
+  "activity": "Ìṣẹ̀lẹ̀ àpamọ́wọ́",
+  "names": {
+    "NGN": "Àpamọ́wọ́ náírà",
+    "SAR": "Àpamọ́wọ́ riyal"
+  },
+  "add": {
+    "title": "Fi owó kún un",
+    "body": "Fi náírà àdánwò kún un láti gbìyànjú Amana. Owó àdánwò ni; a kò gba ohunkóhun lọ́wọ́ báǹkì tàbí káàdì.",
+    "amount": "Iye ní náírà",
+    "hint": "Fún àpẹẹrẹ 25,000. Títí dé ₦5,000,000.00 lẹ́ẹ̀kan.",
+    "submit": "Fi owó àdánwò kún un"
+  },
+  "errors": {
+    "generic": "Ìṣòro kan wáyé. A kò fi nǹkan kún un. Jọ̀ọ́ gbìyànjú lẹ́ẹ̀kan sí i.",
+    "amountInvalid": "Tẹ iye tó ju òdo lọ, fún àpẹẹrẹ 25,000",
+    "tooManyDecimals": "Iye náírà kò lè ní ju ibi méjì lẹ́yìn àmì ìdá lọ",
+    "limit": "Èyí ju òpin àdánwò rẹ lọ. Gbìyànjú iye tó kéré sí i.",
+    "rateLimited": "Ìbéèrè ti pọ̀ jù. Dúró fún ìṣẹ́jú kan kí o tún gbìyànjú."
+  }
+}

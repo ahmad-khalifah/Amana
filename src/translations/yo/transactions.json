@@ -9,5 +9,43 @@
     "demoDeposit": "Owó àdánwò ({currency})",
     "exchange": "Pàṣípààrọ̀ {from} sí {to}",
     "reversal": "Ìdápadà {original_reference}"
+  },
+  "types": {
+    "deposit": "Ìfowópamọ́",
+    "withdrawal": "Ìyọwó",
+    "exchange": "Pàṣípààrọ̀",
+    "card_payment": "Ìsanwó káàdì",
+    "refund": "Ìdápadà owó",
+    "fee": "Owó iṣẹ́",
+    "reversal": "Ìyípadà"
+  },
+  "filters": {
+    "currency": "Ṣà á nípa owó",
+    "type": "Ṣà á nípa irú",
+    "allCurrencies": "Gbogbo owó",
+    "allTypes": "Gbogbo irú",
+    "noneTitle": "Kò sí ohun tó bá àṣàyàn yìí mu",
+    "noneBody": "Gbìyànjú owó tàbí irú mìíràn."
+  },
+  "pagination": {
+    "older": "Àwọn ìdúnàádúrà àtijọ́",
+    "newest": "Padà sí tuntun"
+  },
+  "detail": {
+    "title": "Àlàyé ìdúnàádúrà",
+    "added": "A ti fi owó àdánwò kún àpamọ́wọ́ náírà rẹ.",
+    "demo": "Àdánwò",
+    "reference": "Nọ́mbà ìtọ́kasí",
+    "copy": "Dà á kọ",
+    "copied": "A ti dà á kọ",
+    "type": "Irú",
+    "amount": "Iye",
+    "currency": "Owó",
+    "received": "Tí a gbà",
+    "fee": "Owó iṣẹ́",
+    "rate": "Ìdíyelé àdánwò",
+    "date": "Ọjọ́ àti àkókò",
+    "status": "Ipò",
+    "demoNote": "Ìdúnàádúrà àdánwò ni. Kò sí owó gidi tó yí padà. Sọ nọ́mbà ìtọ́kasí tí o bá kàn sí ìrànlọ́wọ́."
   }
 }

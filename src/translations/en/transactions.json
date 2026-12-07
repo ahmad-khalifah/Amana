@@ -9,5 +9,43 @@
     "demoDeposit": "Demo funding ({currency})",
     "exchange": "Exchange {from} to {to}",
     "reversal": "Reversal of {original_reference}"
+  },
+  "types": {
+    "deposit": "Deposit",
+    "withdrawal": "Withdrawal",
+    "exchange": "Exchange",
+    "card_payment": "Card payment",
+    "refund": "Refund",
+    "fee": "Fee",
+    "reversal": "Reversal"
+  },
+  "filters": {
+    "currency": "Filter by currency",
+    "type": "Filter by type",
+    "allCurrencies": "All currencies",
+    "allTypes": "All types",
+    "noneTitle": "Nothing matches these filters",
+    "noneBody": "Try another currency or type."
+  },
+  "pagination": {
+    "older": "Older transactions",
+    "newest": "Back to newest"
+  },
+  "detail": {
+    "title": "Transaction details",
+    "added": "Demo money added to your naira wallet.",
+    "demo": "Demo",
+    "reference": "Reference",
+    "copy": "Copy",
+    "copied": "Copied",
+    "type": "Type",
+    "amount": "Amount",
+    "currency": "Currency",
+    "received": "Received",
+    "fee": "Fee",
+    "rate": "Demo rate",
+    "date": "Date and time",
+    "status": "Status",
+    "demoNote": "Demo transaction. No real money moved. Quote the reference if you contact support."
   }
 }

@@ -1,0 +1,29 @@
+{
+  "title": "Ìfitónilétí",
+  "bell": "Ìfitónilétí, {count} tí a kò tíì kà",
+  "markAllRead": "Sàmì sí gbogbo rẹ̀ pé a ti kà á",
+  "unread": "a kò tíì kà á",
+  "fallbackTitle": "Ìmúdójúìwọ̀n àkáǹtì",
+  "emptyTitle": "Kò sí ìfitónilétí síbẹ̀",
+  "emptyBody": "Ìròyìn nípa owó àti àkáǹtì rẹ yóò hàn níbí.",
+  "deposit": {
+    "title": "A ti fi owó àdánwò kún un",
+    "body": "A ti fi {amount} kún àpamọ́wọ́ {currency} rẹ."
+  },
+  "exchange": {
+    "title": "Pàṣípààrọ̀ ti parí",
+    "body": "A ti pààrọ̀ {amount} láti {from} sí {to}."
+  },
+  "reversal": {
+    "title": "A ti yí ìdúnàádúrà padà",
+    "body": "A ti yí ìdúnàádúrà {original_reference} padà."
+  },
+  "card_payment": {
+    "title": "Ìsanwó káàdì",
+    "body": "A san {amount} pẹ̀lú káàdì."
+  },
+  "refund": {
+    "title": "A ti dá owó padà",
+    "body": "A ti dá {amount} padà sí àpamọ́wọ́ {currency} rẹ."
+  }
+}

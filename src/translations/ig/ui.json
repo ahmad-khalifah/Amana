@@ -47,7 +47,12 @@
     "greeting": "Ndewo, {name}",
     "wallets": "Akpa ego gị",
     "ngnWallet": "Akpa Naira",
-    "sarWallet": "Akpa Riyal"
+    "sarWallet": "Akpa Riyal",
+    "quickActions": "Omume ngwa ngwa",
+    "recent": "Ihe omume na nso nso a",
+    "seeAll": "Hụ ha niile",
+    "cardTitle": "Kaadị gị",
+    "cardBody": "Kaadị ule nke ịntanetị ga-abịa n'oge ọzọ. Enweghị ezigbo kaadị e nyere."
   },
   "comingSoon": {
     "title": "Na-abịa n'usoro na-esote",

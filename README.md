@@ -2,7 +2,7 @@
 
 Cross-border money for African travellers, starting with Nigerians travelling to Saudi Arabia.
 
-**Status: Phase 3 (accounts and onboarding), demo mode only.** Nothing in this repository moves real money.
+**Status: Phase 4 (wallets, dashboard and transaction history), demo mode only.** Nothing in this repository moves real money.
 Balances, exchange rates, cards and identity checks are simulated and labelled as such.
 
 ## What Phase 1 contains
@@ -24,6 +24,8 @@ Balances, exchange rates, cards and identity checks are simulated and labelled a
 | Setup guide | `docs/setup.md` |
 
 Phase 2 adds the design system: tokens, self-hosted fonts, components and the signed-in layout. Preview it at `/design-system` (not available in production). Customer screens start in Phase 3.
+
+Phase 4 adds the dashboard, the naira and riyal wallet screens, demo deposits into the naira wallet, transaction history with currency and type filters, transaction receipts, and a notification for every posting. Riyal arrives only by exchange, which is Phase 5.
 
 ## Quick start
 
