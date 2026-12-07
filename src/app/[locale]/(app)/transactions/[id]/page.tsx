@@ -79,7 +79,7 @@ async function Content({
         </Card>
 
         <Card>
-          <dl className="flex flex-col divide-y divide-border">
+          <dl className="flex flex-col divide-y divide-border" data-testid="receipt">
             <Row label={t("detail.reference")}>
               <span className="flex flex-col items-end">
                 <bdi dir="ltr" className="font-mono text-sm" data-testid="reference">

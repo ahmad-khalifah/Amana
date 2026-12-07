@@ -182,7 +182,8 @@ test("exchange naira to riyal", async ({ page }, info) => {
 
   await expect(page).toHaveURL(/\/transactions\/[0-9a-f-]{36}\?exchanged=1$/);
   await expect(page.getByText("Exchange complete. Riyal added to your wallet.")).toBeVisible();
-  await expect(page.getByText("1 NGN = 0.0025 SAR")).toBeVisible();
+  await expect(page.getByTestId("receipt")).toContainText("1 NGN = 0.0025 SAR");
+  await expect(page.getByTestId("receipt")).toContainText("250.00");
   await shot(page, "18-exchange-receipt");
 
   // The used quote cannot be confirmed again; it leads to its receipt.
