@@ -71,8 +71,10 @@ test("sign up, confirm the email and finish onboarding", async ({ page }, info) 
   await page.goto("/onboarding/identity");
   await expect(page).toHaveURL(/\/home$/);
 
-  await page.goto("/profile");
+  // The phone number from onboarding is on the personal details screen.
+  await page.goto("/profile/personal");
   await expect(page.getByText("+2348012345678")).toBeVisible();
+  await page.goto("/profile");
   await page.getByRole("button", { name: "Sign out" }).click();
   await expect(page).toHaveURL(/\/sign-in$/);
   await page.goto("/home");
@@ -298,7 +300,7 @@ test("profile settings and the support centre", async ({ page }, info) => {
   await page.getByRole("link", { name: /Personal details/ }).click();
   await page.getByLabel("New phone number").fill("0809 876 5432");
   await page.getByRole("button", { name: "Save phone number" }).click();
-  await expect(page.getByRole("status")).toContainText("Your phone number was updated.");
+  await expect(page.getByRole("status").filter({ hasText: "Your phone number was updated." })).toBeVisible();
   await page.reload();
   await expect(page.getByText("+2348098765432")).toBeVisible();
   await fitsScreen(page);
@@ -307,14 +309,14 @@ test("profile settings and the support centre", async ({ page }, info) => {
   await page.goto("/profile/privacy");
   await page.getByRole("switch", { name: /Hide balances/ }).check();
   await page.getByRole("button", { name: "Save" }).click();
-  await expect(page.getByRole("status")).toContainText("Saved.");
+  await expect(page.getByRole("status").filter({ hasText: "Saved." })).toBeVisible();
   await page.goto("/home");
   await expect(page.getByTestId("total-balance")).toContainText("••••••");
   await expect(page.getByTestId("total-balance")).not.toContainText("₦");
   await page.goto("/profile/privacy");
   await page.getByRole("switch", { name: /Hide balances/ }).uncheck();
   await page.getByRole("button", { name: "Save" }).click();
-  await expect(page.getByRole("status")).toContainText("Saved.");
+  await expect(page.getByRole("status").filter({ hasText: "Saved." })).toBeVisible();
 
   // Notifications: money and security are always on; card updates can be switched off.
   await page.goto("/profile/notifications");
@@ -336,7 +338,7 @@ test("profile settings and the support centre", async ({ page }, info) => {
   await page.getByLabel("Tell us what happened").fill("I would like to know where this deposit came from.");
   await page.getByRole("button", { name: "Send message" }).click();
   await expect(page).toHaveURL(/\/support\/[0-9a-f-]{36}\?new=1$/);
-  await expect(page.getByRole("status")).toContainText("We have your message");
+  await expect(page.getByRole("status").filter({ hasText: "We have your message" })).toBeVisible();
   await expect(page.getByText("Open", { exact: true })).toBeVisible();
   await page.getByLabel("Add a message").fill("It was on my naira wallet.");
   await page.getByRole("button", { name: "Send", exact: true }).click();
