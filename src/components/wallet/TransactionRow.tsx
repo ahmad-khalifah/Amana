@@ -16,7 +16,7 @@ const ICONS: Record<TransactionType, typeof ArrowDownLeft> = {
   reversal: Undo2,
 };
 
-type Translate = { (key: string, values?: Record<string, string>): string; has(key: string): boolean };
+export type Translate = { (key: string, values?: Record<string, string>): string; has(key: string): boolean };
 
 /** Stored values that are themselves keys (a demo merchant) become words in the reader's language. */
 export function localiseParams(t: Translate, params: Record<string, string>): Record<string, string> {

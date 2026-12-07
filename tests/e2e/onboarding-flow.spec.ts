@@ -279,6 +279,91 @@ test("demo cards: virtual, physical delivery, freeze and payments", async ({ pag
   await fitsScreen(page);
 });
 
+test("profile settings and the support centre", async ({ page }, info) => {
+  test.skip(info.project.name !== "phone", "one journey is enough");
+  await page.goto("/sign-in");
+  await page.getByLabel("Email address").fill(email);
+  await page.getByLabel("Password").fill(password);
+  await page.getByRole("button", { name: "Sign in" }).click();
+  await expect(page).toHaveURL(/\/home$/);
+
+  // Profile lists every settings screen.
+  await page.goto("/profile");
+  for (const name of ["Personal details", "Security", "Notifications", "Privacy", "Terms and privacy", "Help and support"]) {
+    await expect(page.getByRole("link", { name: new RegExp(name) })).toBeVisible();
+  }
+  await fitsScreen(page);
+
+  // Contact details: a new phone number, in local format, is saved in international format.
+  await page.getByRole("link", { name: /Personal details/ }).click();
+  await page.getByLabel("New phone number").fill("0809 876 5432");
+  await page.getByRole("button", { name: "Save phone number" }).click();
+  await expect(page.getByRole("status")).toContainText("Your phone number was updated.");
+  await page.reload();
+  await expect(page.getByText("+2348098765432")).toBeVisible();
+  await fitsScreen(page);
+
+  // Privacy: hide balances, and the home screen shows dots instead of amounts.
+  await page.goto("/profile/privacy");
+  await page.getByRole("switch", { name: /Hide balances/ }).check();
+  await page.getByRole("button", { name: "Save" }).click();
+  await expect(page.getByRole("status")).toContainText("Saved.");
+  await page.goto("/home");
+  await expect(page.getByTestId("total-balance")).toContainText("••••••");
+  await expect(page.getByTestId("total-balance")).not.toContainText("₦");
+  await page.goto("/profile/privacy");
+  await page.getByRole("switch", { name: /Hide balances/ }).uncheck();
+  await page.getByRole("button", { name: "Save" }).click();
+  await expect(page.getByRole("status")).toContainText("Saved.");
+
+  // Notifications: money and security are always on; card updates can be switched off.
+  await page.goto("/profile/notifications");
+  await expect(page.getByText("Always on")).toHaveCount(2);
+  await expect(page.getByRole("switch", { name: /Card updates/ })).toBeChecked();
+  await fitsScreen(page);
+
+  // Terms: the accepted version is on record.
+  await page.goto("/profile/terms");
+  await expect(page.getByTestId("terms-accepted")).toContainText("You accepted version");
+
+  // Report a problem from a transaction receipt.
+  await page.goto("/transactions");
+  await page.getByRole("link", { name: /Demo funding \(NGN\)/ }).first().click();
+  await page.getByTestId("report-problem").click();
+  await expect(page).toHaveURL(/\/support\/new\?category=transaction_issue&transaction=/);
+  await expect(page.getByLabel("What is it about?")).toHaveValue("transaction_issue");
+  await page.getByLabel("Subject").fill("Deposit question");
+  await page.getByLabel("Tell us what happened").fill("I would like to know where this deposit came from.");
+  await page.getByRole("button", { name: "Send message" }).click();
+  await expect(page).toHaveURL(/\/support\/[0-9a-f-]{36}\?new=1$/);
+  await expect(page.getByRole("status")).toContainText("We have your message");
+  await expect(page.getByText("Open", { exact: true })).toBeVisible();
+  await page.getByLabel("Add a message").fill("It was on my naira wallet.");
+  await page.getByRole("button", { name: "Send", exact: true }).click();
+  await expect(page.getByTestId("conversation")).toContainText("It was on my naira wallet.");
+  await fitsScreen(page);
+
+  // The support centre lists the conversation and answers common questions.
+  await page.goto("/support");
+  await expect(page.getByTestId("my-tickets")).toContainText("Deposit question");
+  await page.getByText("Is this real money?").click();
+  await expect(page.getByText("No real money moves.")).toBeVisible();
+  await fitsScreen(page);
+  await shot(page, "support");
+
+  // The same screens in Arabic stay right-to-left and within the screen.
+  await page.goto("/profile");
+  await page.getByRole("combobox").first().selectOption("ar");
+  await expect(page.locator("html")).toHaveAttribute("dir", "rtl");
+  await page.goto("/support");
+  await fitsScreen(page);
+  await page.goto("/profile/security");
+  await fitsScreen(page);
+  await page.goto("/profile");
+  await page.getByRole("combobox").first().selectOption("en");
+  await expect(page.locator("html")).toHaveAttribute("dir", "ltr");
+});
+
 test("admin: hidden from customers, MFA for staff, then the console", async ({ page }, info) => {
   test.skip(info.project.name !== "phone", "one journey is enough");
   await page.goto("/sign-in");

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { useTranslations } from "next-intl";
-import { CreditCard, House, ReceiptText, UserRound, Wallet } from "lucide-react";
+import { ChevronLeft, CreditCard, House, ReceiptText, UserRound, Wallet } from "lucide-react";
 import { Logo } from "@/components/brand/Logo";
 import { LanguageSwitcher } from "@/components/brand/LanguageSwitcher";
 import { cn } from "@/lib/utils";
@@ -78,11 +78,28 @@ export function AppShell({ active, children }: { active: NavKey; children: React
 }
 
 /** Page title row used at the top of every signed-in screen. */
-export function PageHeader({ title, action }: { title: string; action?: React.ReactNode }) {
+export function PageHeader({
+  title,
+  action,
+  back,
+}: {
+  title: string;
+  action?: React.ReactNode;
+  /** A link to the parent screen, shown above the title. */
+  back?: { href: string; label: string };
+}) {
   return (
-    <header className="flex items-center justify-between gap-4 px-5 pb-2 pt-6 md:px-8">
-      <h1 className="text-2xl font-semibold">{title}</h1>
-      {action}
+    <header className="flex flex-col gap-1 px-5 pb-2 pt-6 md:px-8">
+      {back ? (
+        <Link href={back.href} className="inline-flex min-h-11 items-center gap-1 self-start text-sm font-semibold text-interactive">
+          <ChevronLeft aria-hidden className="size-4 rtl:-scale-x-100" />
+          {back.label}
+        </Link>
+      ) : null}
+      <div className="flex items-center justify-between gap-4">
+        <h1 className="min-w-0 text-2xl font-semibold [overflow-wrap:anywhere]">{title}</h1>
+        {action}
+      </div>
     </header>
   );
 }

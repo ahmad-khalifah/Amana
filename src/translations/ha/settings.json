@@ -1,0 +1,96 @@
+{
+  "title": "Bayananka",
+  "save": "Ajiye",
+  "saved": "An ajiye.",
+  "personal": {
+    "title": "Bayanan kai",
+    "hint": "Suna, imel, waya da ƙasa",
+    "name": "Cikakken suna",
+    "email": "Imel",
+    "phone": "Waya",
+    "country": "Ƙasa",
+    "notSet": "Ba a saka ba",
+    "lockedNote": "Sunanka da ƙasarka sun fito daga matakin tantance shaidar ka, kuma imel ɗinka shi ne hanyar shiga. Don canza su, tuntuɓi tallafi.",
+    "changeEmail": "Nemi a canza bayanaina",
+    "phoneTitle": "Canza lambar wayarka",
+    "phoneLabel": "Sabuwar lambar waya",
+    "phoneHint": "Fara da + da lambar ƙasa, ko saka lambar Najeriya.",
+    "phoneSubmit": "Ajiye lambar waya",
+    "phoneSaved": "An sabunta lambar wayarka."
+  },
+  "security": {
+    "title": "Tsaro",
+    "hint": "Kalmar sirri da na'urorin da aka shiga",
+    "lastSignIn": "Shiga na ƙarshe {date}",
+    "passwordTitle": "Canza kalmar sirrinka",
+    "passwordIntro": "Saka kalmar sirrinka ta yanzu tukuna, don mu tabbatar kai ne.",
+    "current": "Kalmar sirri ta yanzu",
+    "new": "Sabuwar kalmar sirri",
+    "newHint": "Aƙalla haruffa 10, da manyan haruffa da ƙanana da lamba.",
+    "confirm": "Sake rubuta sabuwar kalmar sirri",
+    "submit": "Canza kalmar sirri",
+    "passwordChanged": "An canza kalmar sirrinka.",
+    "everywhereTitle": "Fita daga dukkan na'urori",
+    "everywhereBody": "Yi amfani da wannan idan wayarka ta ɓace ko ka shiga a na'urar wani. Za ka sake shiga a nan ma.",
+    "everywhereSubmit": "Fita daga ko'ina"
+  },
+  "notifications": {
+    "title": "Sanarwa",
+    "hint": "Zaɓi abin da za mu sanar da kai",
+    "intro": "Sanarwa na bayyana a cikin manhajar, ƙarƙashin ƙararrawa a shafin farko.",
+    "alwaysOn": "A kunne koyaushe",
+    "transactions": {
+      "label": "Kuɗin shiga da fita",
+      "hint": "Kowane ajiya, canjin kuɗi, biya da maidowa."
+    },
+    "security": {
+      "label": "Tsaro",
+      "hint": "Canjin kalmar sirri da fita, don ka lura da abin da ba na saba ba."
+    },
+    "cards": {
+      "label": "Labarin kati",
+      "hint": "Isarwa, kunnawa, daskarewa da cire daskarewa."
+    },
+    "support": {
+      "label": "Amsoshin tallafi",
+      "hint": "Idan ƙungiyarmu ta amsa saƙonka."
+    },
+    "channelNote": "Ba a aika imel ko saƙon tes game da waɗannan a gwajin ba."
+  },
+  "privacy": {
+    "title": "Sirri",
+    "hint": "Ɓoye ma'auni, bayananka, rufe asusu",
+    "hideBalances": {
+      "label": "Ɓoye ma'auni",
+      "hint": "Nuna ɗigo maimakon adadi a shafin farko da na walat, lokacin da wasu ke ganin wayarka."
+    },
+    "keptTitle": "Abin da muke adanawa",
+    "kept": {
+      "details": "Sunanka, imel, lambar waya da ƙasarka.",
+      "activity": "Walat ɗinka, ma'amaloli, katuna da saƙonninka ga tallafi.",
+      "identity": "Cewa ka kammala matakin shaida. A gwajin ba a karɓi lambar shaida ba.",
+      "device": "Bayanan shiga da ke kare asusunka."
+    },
+    "keptNote": "Ba mu taɓa adana lambobin kati, CVV, BVN ko NIN ba.",
+    "closeTitle": "Rufe asusunka",
+    "closeBody": "Nemi mu rufe asusunka mu cire bayananka. Za mu tabbatar da kai kafin a cire komai.",
+    "closeButton": "Nemi a rufe asusuna"
+  },
+  "terms": {
+    "title": "Sharuɗɗa da sirri",
+    "hint": "Abin da ka amince da shi",
+    "accepted": "Ka amince da sigar {version} a ranar {date}.",
+    "notAccepted": "Ba mu da bayanin cewa ka amince da sharuɗɗan.",
+    "draftNote": "Amana na cikin yanayin gwaji. Za a wallafa cikakkun Sharuɗɗan Amfani da Sanarwar Sirri kafin Amana ta fara sarrafa kuɗi na gaske."
+  },
+  "support": {
+    "title": "Taimako da tallafi",
+    "hint": "Tambayoyi, matsaloli da saƙonninka"
+  },
+  "errors": {
+    "generic": "Hakan bai yi aiki ba. Sake gwadawa.",
+    "phoneRequired": "Saka lambar wayarka.",
+    "phoneInvalid": "Duba lambar. Fara da + da lambar ƙasa, ko saka lambar Najeriya.",
+    "currentWrong": "Wannan ba kalmar sirrinka ta yanzu ba ce."
+  }
+}

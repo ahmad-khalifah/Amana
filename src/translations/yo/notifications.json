@@ -29,5 +29,33 @@
   "support_reply": {
     "title": "Ìrànlọ́wọ́ ti fèsì",
     "body": "Èsì wà fún \"{subject}\"."
+  },
+  "card_dispatched": {
+    "title": "Káàdì wà lójú ọ̀nà",
+    "body": "A ti fi káàdì rẹ tó parí pẹ̀lú {last4} ránṣẹ́."
+  },
+  "card_delivered": {
+    "title": "Káàdì ti dé",
+    "body": "Káàdì rẹ tó parí pẹ̀lú {last4} ti dé. Mú un ṣiṣẹ́ láti lò ó."
+  },
+  "card_activated": {
+    "title": "Káàdì ti ṣetán",
+    "body": "Káàdì rẹ tó parí pẹ̀lú {last4} ti ṣetán fún lílò."
+  },
+  "card_frozen": {
+    "title": "A ti di káàdì",
+    "body": "A ti di káàdì rẹ tó parí pẹ̀lú {last4}. A ti dí ìsanwó."
+  },
+  "card_unfrozen": {
+    "title": "A ti tú káàdì",
+    "body": "O tún lè lo káàdì rẹ tó parí pẹ̀lú {last4}."
+  },
+  "password_changed": {
+    "title": "A ti yí ọ̀rọ̀ aṣínà padà",
+    "body": "A ti yí ọ̀rọ̀ aṣínà rẹ padà. Tí kì í bá ṣe ìwọ, kàn sí àtìlẹ́yìn."
+  },
+  "signed_out_everywhere": {
+    "title": "O ti jáde lórí gbogbo ẹ̀rọ",
+    "body": "A ti mú ọ jáde níbi gbogbo. Tí kì í bá ṣe ìwọ, yí ọ̀rọ̀ aṣínà rẹ padà."
   }
 }

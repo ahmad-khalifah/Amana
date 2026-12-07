@@ -18,7 +18,9 @@
       "notifications": "source",
       "exchange": "source",
       "cards": "source",
-      "admin": "source"
+      "admin": "source",
+      "settings": "source",
+      "support": "source"
     },
     "ha": {
       "common": "draft",
@@ -30,7 +32,9 @@
       "notifications": "draft",
       "exchange": "draft",
       "cards": "draft",
-      "admin": "draft"
+      "admin": "draft",
+      "settings": "draft",
+      "support": "draft"
     },
     "yo": {
       "common": "draft",
@@ -42,7 +46,9 @@
       "notifications": "draft",
       "exchange": "draft",
       "cards": "draft",
-      "admin": "draft"
+      "admin": "draft",
+      "settings": "draft",
+      "support": "draft"
     },
     "ig": {
       "common": "draft",
@@ -54,7 +60,9 @@
       "notifications": "draft",
       "exchange": "draft",
       "cards": "draft",
-      "admin": "draft"
+      "admin": "draft",
+      "settings": "draft",
+      "support": "draft"
     },
     "ar": {
       "common": "draft",
@@ -66,7 +74,9 @@
       "notifications": "draft",
       "exchange": "draft",
       "cards": "draft",
-      "admin": "draft"
+      "admin": "draft",
+      "settings": "draft",
+      "support": "draft"
     }
   }
 }

@@ -1,0 +1,106 @@
+{
+  "title": "Ìrànlọ́wọ́ àti àtìlẹ́yìn",
+  "report": "Jábọ̀ ìṣòro nípa ìṣòwò yìí",
+  "faqTitle": "Àwọn ìbéèrè tó wọ́pọ̀",
+  "faq": {
+    "demo": {
+      "q": "Ṣé owó gidi ni èyí?",
+      "a": "Kò tíì jẹ́. Amana wà ní ipò àṣefihàn. Iye owó, oṣuwọn pàṣípààrọ̀ àti káàdì jẹ́ àfarawé, wọn kò sì ní iye owó. Kò sí owó gidi tó ń rìn."
+    },
+    "addMoney": {
+      "q": "Báwo ni mo ṣe lè fi owó kún un?",
+      "a": "Ṣí àpò owó náírà kí o sì yan Fi owó kún un. Nínú àṣefihàn, èyí máa fi owó àyẹ̀wò kún un kí o lè dán áàpù wò."
+    },
+    "exchange": {
+      "q": "Báwo ni mo ṣe lè pààrọ̀ náírà sí riyal?",
+      "a": "Yan Pàṣípààrọ̀ kí o sì tẹ iye kan. O máa rí owó iṣẹ́ àti iye riyal tí o máa gbà kí o tó jẹ́rìí. A máa di iye náà mú fún ìgbà díẹ̀."
+    },
+    "rate": {
+      "q": "Níbo ni oṣuwọn pàṣípààrọ̀ ti wá?",
+      "a": "Nínú àṣefihàn, ẹgbẹ́ wa ló ń ṣètò oṣuwọn fún àyẹ̀wò. Kì í ṣe oṣuwọn ọjà."
+    },
+    "cards": {
+      "q": "Ṣé mo lè fi káàdì sanwó ní Saudi Arabia?",
+      "a": "Kò tíì ṣeé ṣe. Káàdì àṣefihàn kò lè sanwó ní ṣọ́ọ̀bù. O lè dán bíbéèrè, títọpa ìfiránṣẹ́, dídì àti ìsanwó àyẹ̀wò wò."
+    },
+    "languages": {
+      "q": "Ṣé mo lè yí èdè padà?",
+      "a": "Bẹ́ẹ̀ ni. Yan Gẹ̀ẹ́sì, Hausa, Yorùbá, Igbo tàbí Lárúbáwá nínú Profáìlì nígbàkígbà."
+    },
+    "security": {
+      "q": "Kí ni kí n ṣe tí fóònù mi bá sọnù?",
+      "a": "Wọlé lórí ẹ̀rọ mìíràn, yí ọ̀rọ̀ aṣínà rẹ padà kí o sì yan Jáde lórí gbogbo ẹ̀rọ nínú Profáìlì, Ààbò. O tún lè di káàdì rẹ."
+    },
+    "close": {
+      "q": "Báwo ni mo ṣe lè pa àkáǹtì mi?",
+      "a": "Lọ sí Profáìlì, Ìkọ̀kọ̀ kí o sì yan Béèrè kí a pa àkáǹtì mi. A ó dáhùn nínú áàpù."
+    }
+  },
+  "contactTitle": "Kàn sí wa",
+  "contactNote": "A máa ń dáhùn níbí nínú áàpù, o sì máa gba ìfitónilétí nígbà tí a bá dáhùn.",
+  "topics": {
+    "transaction_issue": {
+      "label": "Jábọ̀ ìṣòro ìṣòwò",
+      "hint": "Ohun kan dàbí pé kò tọ̀nà nínú ìsanwó tàbí pàṣípààrọ̀"
+    },
+    "account": {
+      "label": "Ìrànlọ́wọ́ àkáǹtì",
+      "hint": "Wíwọlé, àlàyé rẹ tàbí pípa àkáǹtì rẹ"
+    },
+    "general": {
+      "label": "Ìbéèrè gbogbogbò",
+      "hint": "Ohunkóhun mìíràn"
+    }
+  },
+  "categories": {
+    "transaction_issue": "Ìṣòro ìṣòwò",
+    "account": "Àkáǹtì",
+    "general": "Gbogbogbò"
+  },
+  "status": {
+    "open": "Ṣí sílẹ̀",
+    "in_progress": "À ń ṣiṣẹ́ lé e lórí",
+    "waiting_on_customer": "À ń dúró dè ọ́",
+    "resolved": "A ti yanjú",
+    "closed": "A ti pa á"
+  },
+  "myTickets": "Àwọn ìfiránṣẹ́ rẹ",
+  "noTickets": "Kò sí ìfiránṣẹ́ síbẹ̀",
+  "noTicketsBody": "Nígbà tí o bá kàn sí wa, ìjíròrò náà máa hàn níbí.",
+  "new": {
+    "title": "Kàn sí àtìlẹ́yìn",
+    "category": "Kí ni ó jẹ mọ́?",
+    "transaction": "Ìṣòwò wo?",
+    "transactionHint": "Yàn án láti inú ìgbòkègbodò rẹ àìpẹ́, tí ó bá wà níbẹ̀.",
+    "noTransaction": "Kò sí níbẹ̀ tàbí mi ò dájú",
+    "subject": "Àkòrí",
+    "description": "Sọ ohun tó ṣẹlẹ̀ fún wa",
+    "descriptionHint": "Sọ ohun tí o retí àti ohun tí o rí. Má ṣe pín ọ̀rọ̀ aṣínà rẹ láé.",
+    "submit": "Fi ìfiránṣẹ́ ránṣẹ́",
+    "subjects": {
+      "close": "Jọ̀wọ́ ẹ pa àkáǹtì mi",
+      "email": "Jọ̀wọ́ ẹ yí àlàyé mi padà"
+    }
+  },
+  "ticket": {
+    "you": "Ìwọ",
+    "support": "Àtìlẹ́yìn Amana",
+    "created": "A dúpẹ́. A ti gba ìfiránṣẹ́ rẹ, a ó sì dáhùn níbí.",
+    "sent": "A ti fi ìfiránṣẹ́ ránṣẹ́.",
+    "openTransaction": "Wo ìṣòwò náà",
+    "reply": "Fi ìfiránṣẹ́ kún un",
+    "send": "Fi ránṣẹ́",
+    "closedNote": "A ti pa ìjíròrò yìí. Bẹ̀rẹ̀ tuntun tí o bá nílò ìrànlọ́wọ́ sí i."
+  },
+  "errors": {
+    "generic": "A kò lè fi ránṣẹ́. Jọ̀wọ́ tún gbìyànjú.",
+    "category": "Yan ohun tí ó jẹ mọ́.",
+    "subject": "Kọ àkòrí tó ní lẹ́tà 3 sí 200.",
+    "description": "Sọ díẹ̀ sí i fún wa (ó kéré tán lẹ́tà 10).",
+    "message": "Kọ ìfiránṣẹ́ tó ní lẹ́tà 2 sí 5,000.",
+    "rateLimited": "O ti fi ọ̀pọ̀ ìfiránṣẹ́ ránṣẹ́ lónìí. Jọ̀wọ́ dúró de èsì wa, tàbí fi kún ìjíròrò tó ṣí sílẹ̀.",
+    "transactionNotFound": "A kò rí ìṣòwò yẹn nínú àkáǹtì rẹ.",
+    "closed": "A ti pa ìjíròrò yìí.",
+    "notFound": "A kò rí ìjíròrò yẹn."
+  }
+}

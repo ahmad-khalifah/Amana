@@ -29,5 +29,33 @@
   "support_reply": {
     "title": "Nkwado zaghachiri",
     "body": "Enwere nzaghachi maka \"{subject}\"."
+  },
+  "card_dispatched": {
+    "title": "Kaadị nọ n'ụzọ",
+    "body": "Ezipụla kaadị gị nke na-akwụsị na {last4}."
+  },
+  "card_delivered": {
+    "title": "Kaadị abịala",
+    "body": "Kaadị gị nke na-akwụsị na {last4} abịala. Gbanye ya iji ya."
+  },
+  "card_activated": {
+    "title": "Kaadị adịla njikere",
+    "body": "Kaadị gị nke na-akwụsị na {last4} adịla njikere iji."
+  },
+  "card_frozen": {
+    "title": "Akpọchiri kaadị",
+    "body": "Akpọchiri kaadị gị nke na-akwụsị na {last4}. Egbochiri ịkwụ ụgwọ."
+  },
+  "card_unfrozen": {
+    "title": "Emeghere kaadị",
+    "body": "Ị nwere ike iji kaadị gị nke na-akwụsị na {last4} ọzọ."
+  },
+  "password_changed": {
+    "title": "Agbanwela okwuntụghe",
+    "body": "Agbanwela okwuntụghe gị. Ọ bụrụ na ọ bụghị gị, kpọtụrụ nkwado."
+  },
+  "signed_out_everywhere": {
+    "title": "Ị pụrụ na ngwaọrụ niile",
+    "body": "Ewepụla gị ebe niile. Ọ bụrụ na ọ bụghị gị, gbanwee okwuntụghe gị."
   }
 }

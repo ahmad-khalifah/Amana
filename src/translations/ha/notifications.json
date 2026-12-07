@@ -29,5 +29,33 @@
   "support_reply": {
     "title": "Tallafi ya amsa",
     "body": "Akwai amsa ga \"{subject}\"."
+  },
+  "card_dispatched": {
+    "title": "Katin na kan hanya",
+    "body": "An aika katinka mai ƙarewa da {last4}."
+  },
+  "card_delivered": {
+    "title": "Katin ya iso",
+    "body": "Katinka mai ƙarewa da {last4} ya iso. Kunna shi don amfani."
+  },
+  "card_activated": {
+    "title": "Katin ya shirya",
+    "body": "Katinka mai ƙarewa da {last4} ya shirya don amfani."
+  },
+  "card_frozen": {
+    "title": "An daskare kati",
+    "body": "An daskare katinka mai ƙarewa da {last4}. An toshe biya."
+  },
+  "card_unfrozen": {
+    "title": "An cire daskarewar kati",
+    "body": "Za a iya sake amfani da katinka mai ƙarewa da {last4}."
+  },
+  "password_changed": {
+    "title": "An canza kalmar sirri",
+    "body": "An canza kalmar sirrinka. Idan ba kai ba ne, tuntuɓi tallafi."
+  },
+  "signed_out_everywhere": {
+    "title": "An fita daga dukkan na'urori",
+    "body": "An fitar da kai daga ko'ina. Idan ba kai ba ne, canza kalmar sirrinka."
   }
 }

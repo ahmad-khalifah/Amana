@@ -6,6 +6,7 @@ select plan(20);
 insert into auth.users (id, email, email_confirmed_at) values
   ('11111111-1111-4111-8111-111111111111', 'amina@example.test', now()),
   ('22222222-2222-4222-8222-222222222222', 'bola@example.test', now());
+update public.profiles set onboarding_status = 'completed';
 
 set local role service_role;
 select public.open_demo_wallets('11111111-1111-4111-8111-111111111111');
@@ -49,15 +50,13 @@ select throws_ok($$update public.profiles set onboarding_status = 'completed' wh
 select lives_ok($$update public.profiles set full_name = 'Changed' where id = '22222222-2222-4222-8222-222222222222'$$,
   'an update aimed at Bola''s profile runs but matches no rows');
 
-select lives_ok($$insert into public.support_tickets (user_id, category, subject, description)
-  values ('11111111-1111-4111-8111-111111111111', 'general', 'Card delivery', 'When will my card arrive?')$$,
+select lives_ok($$select public.create_support_ticket('general', 'Card delivery', 'When will my card arrive?')$$,
   'Amina can open a support ticket');
 select throws_ok($$insert into public.support_tickets (user_id, category, subject, description)
   values ('22222222-2222-4222-8222-222222222222', 'general', 'Spoofed', 'Opening a ticket as someone else')$$,
-  '42501', null, 'Amina cannot open a ticket as Bola');
-select throws_ok($$insert into public.support_tickets (user_id, category, subject, description, related_transaction_id)
-  values ('11111111-1111-4111-8111-111111111111', 'transaction_issue', 'Not mine', 'Points at another customer''s transaction', (select id from other_tx))$$,
-  '42501', null, 'a ticket cannot reference another customer''s transaction');
+  '42501', null, 'tickets cannot be inserted directly, so Amina cannot open one as Bola');
+select throws_like($$select public.create_support_ticket('transaction_issue', 'Not mine', 'Points at another customer''s transaction', (select id from other_tx))$$,
+  '%transaction_not_found%', 'a ticket cannot reference another customer''s transaction');
 
 reset role;
 select is((select full_name from public.profiles where id = '22222222-2222-4222-8222-222222222222'), null,

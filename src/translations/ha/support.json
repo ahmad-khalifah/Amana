@@ -1,0 +1,106 @@
+{
+  "title": "Taimako da tallafi",
+  "report": "Ba da rahoton matsala game da wannan ma'amala",
+  "faqTitle": "Tambayoyin da aka saba yi",
+  "faq": {
+    "demo": {
+      "q": "Wannan kuɗi ne na gaske?",
+      "a": "Ba tukuna ba. Amana na cikin yanayin gwaji. Ma'auni, farashin canji da katuna kwaikwayo ne kuma ba su da darajar kuɗi. Babu kuɗi na gaske da ke motsawa."
+    },
+    "addMoney": {
+      "q": "Ta yaya zan ƙara kuɗi?",
+      "a": "Buɗe walat ɗin naira ka zaɓi Ƙara kuɗi. A gwajin wannan na ƙara kuɗin gwaji don ka gwada manhajar."
+    },
+    "exchange": {
+      "q": "Ta yaya zan canza naira zuwa riyal?",
+      "a": "Zaɓi Canjin kuɗi ka saka adadi. Za ka ga kuɗin sabis da riyal nawa za ka samu kafin ka tabbatar. Ana riƙe farashin na ɗan lokaci."
+    },
+    "rate": {
+      "q": "Daga ina farashin canji yake?",
+      "a": "A gwajin ƙungiyarmu ce ke saka farashin don gwaji. Ba farashin kasuwa ba ne."
+    },
+    "cards": {
+      "q": "Zan iya biya da katin a Saudiyya?",
+      "a": "Ba tukuna ba. Katunan gwaji ba sa biya a shaguna. Za ka iya gwada oda, bin diddigin isarwa, daskarewa da biyan gwaji."
+    },
+    "languages": {
+      "q": "Zan iya canza harshe?",
+      "a": "Eh. Zaɓi Turanci, Hausa, Yorùbá, Igbo ko Larabci a Bayananka a kowane lokaci."
+    },
+    "security": {
+      "q": "Me zan yi idan wayata ta ɓace?",
+      "a": "Shiga a wata na'ura, canza kalmar sirri, sannan ka zaɓi Fita daga dukkan na'urori a Bayananka, Tsaro. Za ka iya daskare katinka ma."
+    },
+    "close": {
+      "q": "Ta yaya zan rufe asusuna?",
+      "a": "Je zuwa Bayananka, Sirri ka zaɓi Nemi a rufe asusuna. Za mu amsa a cikin manhajar."
+    }
+  },
+  "contactTitle": "Tuntuɓe mu",
+  "contactNote": "Muna amsawa a nan cikin manhajar, kuma za ka sami sanarwa idan mun amsa.",
+  "topics": {
+    "transaction_issue": {
+      "label": "Ba da rahoton matsalar ma'amala",
+      "hint": "Wani abu ya yi kamar ba daidai ba a biya ko canji"
+    },
+    "account": {
+      "label": "Taimakon asusu",
+      "hint": "Shiga, bayananka ko rufe asusunka"
+    },
+    "general": {
+      "label": "Tambaya ta gama-gari",
+      "hint": "Duk wani abu dabam"
+    }
+  },
+  "categories": {
+    "transaction_issue": "Matsalar ma'amala",
+    "account": "Asusu",
+    "general": "Gama-gari"
+  },
+  "status": {
+    "open": "A buɗe",
+    "in_progress": "Ana aiki",
+    "waiting_on_customer": "Ana jiran ka",
+    "resolved": "An warware",
+    "closed": "An rufe"
+  },
+  "myTickets": "Saƙonninka",
+  "noTickets": "Babu saƙo tukuna",
+  "noTicketsBody": "Idan ka tuntuɓe mu, tattaunawar za ta bayyana a nan.",
+  "new": {
+    "title": "Tuntuɓi tallafi",
+    "category": "Game da me ne?",
+    "transaction": "Wace ma'amala?",
+    "transactionHint": "Zaɓe ta daga ayyukanka na kwanan nan, idan tana nan.",
+    "noTransaction": "Ba ta nan ko ban tabbata ba",
+    "subject": "Batu",
+    "description": "Faɗa mana abin da ya faru",
+    "descriptionHint": "Faɗi abin da ka zata da abin da ka gani. Kada ka taɓa raba kalmar sirrinka.",
+    "submit": "Aika saƙo",
+    "subjects": {
+      "close": "Don Allah a rufe asusuna",
+      "email": "Don Allah a canza bayanaina"
+    }
+  },
+  "ticket": {
+    "you": "Kai",
+    "support": "Tallafin Amana",
+    "created": "Mun gode. Mun karɓi saƙonka kuma za mu amsa a nan.",
+    "sent": "An aika saƙo.",
+    "openTransaction": "Duba ma'amalar",
+    "reply": "Ƙara saƙo",
+    "send": "Aika",
+    "closedNote": "An rufe wannan tattaunawa. Fara sabuwa idan kana buƙatar ƙarin taimako."
+  },
+  "errors": {
+    "generic": "Ba mu iya aikawa ba. Sake gwadawa.",
+    "category": "Zaɓi abin da yake game da shi.",
+    "subject": "Rubuta batu mai haruffa 3 zuwa 200.",
+    "description": "Ƙara faɗa mana kaɗan (aƙalla haruffa 10).",
+    "message": "Rubuta saƙo mai haruffa 2 zuwa 5,000.",
+    "rateLimited": "Ka aika saƙonni da yawa yau. Jira amsarmu, ko ka ƙara a tattaunawa da ke buɗe.",
+    "transactionNotFound": "Ba mu sami wannan ma'amala a asusunka ba.",
+    "closed": "An rufe wannan tattaunawa.",
+    "notFound": "Ba mu sami wannan tattaunawa ba."
+  }
+}

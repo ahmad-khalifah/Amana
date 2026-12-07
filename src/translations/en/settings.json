@@ -1,0 +1,96 @@
+{
+  "title": "Profile",
+  "save": "Save",
+  "saved": "Saved.",
+  "personal": {
+    "title": "Personal details",
+    "hint": "Name, email, phone and country",
+    "name": "Full name",
+    "email": "Email",
+    "phone": "Phone",
+    "country": "Country",
+    "notSet": "Not set",
+    "lockedNote": "Your name and country come from your identity check, and your email is how you sign in. To change them, contact support.",
+    "changeEmail": "Ask to change my details",
+    "phoneTitle": "Change your phone number",
+    "phoneLabel": "New phone number",
+    "phoneHint": "Start with + and the country code, or enter a Nigerian number.",
+    "phoneSubmit": "Save phone number",
+    "phoneSaved": "Your phone number was updated."
+  },
+  "security": {
+    "title": "Security",
+    "hint": "Password and signed-in devices",
+    "lastSignIn": "Last signed in {date}",
+    "passwordTitle": "Change your password",
+    "passwordIntro": "Enter your current password first, so we know it's you.",
+    "current": "Current password",
+    "new": "New password",
+    "newHint": "At least 10 characters, with upper and lower case letters and a number.",
+    "confirm": "Type the new password again",
+    "submit": "Change password",
+    "passwordChanged": "Your password was changed.",
+    "everywhereTitle": "Sign out on all devices",
+    "everywhereBody": "Use this if you lost a phone or signed in on someone else's device. You will need to sign in again here too.",
+    "everywhereSubmit": "Sign out everywhere"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "hint": "Choose what we tell you about",
+    "intro": "Notifications appear in the app, under the bell on your home screen.",
+    "alwaysOn": "Always on",
+    "transactions": {
+      "label": "Money in and out",
+      "hint": "Every deposit, exchange, payment and refund."
+    },
+    "security": {
+      "label": "Security",
+      "hint": "Password changes and sign-outs, so you can spot anything unusual."
+    },
+    "cards": {
+      "label": "Card updates",
+      "hint": "Delivery, activation, freezing and unfreezing."
+    },
+    "support": {
+      "label": "Support replies",
+      "hint": "When our team answers one of your messages."
+    },
+    "channelNote": "No emails or text messages are sent about these in the demo."
+  },
+  "privacy": {
+    "title": "Privacy",
+    "hint": "Hide balances, your data, closing your account",
+    "hideBalances": {
+      "label": "Hide balances",
+      "hint": "Show dots instead of amounts on your home and wallet screens, for when others can see your phone."
+    },
+    "keptTitle": "What we keep",
+    "kept": {
+      "details": "Your name, email, phone number and country.",
+      "activity": "Your wallets, transactions, cards and messages to support.",
+      "identity": "That you completed the identity step. In the demo no ID number is collected.",
+      "device": "Sign-in records that keep your account safe."
+    },
+    "keptNote": "We never store card numbers, CVVs, BVN or NIN.",
+    "closeTitle": "Close your account",
+    "closeBody": "Ask us to close your account and remove your personal details. We will confirm with you before anything is removed.",
+    "closeButton": "Ask to close my account"
+  },
+  "terms": {
+    "title": "Terms and privacy",
+    "hint": "What you agreed to",
+    "accepted": "You accepted version {version} on {date}.",
+    "notAccepted": "We have no record of you accepting the terms.",
+    "draftNote": "Amana is in demonstration mode. The full Terms of Use and Privacy Notice will be published before Amana handles real money."
+  },
+  "support": {
+    "title": "Help and support",
+    "hint": "Questions, problems and your messages"
+  },
+  "errors": {
+    "generic": "That didn't work. Please try again.",
+    "phoneRequired": "Enter your phone number.",
+    "phoneInvalid": "Check the number. Start with + and the country code, or enter a Nigerian number.",
+    "currentWrong": "That isn't your current password."
+  }
+}

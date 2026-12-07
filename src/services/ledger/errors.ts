@@ -40,6 +40,11 @@ export const LEDGER_ERROR_CODES = [
   "ticket_not_found",
   "invalid_message",
   "profile_not_found",
+  "invalid_preferences",
+  "invalid_phone",
+  "invalid_event",
+  "invalid_ticket",
+  "ticket_closed",
 ] as const;
 
 export type LedgerErrorCode = (typeof LEDGER_ERROR_CODES)[number] | "unexpected";
