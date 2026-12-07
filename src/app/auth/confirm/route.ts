@@ -13,7 +13,11 @@ export async function GET(request: NextRequest) {
   const url = request.nextUrl;
   const tokenHash = url.searchParams.get("token_hash");
   const type = url.searchParams.get("type") as EmailOtpType | null;
-  const to = (path: string) => NextResponse.redirect(new URL(path, url.origin));
+  // Redirect to the host the person actually used, so the session cookie set here is sent on the
+  // next request (nextUrl.origin can report the server's own hostname behind a proxy).
+  const host = request.headers.get("x-forwarded-host") ?? request.headers.get("host") ?? url.host;
+  const proto = request.headers.get("x-forwarded-proto") ?? url.protocol.replace(":", "");
+  const to = (path: string) => NextResponse.redirect(new URL(path, `${proto}://${host}`));
 
   if (!tokenHash || !type || !ALLOWED_TYPES.includes(type)) return to("/sign-in?link=invalid");
 
