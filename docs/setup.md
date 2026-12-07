@@ -64,6 +64,9 @@ Do these steps yourself; they need your accounts.
 
 ## 3. Vercel
 
+The staging project already exists (`amana-staging`); see docs/deployment.md for its settings and
+the steps still to do by hand. For a new project:
+
 1. Import the GitHub repository; framework preset Next.js.
 2. Environment variables per environment (Preview and Production separately):
    `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`, `SUPABASE_SECRET_KEY`
@@ -79,7 +82,7 @@ Create a private repository named `amana`, push this folder, and protect `main` 
 the pgTAP suite on every pull request.
 
 ## Known follow-ups
-- Add a nonce-based Content-Security-Policy before the first public demo.
+- Content-Security-Policy is in place (Phase 8); move to nonces or hashes for inline scripts before launch (docs/security-review.md).
 - Dark theme: semantic tokens are ready; values not yet chosen.
 - Phase 3: sync `NEXT_LOCALE` from `profiles.preferred_language` at sign-in.
 - Phase 4: schedule `ledger.find_balance_mismatches()` nightly and alert on any row.
