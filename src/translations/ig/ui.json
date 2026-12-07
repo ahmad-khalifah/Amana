@@ -1,0 +1,46 @@
+{
+  "nav": {
+    "label": "Isi",
+    "home": "Ụlọ",
+    "wallet": "Akpa ego",
+    "cards": "Kaadị",
+    "transactions": "Mmemme",
+    "profile": "Profaịlụ"
+  },
+  "actions": {
+    "continue": "Gaa n'ihu",
+    "cancel": "Kagbuo",
+    "confirm": "Kwado",
+    "close": "Mechie",
+    "retry": "Nwaa ọzọ",
+    "addMoney": "Tinye ego",
+    "exchange": "Gbanwee",
+    "save": "Chekwaa"
+  },
+  "states": {
+    "loading": "Na-ebudata",
+    "emptyTitle": "Enweghị azụmahịa ọ bụla",
+    "emptyBody": "Mgbe ị tinyere ego ma ọ bụ jiri kaadị gị kwụọ ụgwọ, ọ ga-apụta ebe a.",
+    "errorTitle": "Anyị enweghị ike ibudata nke a",
+    "errorBody": "Lelee njikọ gị wee nwaa ọzọ."
+  },
+  "designSystem": {
+    "title": "Usoro imewe",
+    "intro": "Akụkụ ọ bụla nke ngwa Amana, n'asụsụ ị họọrọ.",
+    "buttons": "Bọtịnụ",
+    "forms": "Fọm",
+    "amountLabel": "Ego a ga-agbanwe",
+    "amountHint": "Ruo ₦5,000,000.00 kwa mgbanwe",
+    "amountError": "Tinye ego, dịka 25,000",
+    "cards": "Kaadị na ego fọdụrụ",
+    "balanceLabel": "Akpa Riyal",
+    "statuses": "Ọnọdụ azụmahịa",
+    "feedback": "Nzaghachi",
+    "dialogTitle": "Kwado mgbanwe",
+    "dialogBody": "Ị ga-agbanwe Naira gaa na Riyal n'ọnụego egosiri. Nke a bụ ngosi; ọ dịghị ezigbo ego ga-agagharị.",
+    "toastSaved": "Echekwala ya",
+    "showToast": "Gosi ọkwa",
+    "openDialog": "Mepee igbe mkparịta ụka",
+    "states": "Ọnọdụ efu, ibudata na njehie"
+  }
+}

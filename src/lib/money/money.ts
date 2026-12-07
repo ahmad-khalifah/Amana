@@ -57,12 +57,18 @@ export function toDecimalString(minor: bigint, currency: CurrencyCode): string {
  * Locale-aware currency formatting from an exact decimal string (never a float).
  * Arabic uses Latin digits and the Gregorian calendar (ADR-0007).
  */
-export function formatMoney(minor: bigint, currency: CurrencyCode, locale: AppLocale): string {
+export function formatMoney(
+  minor: bigint,
+  currency: CurrencyCode,
+  locale: AppLocale,
+  options: { signDisplay?: "auto" | "exceptZero" } = {},
+): string {
   const exp = minorUnitOf(currency);
   return new Intl.NumberFormat(formattingLocale(locale), {
     style: "currency",
     currency,
     minimumFractionDigits: exp,
     maximumFractionDigits: exp,
+    signDisplay: options.signDisplay ?? "auto",
   }).format(toDecimalString(minor, currency) as Intl.StringNumericLiteral);
 }

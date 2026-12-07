@@ -1,0 +1,46 @@
+{
+  "nav": {
+    "label": "Àkọ́kọ́",
+    "home": "Ilé",
+    "wallet": "Àpò owó",
+    "cards": "Káàdì",
+    "transactions": "Ìṣẹ̀lẹ̀",
+    "profile": "Profáìlì"
+  },
+  "actions": {
+    "continue": "Tẹ̀síwájú",
+    "cancel": "Fagilé",
+    "confirm": "Jẹ́rìí",
+    "close": "Pa á dé",
+    "retry": "Gbìyànjú lẹ́ẹ̀kan sí i",
+    "addMoney": "Fi owó kún",
+    "exchange": "Pàṣípààrọ̀",
+    "save": "Fipamọ́"
+  },
+  "states": {
+    "loading": "Ó ń gbé e wọlé",
+    "emptyTitle": "Kò sí ìṣòwò kankan síbẹ̀",
+    "emptyBody": "Tí o bá fi owó kún tàbí sanwó pẹ̀lú káàdì rẹ, yóò hàn níbí.",
+    "errorTitle": "A kò lè gbé èyí wọlé",
+    "errorBody": "Ṣàyẹ̀wò ìsopọ̀ rẹ kí o sì gbìyànjú lẹ́ẹ̀kan sí i."
+  },
+  "designSystem": {
+    "title": "Ètò àwòrán",
+    "intro": "Gbogbo ẹ̀yà ohun èlò Amana, ní èdè tí o yàn.",
+    "buttons": "Bọ́tìnnì",
+    "forms": "Fọ́ọ̀mù",
+    "amountLabel": "Iye tí a ó pàṣípààrọ̀",
+    "amountHint": "Títí dé ₦5,000,000.00 fún pàṣípààrọ̀ kọ̀ọ̀kan",
+    "amountError": "Tẹ iye kan, fún àpẹẹrẹ 25,000",
+    "cards": "Káàdì àti iye owó",
+    "balanceLabel": "Àpò Riyal",
+    "statuses": "Ipò ìṣòwò",
+    "feedback": "Ìdáhùn",
+    "dialogTitle": "Jẹ́rìí pàṣípààrọ̀",
+    "dialogBody": "Ìwọ yóò pàṣípààrọ̀ Naira sí Riyal ní iye tí a fi hàn. Àdánwò ni èyí; kò sí owó gidi tí yóò yí padà.",
+    "toastSaved": "A ti fipamọ́",
+    "showToast": "Fi ìfitónilétí hàn",
+    "openDialog": "Ṣí àpótí ìbánisọ̀rọ̀",
+    "states": "Ipò òfo, gbígbé wọlé àti àṣìṣe"
+  }
+}

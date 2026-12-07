@@ -19,7 +19,8 @@ pnpm db:start          # starts Postgres, Auth, Studio and the email catcher in 
 pnpm db:reset          # applies supabase/migrations/* and supabase/seed.sql
 pnpm test:db           # pgTAP tests against the local stack
 npx supabase db advisors --local   # Supabase security and performance checks
-pnpm check             # lint + type-check + unit tests
+pnpm check             # lint + type-check + unit and component tests
+pnpm build && pnpm test:e2e   # Playwright in Google Chrome (phone + desktop)
 pnpm dev               # http://localhost:3000
 ```
 
@@ -67,8 +68,8 @@ Create a private repository named `amana`, push this folder, and protect `main` 
 the pgTAP suite on every pull request.
 
 ## Known follow-ups
-- Phase 2: load Inter and Readex Pro with `next/font`, add a nonce-based Content-Security-Policy, set
-  next-intl's `timeZone` explicitly (it currently falls back to the server's zone).
+- Add a nonce-based Content-Security-Policy before the first public demo.
+- Dark theme: semantic tokens are ready; values not yet chosen.
 - Phase 3: sync `NEXT_LOCALE` from `profiles.preferred_language` at sign-in.
 - Phase 4: schedule `ledger.find_balance_mismatches()` nightly and alert on any row.
 - Regenerate database types after each migration: `pnpm db:types`.

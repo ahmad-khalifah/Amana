@@ -1,10 +1,13 @@
 @import "tailwindcss";
 
 /*
- * Amana brand tokens (logo pack values, decision 1). Full design system arrives in Phase 2.
- * Fonts (Inter for Latin script, Readex Pro for Arabic) are wired in Phase 2 with next/font.
+ * Amana design tokens (ADR-0002, ADR-0010).
+ * Brand colours come from the logo pack. Components use the semantic tokens below
+ * (background, surface, primary...), never raw brand names, so a dark theme can be added later
+ * by swapping values only.
  */
 @theme {
+  /* Brand palette */
   --color-emerald: #0e3b2e;
   --color-cedar: #082a20;
   --color-ivory: #f7f2e8;
@@ -13,13 +16,64 @@
   --color-sandstone: #e6dcc8;
   --color-bronze: #7a5c22;
   --color-terracotta: #a8462f;
-  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  /* Semantic tokens */
+  --color-background: #f7f2e8;
+  --color-surface: #ffffff;
+  --color-surface-muted: #efe7d7;
+  --color-foreground: #082a20;
+  --color-muted-foreground: #4a5a53;
+  --color-border: #e6dcc8;
+  --color-primary: #0e3b2e;
+  --color-primary-foreground: #f7f2e8;
+  --color-interactive: #1f6b52;
+  --color-accent: #c6a15b;
+  --color-accent-foreground: #082a20;
+  --color-success: #1f6b52;
+  --color-warning: #7a5c22;
+  --color-danger: #a8462f;
+  --color-danger-foreground: #ffffff;
+  --color-ring: #1f6b52;
+
+  /* Type: Inter for Latin-script languages, Readex Pro for Arabic (ADR-0003) */
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Readex Pro Variable", "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+
+  /* Shape */
+  --radius-card: 1.25rem;
+  --radius-control: 0.875rem;
 }
 
 :lang(ar) {
-  --font-sans: "Readex Pro", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Readex Pro Variable", ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
   font-family: var(--font-sans);
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-feature-settings: "tnum" 0;
+}
+
+/* Amounts, balances and references always use tabular figures so columns line up. */
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-ring);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
 }

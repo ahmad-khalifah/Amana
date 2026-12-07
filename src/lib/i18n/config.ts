@@ -32,4 +32,4 @@ export function directionOf(locale: AppLocale): "ltr" | "rtl" {
 }
 
 /** Translation namespaces; every language has one JSON file per namespace. */
-export const NAMESPACES = ["common", "transactions"] as const;
+export const NAMESPACES = ["common", "transactions", "ui"] as const;

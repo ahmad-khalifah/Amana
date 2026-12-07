@@ -6,23 +6,28 @@
   "status": {
     "en": {
       "common": "source",
-      "transactions": "source"
+      "transactions": "source",
+      "ui": "source"
     },
     "ha": {
       "common": "draft",
-      "transactions": "draft"
+      "transactions": "draft",
+      "ui": "draft"
     },
     "yo": {
       "common": "draft",
-      "transactions": "draft"
+      "transactions": "draft",
+      "ui": "draft"
     },
     "ig": {
       "common": "draft",
-      "transactions": "draft"
+      "transactions": "draft",
+      "ui": "draft"
     },
     "ar": {
       "common": "draft",
-      "transactions": "draft"
+      "transactions": "draft",
+      "ui": "draft"
     }
   }
 }

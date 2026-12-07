@@ -1,0 +1,46 @@
+{
+  "nav": {
+    "label": "Babba",
+    "home": "Gida",
+    "wallet": "Walat",
+    "cards": "Katuna",
+    "transactions": "Ayyuka",
+    "profile": "Bayanai"
+  },
+  "actions": {
+    "continue": "Ci gaba",
+    "cancel": "Soke",
+    "confirm": "Tabbatar",
+    "close": "Rufe",
+    "retry": "Sake gwadawa",
+    "addMoney": "Ƙara kuɗi",
+    "exchange": "Canji",
+    "save": "Ajiye"
+  },
+  "states": {
+    "loading": "Ana lodawa",
+    "emptyTitle": "Babu wani aiki tukuna",
+    "emptyBody": "Idan ka ƙara kuɗi ko ka biya da katinka, zai bayyana a nan.",
+    "errorTitle": "Ba mu iya loda wannan ba",
+    "errorBody": "Duba haɗin intanet ɗinka sannan ka sake gwadawa."
+  },
+  "designSystem": {
+    "title": "Tsarin zane",
+    "intro": "Kowane ɓangare na manhajar Amana, a harshen da ka zaɓa.",
+    "buttons": "Maɓallai",
+    "forms": "Fom",
+    "amountLabel": "Adadin da za a canja",
+    "amountHint": "Har zuwa ₦5,000,000.00 a kowane canji",
+    "amountError": "Shigar da adadi, misali 25,000",
+    "cards": "Katuna da ma'auni",
+    "balanceLabel": "Walat ɗin Riyal",
+    "statuses": "Matsayin ayyuka",
+    "feedback": "Martani",
+    "dialogTitle": "Tabbatar da canji",
+    "dialogBody": "Za ka canja Naira zuwa Riyal a farashin da aka nuna. Wannan gwaji ne; babu kuɗi na gaske da zai motsa.",
+    "toastSaved": "An ajiye",
+    "showToast": "Nuna sanarwa",
+    "openDialog": "Buɗe akwatin magana",
+    "states": "Yanayin babu komai, lodawa da kuskure"
+  }
+}

@@ -13,5 +13,7 @@ async function loadMessages(locale: AppLocale) {
 export default getRequestConfig(async ({ requestLocale }) => {
   const requested = await requestLocale;
   const locale = hasLocale(routing.locales, requested) ? requested : routing.defaultLocale;
-  return { locale, messages: await loadMessages(locale) };
+  // Server-rendered dates use West Africa Time until per-device time zones arrive with the
+  // transaction screens (Phase 4); receipts always show the zone.
+  return { locale, messages: await loadMessages(locale), timeZone: "Africa/Lagos" };
 });
