@@ -1,0 +1,29 @@
+{
+  "title": "الإشعارات",
+  "bell": "الإشعارات، {count} غير مقروءة",
+  "markAllRead": "تعليم الكل كمقروء",
+  "unread": "غير مقروء",
+  "fallbackTitle": "تحديث الحساب",
+  "emptyTitle": "لا توجد إشعارات بعد",
+  "emptyBody": "ستظهر هنا التحديثات المتعلقة بأموالك وحسابك.",
+  "deposit": {
+    "title": "تمت إضافة أموال تجريبية",
+    "body": "تمت إضافة {amount} إلى محفظة {currency}."
+  },
+  "exchange": {
+    "title": "اكتمل التحويل",
+    "body": "تم تحويل {amount} من {from} إلى {to}."
+  },
+  "reversal": {
+    "title": "تم عكس المعاملة",
+    "body": "تم عكس المعاملة {original_reference}."
+  },
+  "card_payment": {
+    "title": "دفع بالبطاقة",
+    "body": "تم دفع {amount} بالبطاقة."
+  },
+  "refund": {
+    "title": "تم استرداد مبلغ",
+    "body": "تم استرداد {amount} إلى محفظة {currency}."
+  }
+}

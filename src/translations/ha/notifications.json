@@ -1,0 +1,29 @@
+{
+  "title": "Sanarwa",
+  "bell": "Sanarwa, {count} ba a karanta ba",
+  "markAllRead": "Yi wa duka alamar an karanta",
+  "unread": "ba a karanta ba",
+  "fallbackTitle": "Sabuntawar asusu",
+  "emptyTitle": "Babu sanarwa tukuna",
+  "emptyBody": "Sabbin bayanai game da kuɗinku da asusunku za su bayyana a nan.",
+  "deposit": {
+    "title": "An saka kuɗin gwaji",
+    "body": "An saka {amount} a walat ɗin {currency} ɗinku."
+  },
+  "exchange": {
+    "title": "An kammala musaya",
+    "body": "An musanya {amount} daga {from} zuwa {to}."
+  },
+  "reversal": {
+    "title": "An soke ma'amala",
+    "body": "An soke ma'amala {original_reference}."
+  },
+  "card_payment": {
+    "title": "Biyan kuɗi da kati",
+    "body": "An biya {amount} da kati."
+  },
+  "refund": {
+    "title": "An dawo da kuɗi",
+    "body": "An dawo da {amount} cikin walat ɗin {currency} ɗinku."
+  }
+}

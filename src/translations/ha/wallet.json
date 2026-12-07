@@ -1,0 +1,30 @@
+{
+  "title": "Walat",
+  "total": "Jimillar kuɗi",
+  "totalNote": "An ƙiyasta a naira bisa farashin gwaji na yau.",
+  "totalNoRate": "Kuɗin naira kawai. Babu farashin gwaji.",
+  "disclosure": "Walat ɗin gwaji ne. Kuɗin ba na gaske ba ne, kuma ba a riƙe kuɗi na gaske.",
+  "sarByExchange": "Riyal yana shigowa ta hanyar musayar naira.",
+  "details": "Bayanan kuɗi",
+  "code": "Lambar kuɗi",
+  "decimals": "Wuraren goma",
+  "activity": "Ayyukan walat",
+  "names": {
+    "NGN": "Walat ɗin naira",
+    "SAR": "Walat ɗin riyal"
+  },
+  "add": {
+    "title": "Saka kuɗi",
+    "body": "Saka naira ta gwaji don gwada Amana. Wannan kuɗin gwaji ne; ba a cire komai daga banki ko kati.",
+    "amount": "Adadi a naira",
+    "hint": "Misali 25,000. Har zuwa ₦5,000,000.00 a lokaci guda.",
+    "submit": "Saka kuɗin gwaji"
+  },
+  "errors": {
+    "generic": "An sami matsala. Ba a saka komai ba. Da fatan a sake gwadawa.",
+    "amountInvalid": "Shigar da adadi fiye da sifili, misali 25,000",
+    "tooManyDecimals": "Adadin naira zai iya samun wuraren goma 2 kawai",
+    "limit": "Wannan ya wuce iyakar gwajin ku. Gwada ƙaramin adadi.",
+    "rateLimited": "Buƙatu sun yi yawa. Jira minti ɗaya sannan a sake gwadawa."
+  }
+}

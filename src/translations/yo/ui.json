@@ -47,7 +47,12 @@
     "greeting": "Ẹ n lẹ, {name}",
     "wallets": "Àpò owó rẹ",
     "ngnWallet": "Àpò Naira",
-    "sarWallet": "Àpò Riyal"
+    "sarWallet": "Àpò Riyal",
+    "quickActions": "Àwọn ìgbésẹ̀ kíákíá",
+    "recent": "Ìṣẹ̀lẹ̀ àìpẹ́",
+    "seeAll": "Wo gbogbo rẹ̀",
+    "cardTitle": "Káàdì rẹ",
+    "cardBody": "Káàdì àdánwò orí ayélujára yóò dé ní ìpele tó ń bọ̀. A kò fún ọ ní káàdì gidi."
   },
   "comingSoon": {
     "title": "Ń bọ̀ ní ìpele tó kàn",

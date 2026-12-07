@@ -9,5 +9,43 @@
     "demoDeposit": "Kuɗin gwaji ({currency})",
     "exchange": "Canjin {from} zuwa {to}",
     "reversal": "Mayar da {original_reference}"
+  },
+  "types": {
+    "deposit": "Ajiya",
+    "withdrawal": "Cirewa",
+    "exchange": "Musaya",
+    "card_payment": "Biyan kati",
+    "refund": "Maidowa",
+    "fee": "Kuɗin sabis",
+    "reversal": "Sokewa"
+  },
+  "filters": {
+    "currency": "Tace ta kuɗi",
+    "type": "Tace ta nau'i",
+    "allCurrencies": "Duk kuɗaɗe",
+    "allTypes": "Duk nau'o'i",
+    "noneTitle": "Babu abin da ya dace da waɗannan zaɓuɓɓuka",
+    "noneBody": "Gwada wani kuɗi ko nau'i."
+  },
+  "pagination": {
+    "older": "Tsofaffin ma'amaloli",
+    "newest": "Koma ga sababbi"
+  },
+  "detail": {
+    "title": "Bayanan ma'amala",
+    "added": "An saka kuɗin gwaji a walat ɗin naira ɗinku.",
+    "demo": "Gwaji",
+    "reference": "Lambar shaida",
+    "copy": "Kwafa",
+    "copied": "An kwafa",
+    "type": "Nau'i",
+    "amount": "Adadi",
+    "currency": "Kuɗi",
+    "received": "An karɓa",
+    "fee": "Kuɗin sabis",
+    "rate": "Farashin gwaji",
+    "date": "Kwanan wata da lokaci",
+    "status": "Matsayi",
+    "demoNote": "Ma'amalar gwaji ce. Babu kuɗi na gaske da ya motsa. Ambaci lambar shaida idan kun tuntuɓi tallafi."
   }
 }

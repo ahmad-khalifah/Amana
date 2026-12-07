@@ -1,0 +1,29 @@
+{
+  "title": "Ọkwa",
+  "bell": "Ọkwa, {count} a gụbeghị",
+  "markAllRead": "Kaa ha niile dịka a gụrụ ha",
+  "unread": "a gụbeghị",
+  "fallbackTitle": "Mmelite akaụntụ",
+  "emptyTitle": "Enweghị ọkwa ọ bụla ugbu a",
+  "emptyBody": "Ozi gbasara ego na akaụntụ gị ga-apụta ebe a.",
+  "deposit": {
+    "title": "Etinyela ego ule",
+    "body": "Etinyela {amount} n'akpa ego {currency} gị."
+  },
+  "exchange": {
+    "title": "Mgbanwe agwụla",
+    "body": "Agbanwere {amount} site na {from} gaa na {to}."
+  },
+  "reversal": {
+    "title": "Atụgharịala azụmahịa",
+    "body": "Atụgharịala azụmahịa {original_reference}."
+  },
+  "card_payment": {
+    "title": "Ịkwụ ụgwọ site na kaadị",
+    "body": "A kwụrụ {amount} site na kaadị."
+  },
+  "refund": {
+    "title": "Enwetala nkwụghachi",
+    "body": "Akwụghachiri {amount} n'akpa ego {currency} gị."
+  }
+}

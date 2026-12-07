@@ -9,5 +9,43 @@
     "demoDeposit": "Ego ngosi ({currency})",
     "exchange": "Mgbanwe {from} gaa na {to}",
     "reversal": "Nweghachi {original_reference}"
+  },
+  "types": {
+    "deposit": "Ntinye ego",
+    "withdrawal": "Mwepụ ego",
+    "exchange": "Mgbanwe",
+    "card_payment": "Ịkwụ ụgwọ kaadị",
+    "refund": "Nkwụghachi",
+    "fee": "Ụgwọ ọrụ",
+    "reversal": "Ntụgharị"
+  },
+  "filters": {
+    "currency": "Họrọ site na ego",
+    "type": "Họrọ site n'ụdị",
+    "allCurrencies": "Ego niile",
+    "allTypes": "Ụdị niile",
+    "noneTitle": "Ọ dịghị ihe dabara na nhọrọ ndị a",
+    "noneBody": "Nwaa ego ma ọ bụ ụdị ọzọ."
+  },
+  "pagination": {
+    "older": "Azụmahịa ochie",
+    "newest": "Laghachi na nke ọhụrụ"
+  },
+  "detail": {
+    "title": "Nkọwa azụmahịa",
+    "added": "Etinyela ego ule n'akpa ego naira gị.",
+    "demo": "Ule",
+    "reference": "Ntụaka",
+    "copy": "Detuo",
+    "copied": "Edetuola",
+    "type": "Ụdị",
+    "amount": "Ego",
+    "currency": "Ụdị ego",
+    "received": "Enwetara",
+    "fee": "Ụgwọ ọrụ",
+    "rate": "Ọnụego ule",
+    "date": "Ụbọchị na oge",
+    "status": "Ọnọdụ",
+    "demoNote": "Azụmahịa ule. Ọ dịghị ezigbo ego megharịrị. Kwuo ntụaka ma ị kpọtụrụ ndị nkwado."
   }
 }

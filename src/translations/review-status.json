@@ -2,7 +2,8 @@
   "_note": "English is the source. Other languages are DRAFT translations and must be professionally reviewed before production (spec 4.2). A production release is blocked while any key in a financial namespace is draft.",
   "financialNamespaces": [
     "transactions",
-    "onboarding"
+    "onboarding",
+    "wallet"
   ],
   "status": {
     "en": {
@@ -10,35 +11,45 @@
       "transactions": "source",
       "ui": "source",
       "auth": "source",
-      "onboarding": "source"
+      "onboarding": "source",
+      "wallet": "source",
+      "notifications": "source"
     },
     "ha": {
       "common": "draft",
       "transactions": "draft",
       "ui": "draft",
       "auth": "draft",
-      "onboarding": "draft"
+      "onboarding": "draft",
+      "wallet": "draft",
+      "notifications": "draft"
     },
     "yo": {
       "common": "draft",
       "transactions": "draft",
       "ui": "draft",
       "auth": "draft",
-      "onboarding": "draft"
+      "onboarding": "draft",
+      "wallet": "draft",
+      "notifications": "draft"
     },
     "ig": {
       "common": "draft",
       "transactions": "draft",
       "ui": "draft",
       "auth": "draft",
-      "onboarding": "draft"
+      "onboarding": "draft",
+      "wallet": "draft",
+      "notifications": "draft"
     },
     "ar": {
       "common": "draft",
       "transactions": "draft",
       "ui": "draft",
       "auth": "draft",
-      "onboarding": "draft"
+      "onboarding": "draft",
+      "wallet": "draft",
+      "notifications": "draft"
     }
   }
 }

@@ -1,0 +1,29 @@
+{
+  "title": "Notifications",
+  "bell": "Notifications, {count} unread",
+  "markAllRead": "Mark all as read",
+  "unread": "unread",
+  "fallbackTitle": "Account update",
+  "emptyTitle": "No notifications yet",
+  "emptyBody": "Updates about your money and account will appear here.",
+  "deposit": {
+    "title": "Demo money added",
+    "body": "{amount} was added to your {currency} wallet."
+  },
+  "exchange": {
+    "title": "Exchange complete",
+    "body": "{amount} exchanged from {from} to {to}."
+  },
+  "reversal": {
+    "title": "Transaction reversed",
+    "body": "Transaction {original_reference} was reversed."
+  },
+  "card_payment": {
+    "title": "Card payment",
+    "body": "{amount} paid by card."
+  },
+  "refund": {
+    "title": "Refund received",
+    "body": "{amount} was refunded to your {currency} wallet."
+  }
+}
