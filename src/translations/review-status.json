@@ -1,0 +1,28 @@
+{
+  "_note": "English is the source. Other languages are DRAFT translations and must be professionally reviewed before production (spec 4.2). A production release is blocked while any key in a financial namespace is draft.",
+  "financialNamespaces": [
+    "transactions"
+  ],
+  "status": {
+    "en": {
+      "common": "source",
+      "transactions": "source"
+    },
+    "ha": {
+      "common": "draft",
+      "transactions": "draft"
+    },
+    "yo": {
+      "common": "draft",
+      "transactions": "draft"
+    },
+    "ig": {
+      "common": "draft",
+      "transactions": "draft"
+    },
+    "ar": {
+      "common": "draft",
+      "transactions": "draft"
+    }
+  }
+}

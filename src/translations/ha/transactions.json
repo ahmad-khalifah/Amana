@@ -1,0 +1,13 @@
+{
+  "status": {
+    "pending": "Ana jira",
+    "successful": "An yi nasara",
+    "failed": "Bai yi nasara ba",
+    "reversed": "An mayar"
+  },
+  "description": {
+    "demoDeposit": "Kuɗin gwaji ({currency})",
+    "exchange": "Canjin {from} zuwa {to}",
+    "reversal": "Mayar da {original_reference}"
+  }
+}

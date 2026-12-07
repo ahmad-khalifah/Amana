@@ -1,0 +1,74 @@
+# Development setup
+
+## Prerequisites
+- Node.js 22 LTS and pnpm (`corepack enable pnpm`)
+- Docker Desktop (for the local Supabase stack)
+- A GitHub account and the Amana Supabase organisation (see ADR-0009)
+
+## 1. Local development
+
+```bash
+pnpm install
+pnpm db:start          # starts Postgres, Auth, Studio and the email catcher in Docker
+```
+
+`db:start` prints the API URL, the publishable key and the secret key. Copy `.env.example` to
+`.env.local` and paste them in. Then:
+
+```bash
+pnpm db:reset          # applies supabase/migrations/* and supabase/seed.sql
+pnpm test:db           # pgTAP tests against the local stack
+npx supabase db advisors --local   # Supabase security and performance checks
+pnpm check             # lint + type-check + unit tests
+pnpm dev               # http://localhost:3000
+```
+
+Local auth emails (confirmation, password reset) appear in the email catcher whose URL
+`db:start` prints. Email confirmation is required (`supabase/config.jsonc`), as is a 10-character
+password with upper case, lower case and digits. Authenticator-app MFA is enabled for staff.
+
+### Without Docker
+`pnpm test:db:plain` runs the same migrations and pgTAP tests on a throwaway plain PostgreSQL
+cluster, using `scripts/db/supabase-shim.sql` to stand in for Supabase's `auth` schema and roles.
+It needs PostgreSQL 16+ binaries and pgTAP installed. `pnpm test:db:stress` runs the concurrency check.
+
+## 2. Hosted Supabase (staging)
+
+Do these steps yourself; they need your accounts.
+
+1. Pause `connectly-staging` in the Connectly organisation (Project settings → Pause).
+2. Create the **Amana** organisation, then a project named `amana-staging` in the region agreed with counsel.
+3. Authentication → Providers → Email: enable "Confirm email". Authentication → MFA: enable TOTP.
+4. Set the Site URL to the staging domain once it exists.
+5. Link and push **after the migration files are approved**:
+   ```bash
+   npx supabase login
+   npx supabase link --project-ref <amana-staging ref>
+   npx supabase db push            # applies supabase/migrations only, never seed.sql
+   ```
+6. Create the first super admin: sign up normally, confirm the email, then in the SQL editor
+   `insert into public.user_roles (user_id, role) values ('<their profile id>', 'super_admin');`
+   Every later role change goes through `public.grant_role()`, which is audited.
+7. Set the demo rate and fee through the admin functions (or once in the SQL editor for the first value).
+
+## 3. Vercel
+
+1. Import the GitHub repository; framework preset Next.js.
+2. Environment variables per environment (Preview and Production separately):
+   `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`, `SUPABASE_SECRET_KEY`
+   (mark Sensitive), `NEXT_PUBLIC_APP_ENV=staging` or `preview`, `APP_MODE=demo`.
+3. Set the function region to match the Supabase region.
+4. Add Vercel Firewall rate-limit rules for `/api/*` money endpoints when they exist (Phase 4).
+
+## 4. GitHub
+
+Create a private repository named `amana`, push this folder, and protect `main` and `staging`
+(pull request + passing checks required). `.github/workflows/ci.yml` runs lint, types, unit tests and
+the pgTAP suite on every pull request.
+
+## Known follow-ups
+- Phase 2: load Inter and Readex Pro with `next/font`, add a nonce-based Content-Security-Policy, set
+  next-intl's `timeZone` explicitly (it currently falls back to the server's zone).
+- Phase 3: sync `NEXT_LOCALE` from `profiles.preferred_language` at sign-in.
+- Phase 4: schedule `ledger.find_balance_mismatches()` nightly and alert on any row.
+- Regenerate database types after each migration: `pnpm db:types`.

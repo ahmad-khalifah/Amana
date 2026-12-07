@@ -1,0 +1,25 @@
+{
+  "app": {
+    "name": "Amana"
+  },
+  "demo": {
+    "banner": "Demo — not real money",
+    "detail": "Balances, cards and identity checks in this app are simulated for demonstration."
+  },
+  "errors": {
+    "generic": "Something went wrong. Please try again.",
+    "reference": "Reference: {code}"
+  },
+  "language": {
+    "label": "Language",
+    "en": "English",
+    "ha": "Hausa",
+    "yo": "Yoruba",
+    "ig": "Igbo",
+    "ar": "Arabic"
+  },
+  "home": {
+    "title": "Amana",
+    "foundation": "The secure foundation is in place. Customer screens arrive in the next phases."
+  }
+}

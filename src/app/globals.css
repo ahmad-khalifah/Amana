@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+/*
+ * Amana brand tokens (logo pack values, decision 1). Full design system arrives in Phase 2.
+ * Fonts (Inter for Latin script, Readex Pro for Arabic) are wired in Phase 2 with next/font.
+ */
+@theme {
+  --color-emerald: #0e3b2e;
+  --color-cedar: #082a20;
+  --color-ivory: #f7f2e8;
+  --color-gold: #c6a15b;
+  --color-oasis: #1f6b52;
+  --color-sandstone: #e6dcc8;
+  --color-bronze: #7a5c22;
+  --color-terracotta: #a8462f;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+:lang(ar) {
+  --font-sans: "Readex Pro", ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  font-family: var(--font-sans);
+}
