@@ -17,7 +17,8 @@
       "wallet": "source",
       "notifications": "source",
       "exchange": "source",
-      "cards": "source"
+      "cards": "source",
+      "admin": "source"
     },
     "ha": {
       "common": "draft",
@@ -28,7 +29,8 @@
       "wallet": "draft",
       "notifications": "draft",
       "exchange": "draft",
-      "cards": "draft"
+      "cards": "draft",
+      "admin": "draft"
     },
     "yo": {
       "common": "draft",
@@ -39,7 +41,8 @@
       "wallet": "draft",
       "notifications": "draft",
       "exchange": "draft",
-      "cards": "draft"
+      "cards": "draft",
+      "admin": "draft"
     },
     "ig": {
       "common": "draft",
@@ -50,7 +53,8 @@
       "wallet": "draft",
       "notifications": "draft",
       "exchange": "draft",
-      "cards": "draft"
+      "cards": "draft",
+      "admin": "draft"
     },
     "ar": {
       "common": "draft",
@@ -61,7 +65,8 @@
       "wallet": "draft",
       "notifications": "draft",
       "exchange": "draft",
-      "cards": "draft"
+      "cards": "draft",
+      "admin": "draft"
     }
   }
 }

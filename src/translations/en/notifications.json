@@ -25,5 +25,9 @@
   "refund": {
     "title": "Refund received",
     "body": "{amount} was refunded to your {currency} wallet."
+  },
+  "support_reply": {
+    "title": "Support replied",
+    "body": "There's a reply to \"{subject}\"."
   }
 }

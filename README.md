@@ -2,7 +2,7 @@
 
 Cross-border money for African travellers, starting with Nigerians travelling to Saudi Arabia.
 
-**Status: Phase 6 (card management), demo mode only.** Nothing in this repository moves real money.
+**Status: Phase 7 (administration), demo mode only.** Nothing in this repository moves real money.
 Balances, exchange rates, cards and identity checks are simulated and labelled as such.
 
 ## What Phase 1 contains
@@ -30,6 +30,8 @@ Phase 4 adds the dashboard, the naira and riyal wallet screens, demo deposits in
 Phase 5 adds the naira to riyal exchange: a live estimate as you type, a binding quote from the database that holds the demo rate for a short time, confirmation with an idempotency key, and a receipt. Rates and fees are simulated.
 
 Phase 6 adds demo cards: a virtual card that is ready at once, a physical card with a simulated delivery and activation, freeze and unfreeze, simulated payments from the riyal wallet at fictional merchants, and each card's transaction history. Cards show four random digits and an expiry placeholder; no card number, CVV or expiry date exists anywhere, and no card network is named. See ADR-0012.
+
+Phase 7 adds the admin console at `/admin`: an overview with ledger integrity, customers, transactions with their ledger entries and reversals, wallets, cards, demo exchange rates and fees, support tickets, the audit log and staff roles. Staff need a role and an authenticator app (MFA); customers get a 404. See ADR-0013 and docs/setup.md for the first super admin.
 
 ## Quick start
 

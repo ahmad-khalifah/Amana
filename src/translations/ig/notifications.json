@@ -25,5 +25,9 @@
   "refund": {
     "title": "Enwetala nkwụghachi",
     "body": "Akwụghachiri {amount} n'akpa ego {currency} gị."
+  },
+  "support_reply": {
+    "title": "Nkwado zaghachiri",
+    "body": "Enwere nzaghachi maka \"{subject}\"."
   }
 }

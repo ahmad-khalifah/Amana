@@ -51,10 +51,16 @@ Do these steps yourself; they need your accounts.
    npx supabase link --project-ref <amana-staging ref>
    npx supabase db push            # applies supabase/migrations only, never seed.sql
    ```
-7. Create the first super admin: sign up normally, confirm the email, then in the SQL editor
-   `insert into public.user_roles (user_id, role) values ('<their profile id>', 'super_admin');`
-   Every later role change goes through `public.grant_role()`, which is audited.
-8. Set the demo rate and fee through the admin functions (or once in the SQL editor for the first value).
+7. Create the first super admin: sign up normally and confirm the email, then in the SQL editor
+   ```sql
+   insert into public.user_roles (user_id, role)
+   select id, 'super_admin' from public.profiles where email = 'you@example.com';
+   ```
+   Open `/admin`: the first visit sets up an authenticator app (TOTP), and every later sign-in asks
+   for its code. Further staff are added from **Admin → Staff**, which calls `public.grant_role()`
+   and is audited.
+8. Demo rates and fees are managed in **Admin → Exchange rates** (operations admins and super admins).
+   `live_postings_enabled` is shown there read-only and is never changed from the admin area.
 
 ## 3. Vercel
 
