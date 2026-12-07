@@ -71,8 +71,10 @@ test("sign up, confirm the email and finish onboarding", async ({ page }, info) 
   await page.goto("/onboarding/identity");
   await expect(page).toHaveURL(/\/home$/);
 
-  await page.goto("/profile");
+  // The phone number from onboarding is on the personal details screen.
+  await page.goto("/profile/personal");
   await expect(page.getByText("+2348012345678")).toBeVisible();
+  await page.goto("/profile");
   await page.getByRole("button", { name: "Sign out" }).click();
   await expect(page).toHaveURL(/\/sign-in$/);
   await page.goto("/home");
