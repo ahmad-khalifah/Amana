@@ -48,3 +48,14 @@ curl -sI https://<deployment-url>/welcome            # 401 from Vercel Authentic
 
 Signed-in smoke test on staging: sign up, confirm the email, finish onboarding, add demo money,
 exchange to riyal, get a virtual card, open Profile → Help and support, and send a message.
+
+## Status on 7 December 2026
+
+- Preview deployment of the Phase 8 code built and is serving (Vercel Authentication on): pages
+  render with the demo banner, signed-out visits to `/support` redirect to sign-in, the security
+  headers including the Content-Security-Policy are present, and there are no runtime errors.
+- The production-slot build from `main` was cancelled and is held by the Ignored Build Step until
+  you approve it.
+- GitHub Actions had a major outage on 7 December, so CI (including the browser journey) did not
+  run for PRs #12 to #14. Lint, types, unit tests, the build and all pgTAP files passed locally.
+  Re-run CI on `main` once Actions recover.
