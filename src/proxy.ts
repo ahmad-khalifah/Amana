@@ -34,6 +34,6 @@ export async function proxy(request: NextRequest) {
 }
 
 export const config = {
-  // Everything except API routes, Next internals and files with an extension.
-  matcher: ["/((?!api|_next|_vercel|.*\\..*).*)"],
+  // Everything except API routes, email-link handlers (/auth/*), Next internals and files.
+  matcher: ["/((?!api|auth/|_next|_vercel|.*\\..*).*)"],
 };

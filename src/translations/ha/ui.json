@@ -42,5 +42,21 @@
     "showToast": "Nuna sanarwa",
     "openDialog": "Buɗe akwatin magana",
     "states": "Yanayin babu komai, lodawa da kuskure"
+  },
+  "home": {
+    "greeting": "Sannu, {name}",
+    "wallets": "Walat ɗinka",
+    "ngnWallet": "Walat ɗin Naira",
+    "sarWallet": "Walat ɗin Riyal"
+  },
+  "comingSoon": {
+    "title": "Yana zuwa a mataki na gaba",
+    "body": "Wannan shafi wani ɓangare ne na aikin walat da littafin kuɗi da ke zuwa."
+  },
+  "profile": {
+    "title": "Bayanai",
+    "email": "Imel",
+    "phone": "Waya",
+    "language": "Harshe"
   }
 }

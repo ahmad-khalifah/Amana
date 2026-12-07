@@ -24,9 +24,16 @@ jobs:
       - run: pnpm typecheck
       - run: pnpm test
       - run: pnpm build
+        env:
+          # Placeholders: these pages are tested signed out, without a Supabase backend.
+          NEXT_PUBLIC_SUPABASE_URL: http://127.0.0.1:54321
+          NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY: sb_publishable_placeholder_for_page_tests
       - run: pnpm test:e2e
         env:
           CI: "true"
+          NEXT_PUBLIC_SUPABASE_URL: http://127.0.0.1:54321
+          NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY: sb_publishable_placeholder_for_page_tests
+          SUPABASE_SECRET_KEY: sb_secret_placeholder_for_page_tests
 
   database:
     runs-on: ubuntu-latest
@@ -39,3 +46,50 @@ jobs:
       - run: supabase start -x realtime,storage-api,imgproxy,mailpit,studio,edge-runtime,logflare,vector,supavisor,postgres-meta
       - run: supabase test db
       - run: supabase db advisors --local
+
+  journey:
+    # The full customer journey (sign up, email link, onboarding, sign in, password reset)
+    # against a real local Supabase stack, with emails read from its mail catcher.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - uses: supabase/setup-cli@v1
+        with:
+          version: 3.5.0
+      - run: supabase start -x realtime,storage-api,imgproxy,studio,edge-runtime,logflare,vector,supavisor,postgres-meta
+      - name: Export local Supabase settings
+        run: |
+          supabase status -o json > /tmp/sb.json
+          node -e '
+            const s = require("/tmp/sb.json");
+            const pick = (...k) => k.map((x) => s[x]).find(Boolean);
+            const out = [
+              `NEXT_PUBLIC_SUPABASE_URL=${pick("API_URL")}`,
+              `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=${pick("PUBLISHABLE_KEY", "ANON_KEY")}`,
+              `SUPABASE_SECRET_KEY=${pick("SECRET_KEY", "SERVICE_ROLE_KEY")}`,
+              `E2E_MAIL_URL=${pick("MAILPIT_URL", "INBUCKET_URL") ?? "http://127.0.0.1:54324"}`,
+            ];
+            require("fs").appendFileSync(process.env.GITHUB_ENV, out.join("\n") + "\n");
+            console.log(Object.keys(s).join(", "));
+          '
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm build
+        env:
+          NEXT_PUBLIC_SITE_URL: http://127.0.0.1:3000
+      - run: pnpm test:e2e tests/e2e/onboarding-flow.spec.ts --project=phone
+        env:
+          CI: "true"
+          E2E_SUPABASE: "1"
+          E2E_PORT: "3000"
+          E2E_HOST: 127.0.0.1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: journey-screens
+          path: test-results/
+          retention-days: 14

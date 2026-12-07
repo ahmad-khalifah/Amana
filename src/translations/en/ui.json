@@ -42,5 +42,21 @@
     "showToast": "Show a notification",
     "openDialog": "Open a dialog",
     "states": "Empty, loading and error states"
+  },
+  "home": {
+    "greeting": "Hello, {name}",
+    "wallets": "Your wallets",
+    "ngnWallet": "Naira wallet",
+    "sarWallet": "Riyal wallet"
+  },
+  "comingSoon": {
+    "title": "Coming in the next phase",
+    "body": "This screen is part of the wallet and ledger work that comes next."
+  },
+  "profile": {
+    "title": "Profile",
+    "email": "Email",
+    "phone": "Phone",
+    "language": "Language"
   }
 }
