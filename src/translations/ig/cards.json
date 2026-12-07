@@ -1,0 +1,94 @@
+{
+  "title": "Kaadị",
+  "demoLabel": "Ule",
+  "notPayment": "Kaadị ule e chepụtara echepụta. Ọ pụghị ịkwụ ụgwọ ebe ọ bụla, ọ dịghịkwa kaadị e nyere.",
+  "types": {
+    "virtual": "Kaadị ịntanetị",
+    "physical": "Kaadị aka"
+  },
+  "typeHint": {
+    "virtual": "Maka ndokwa na ịkwụ ụgwọ n'ịntanetị. Ọ dị njikere ozugbo.",
+    "physical": "Maka ụlọ ahịa, họtel na ụlọ nri. A ga-ebutere gị ya."
+  },
+  "status": {
+    "requested": "A rịọrọ ya",
+    "in_production": "A na-emepụta ya",
+    "dispatched": "Ọ nọ n'ụzọ",
+    "delivered": "Eruola",
+    "active": "Ọ na-arụ ọrụ",
+    "frozen": "Akpọchiri ya",
+    "cancelled": "Akagburu ya"
+  },
+  "masked": "Kaadị na-ejedebe na {last4}",
+  "expiry": "Ụbọchị ngwụcha",
+  "expiryPlaceholder": "A ga-egosi ya mgbe e nyere ezigbo kaadị",
+  "spendsFrom": "Ọ na-emefu site n'akpa ego riyal gị",
+  "emptyTitle": "Enweghị kaadị ugbu a",
+  "emptyBody": "Nweta kaadị ule ka ị hụ otú kaadị Amana ga-esi rụọ ọrụ. Enweghị ezigbo kaadị e nyere.",
+  "getVirtual": "Nweta kaadị ịntanetị",
+  "orderPhysical": "Rịọ kaadị aka",
+  "freeze": "Kpọchie kaadị",
+  "unfreeze": "Meghee kaadị",
+  "frozenNote": "Akpọchiri kaadị a. A ga-ajụ ịkwụ ụgwọ ruo mgbe ị meghere ya.",
+  "overview": {
+    "manage": "Jikwaa kaadị",
+    "get": "Nweta kaadị ule"
+  },
+  "delivery": {
+    "title": "Nnyefe",
+    "address": "A na-ezigara ya {city}, {country}",
+    "next": "Ule: gaa na nzọụkwụ ọzọ",
+    "activate": "Mee ka kaadị rụọ ọrụ",
+    "demoNote": "Nnyefe bụ ihe e mere atụ. Ezigbo kaadị ga-emelite ka onye mmekọ nnyefe na-akọ ọganihu."
+  },
+  "pay": {
+    "title": "Nwalee ịkwụ ụgwọ ule",
+    "note": "Ịkwụ ụgwọ e mere atụ site n'akpa ego riyal gị. A kwụghị ezigbo onye ahịa ọ bụla.",
+    "merchant": "Ebee",
+    "amount": "Ego na riyal",
+    "submit": "Kwụọ site na kaadị ule"
+  },
+  "merchants": {
+    "hotel": "Họtel, Mecca",
+    "restaurant": "Ụlọ nri, Medina",
+    "groceries": "Nri ahịa, Jeddah",
+    "transport": "Njem, Mecca",
+    "pharmacy": "Ụlọ ọgwụ, Medina"
+  },
+  "history": "Azụmahịa kaadị",
+  "historyEmpty": "Enweghị ịkwụ ụgwọ kaadị ugbu a",
+  "physical": {
+    "title": "Rịọ kaadị aka",
+    "body": "Anyị na-eme atụ nke imepụta na izipu kaadị. Anaghị emepụta ma ọ bụ ezipu kaadị n'ezie.",
+    "line1": "Adreesị",
+    "line2": "Ahịrị adreesị nke abụọ (nhọrọ)",
+    "city": "Obodo",
+    "state": "Steeti ma ọ bụ mpaghara (nhọrọ)",
+    "country": "Mba",
+    "countries": {
+      "NG": "Naịjirịa",
+      "SA": "Saudi Arabia"
+    },
+    "submit": "Rịọ kaadị ule"
+  },
+  "done": {
+    "virtual": "Kaadị ule ịntanetị gị adịla njikere.",
+    "physical": "A rịọla kaadị. Soro nnyefe ya e mere atụ n'okpuru."
+  },
+  "errors": {
+    "generic": "Ihe adịghị mma mere. Ọ dịghị ihe gbanwere. Biko nwaa ọzọ.",
+    "cardExists": "Ị nweela ụdị kaadị a.",
+    "addressRequired": "Tinye adreesị, obodo na mba.",
+    "notFound": "Anyị achọtaghị kaadị ahụ.",
+    "notActive": "Kaadị a anaghị arụ ọrụ.",
+    "frozen": "Akpọchiri kaadị a. Meghee ya iji kwụọ ụgwọ.",
+    "notDelivered": "Ebubeghị kaadị a.",
+    "deliveryComplete": "Nnyefe agwụla.",
+    "invalidMerchant": "Họrọ ebe ị na-akwụ ụgwọ.",
+    "amountInvalid": "Tinye ego karịrị efu, dịka 50",
+    "tooManyDecimals": "Ego riyal nwere ike inwe naanị ebe ntụpọ 2",
+    "insufficient": "Riyal ezughị. Buru ụzọ gbanwee naira.",
+    "limit": "Nke a karịrị oke ule gị.",
+    "rateLimited": "Arịrịọ adịla ọtụtụ. Chere otu nkeji wee nwaa ọzọ."
+  }
+}

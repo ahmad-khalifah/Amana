@@ -8,7 +8,8 @@
   "description": {
     "demoDeposit": "Owó àdánwò ({currency})",
     "exchange": "Pàṣípààrọ̀ {from} sí {to}",
-    "reversal": "Ìdápadà {original_reference}"
+    "reversal": "Ìdápadà {original_reference}",
+    "cardPayment": "Ìsanwó káàdì, {merchant}"
   },
   "types": {
     "deposit": "Ìfowópamọ́",
@@ -47,6 +48,8 @@
     "date": "Ọjọ́ àti àkókò",
     "status": "Ipò",
     "demoNote": "Ìdúnàádúrà àdánwò ni. Kò sí owó gidi tó yí padà. Sọ nọ́mbà ìtọ́kasí tí o bá kàn sí ìrànlọ́wọ́.",
-    "exchanged": "Pàṣípààrọ̀ ti parí. A ti fi riyal kún àpamọ́wọ́ rẹ."
+    "exchanged": "Pàṣípààrọ̀ ti parí. A ti fi riyal kún àpamọ́wọ́ rẹ.",
+    "paid": "Ìsanwó káàdì àdánwò ti parí.",
+    "card": "Káàdì"
   }
 }

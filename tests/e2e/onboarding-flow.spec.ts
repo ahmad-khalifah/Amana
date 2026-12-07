@@ -196,6 +196,73 @@ test("exchange naira to riyal", async ({ page }, info) => {
   await expect(page.getByTestId("wallet-balance")).toContainText("₦424,000.50");
 });
 
+test("demo cards: virtual, physical delivery, freeze and payments", async ({ page }, info) => {
+  test.skip(info.project.name !== "phone", "one journey is enough");
+  await page.goto("/sign-in");
+  await page.getByLabel("Email address").fill(email);
+  await page.getByLabel("Password").fill(password);
+  await page.getByRole("button", { name: "Sign in" }).click();
+  await expect(page).toHaveURL(/\/home$/);
+
+  await page.goto("/cards");
+  await expect(page.getByText("No cards yet")).toBeVisible();
+  await shot(page, "19-cards-empty");
+
+  // Virtual: active at once, four digits only, no card network.
+  await page.getByRole("button", { name: "Get a virtual card" }).click();
+  await expect(page).toHaveURL(/\/cards\/[0-9a-f-]{36}\?new=1$/);
+  const cardUrl = page.url().split("?")[0];
+  await expect(page.getByText("Your virtual demo card is ready.")).toBeVisible();
+  const face = page.getByTestId("card-virtual");
+  await expect(face).toHaveAttribute("data-status", "active");
+  await expect(face).toContainText(/•••• •••• •••• \d{4}/);
+  await expect(face).toContainText("••/••");
+  await expect(face).not.toContainText(/visa|mastercard/i);
+  await shot(page, "20-card-virtual");
+
+  // Pay SAR 50.00 at a demo hotel.
+  await page.getByLabel("Amount in riyal").fill("50");
+  await page.getByRole("button", { name: "Pay with demo card" }).click();
+  await expect(page).toHaveURL(/\/transactions\/[0-9a-f-]{36}\?paid=1$/);
+  await expect(page.getByText("Demo card payment complete.")).toBeVisible();
+  await expect(page.getByTestId("receipt")).toContainText("Card payment");
+  await expect(page.getByText("Card payment, Hotel, Makkah").first()).toBeVisible();
+  await shot(page, "21-card-receipt");
+
+  // Freeze: payments are declined; unfreeze.
+  await page.goto(cardUrl);
+  await expect(page.getByTestId("card-history").getByRole("listitem")).toHaveCount(1);
+  await page.getByRole("button", { name: "Freeze card" }).click();
+  await expect(page.getByText("This card is frozen. Payments are declined until you unfreeze it.")).toBeVisible();
+  await expect(page.getByRole("button", { name: "Pay with demo card" })).toHaveCount(0);
+  await shot(page, "22-card-frozen");
+  await page.getByRole("button", { name: "Unfreeze card" }).click();
+  await expect(page.getByRole("button", { name: "Freeze card" })).toBeVisible();
+
+  // Physical: simulated delivery, then activation.
+  await page.goto("/cards/new");
+  await page.getByRole("button", { name: "Order demo card" }).click();
+  await expect(page.getByText("Enter an address, a city and a country.")).toBeVisible();
+  await page.getByLabel("Address", { exact: true }).fill("12 Bompai Road");
+  await page.getByLabel("City").fill("Kano");
+  await page.getByRole("button", { name: "Order demo card" }).click();
+  await expect(page).toHaveURL(/\/cards\/[0-9a-f-]{36}\?new=1$/);
+  await expect(page.getByText("Delivering to Kano, Nigeria")).toBeVisible();
+  for (const step of ["In production", "On its way", "Delivered"]) {
+    await page.getByRole("button", { name: "Demo: move to the next step" }).click();
+    await expect(page.getByTestId("delivery").locator('[aria-current="step"]')).toContainText(step);
+  }
+  await shot(page, "23-card-delivered");
+  await page.getByRole("button", { name: "Activate card" }).click();
+  await expect(page.getByTestId("card-physical")).toHaveAttribute("data-status", "active");
+
+  // Riyal went down by the card payment; the dashboard shows a card.
+  await page.goto("/wallet/SAR");
+  await expect(page.getByTestId("wallet-balance")).toContainText("200.00");
+  await page.goto("/home");
+  await expect(page.getByTestId("card-overview")).toBeVisible();
+});
+
 test("reset the password by email link", async ({ page }, info) => {
   test.skip(info.project.name !== "phone", "one journey is enough");
   await page.goto("/forgot-password");

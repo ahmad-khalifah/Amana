@@ -1,0 +1,94 @@
+{
+  "title": "Àwọn káàdì",
+  "demoLabel": "Àdánwò",
+  "notPayment": "Káàdì àdánwò àròsọ ni. A kò lè fi san owó níbikíbi, a kò sì tíì fún ọ ní káàdì kankan.",
+  "types": {
+    "virtual": "Káàdì orí ayélujára",
+    "physical": "Káàdì ọwọ́"
+  },
+  "typeHint": {
+    "virtual": "Fún ìfiṣura àti ìsanwó lórí ayélujára. Ó ti ṣetán lẹ́sẹ̀kẹsẹ̀.",
+    "physical": "Fún ṣọ́ọ̀bù, ilé ìtura àti ilé oúnjẹ. A ó fi ránṣẹ́ sí ọ."
+  },
+  "status": {
+    "requested": "A ti béèrè",
+    "in_production": "À ń ṣe é",
+    "dispatched": "Ó wà lójú ọ̀nà",
+    "delivered": "Ó ti dé",
+    "active": "Ó ń ṣiṣẹ́",
+    "frozen": "A ti dí i",
+    "cancelled": "A ti fagilé"
+  },
+  "masked": "Káàdì tó parí pẹ̀lú {last4}",
+  "expiry": "Ọjọ́ ìparí",
+  "expiryPlaceholder": "A ó fi hàn nígbà tí a bá fún ọ ní káàdì gidi",
+  "spendsFrom": "Ó ń ná láti inú àpamọ́wọ́ riyal rẹ",
+  "emptyTitle": "Kò sí káàdì síbẹ̀",
+  "emptyBody": "Gba káàdì àdánwò láti rí bí káàdì Amana yóò ṣe ṣiṣẹ́. A kò fún ọ ní káàdì gidi.",
+  "getVirtual": "Gba káàdì orí ayélujára",
+  "orderPhysical": "Béèrè káàdì ọwọ́",
+  "freeze": "Dí káàdì",
+  "unfreeze": "Ṣí káàdì",
+  "frozenNote": "A ti dí káàdì yìí. A ó kọ ìsanwó títí o fi ṣí i.",
+  "overview": {
+    "manage": "Ṣàkóso àwọn káàdì",
+    "get": "Gba káàdì àdánwò"
+  },
+  "delivery": {
+    "title": "Ìfijíṣẹ́",
+    "address": "À ń fi ránṣẹ́ sí {city}, {country}",
+    "next": "Àdánwò: lọ sí ìgbésẹ̀ tó kàn",
+    "activate": "Mú káàdì ṣiṣẹ́",
+    "demoNote": "Ìfijíṣẹ́ jẹ́ àfarawé. Káàdì gidi yóò máa yí padà bí alábàáṣiṣẹ́ ìfijíṣẹ́ bá ṣe ń jábọ̀."
+  },
+  "pay": {
+    "title": "Gbìyànjú ìsanwó àdánwò",
+    "note": "Ìsanwó àfarawé láti inú àpamọ́wọ́ riyal rẹ. A kò san owó fún oníṣòwò gidi kankan.",
+    "merchant": "Níbo",
+    "amount": "Iye ní riyal",
+    "submit": "San pẹ̀lú káàdì àdánwò"
+  },
+  "merchants": {
+    "hotel": "Ilé ìtura, Mẹ́kà",
+    "restaurant": "Ilé oúnjẹ, Mẹ́dínà",
+    "groceries": "Oúnjẹ ọjà, Jẹ́dà",
+    "transport": "Ìrìnnà, Mẹ́kà",
+    "pharmacy": "Ilé òògùn, Mẹ́dínà"
+  },
+  "history": "Ìdúnàádúrà káàdì",
+  "historyEmpty": "Kò sí ìsanwó káàdì síbẹ̀",
+  "physical": {
+    "title": "Béèrè káàdì ọwọ́",
+    "body": "A ń ṣe àfarawé ṣíṣe àti fífi káàdì ránṣẹ́. A kò ṣe tàbí fi káàdì kankan ránṣẹ́ ní tòótọ́.",
+    "line1": "Àdírẹ́sì",
+    "line2": "Ìlà kejì àdírẹ́sì (àṣàyàn)",
+    "city": "Ìlú",
+    "state": "Ìpínlẹ̀ tàbí agbègbè (àṣàyàn)",
+    "country": "Orílẹ̀-èdè",
+    "countries": {
+      "NG": "Nàìjíríà",
+      "SA": "Saudi Arabia"
+    },
+    "submit": "Béèrè káàdì àdánwò"
+  },
+  "done": {
+    "virtual": "Káàdì àdánwò orí ayélujára rẹ ti ṣetán.",
+    "physical": "A ti béèrè káàdì. Tẹ̀lé ìfijíṣẹ́ àfarawé rẹ̀ nísàlẹ̀."
+  },
+  "errors": {
+    "generic": "Ìṣòro kan wáyé. Kò sí ohun tó yí padà. Jọ̀ọ́ gbìyànjú lẹ́ẹ̀kan sí i.",
+    "cardExists": "O ti ní irú káàdì yìí tẹ́lẹ̀.",
+    "addressRequired": "Tẹ àdírẹ́sì, ìlú àti orílẹ̀-èdè.",
+    "notFound": "A kò rí káàdì náà.",
+    "notActive": "Káàdì yìí kò ṣiṣẹ́.",
+    "frozen": "A ti dí káàdì yìí. Ṣí i kí o tó sanwó.",
+    "notDelivered": "Káàdì yìí kò tíì dé.",
+    "deliveryComplete": "Ìfijíṣẹ́ ti parí tẹ́lẹ̀.",
+    "invalidMerchant": "Yan ibi tí o ti ń sanwó.",
+    "amountInvalid": "Tẹ iye tó ju òdo lọ, fún àpẹẹrẹ 50",
+    "tooManyDecimals": "Iye riyal kò lè ní ju ibi méjì lẹ́yìn àmì ìdá lọ",
+    "insufficient": "Riyal kò tó. Pààrọ̀ náírà díẹ̀ ná.",
+    "limit": "Èyí ju òpin àdánwò rẹ lọ.",
+    "rateLimited": "Ìbéèrè ti pọ̀ jù. Dúró fún ìṣẹ́jú kan kí o tún gbìyànjú."
+  }
+}

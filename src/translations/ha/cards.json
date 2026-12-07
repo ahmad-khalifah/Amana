@@ -1,0 +1,94 @@
+{
+  "title": "Katuna",
+  "demoLabel": "Gwaji",
+  "notPayment": "Katin gwaji ne na ƙirƙira. Ba za a iya biyan komai da shi ba, kuma ba a fitar da wani kati ba.",
+  "types": {
+    "virtual": "Katin intanet",
+    "physical": "Katin hannu"
+  },
+  "typeHint": {
+    "virtual": "Don yin ajiyar wuri da biyan kuɗi ta intanet. Yana shirye nan take.",
+    "physical": "Don shaguna, otal da gidajen abinci. Ana kawo muku shi."
+  },
+  "status": {
+    "requested": "An nema",
+    "in_production": "Ana ƙera shi",
+    "dispatched": "Yana kan hanya",
+    "delivered": "An kawo",
+    "active": "Yana aiki",
+    "frozen": "An daskare",
+    "cancelled": "An soke"
+  },
+  "masked": "Katin da ya ƙare da {last4}",
+  "expiry": "Ƙarewa",
+  "expiryPlaceholder": "Za a nuna idan an fitar da kati na gaske",
+  "spendsFrom": "Yana kashewa daga walat ɗin riyal ɗinku",
+  "emptyTitle": "Babu katuna tukuna",
+  "emptyBody": "Samo katin gwaji don ganin yadda katunan Amana za su yi aiki. Ba a fitar da kati na gaske ba.",
+  "getVirtual": "Samo katin intanet",
+  "orderPhysical": "Nemi katin hannu",
+  "freeze": "Daskare kati",
+  "unfreeze": "Cire daskarewa",
+  "frozenNote": "An daskare wannan katin. Za a ƙi biyan kuɗi har sai kun cire daskarewa.",
+  "overview": {
+    "manage": "Sarrafa katuna",
+    "get": "Samo katin gwaji"
+  },
+  "delivery": {
+    "title": "Isarwa",
+    "address": "Ana kai shi {city}, {country}",
+    "next": "Gwaji: matsa zuwa mataki na gaba",
+    "activate": "Kunna kati",
+    "demoNote": "Isarwar kwaikwayo ce. Kati na gaske zai sabunta yayin da abokin isarwa ke ba da rahoto."
+  },
+  "pay": {
+    "title": "Gwada biyan kuɗi",
+    "note": "Biyan kuɗi na kwaikwayo daga walat ɗin riyal ɗinku. Ba a biya wani ɗan kasuwa na gaske ba.",
+    "merchant": "A ina",
+    "amount": "Adadi a riyal",
+    "submit": "Biya da katin gwaji"
+  },
+  "merchants": {
+    "hotel": "Otal, Makka",
+    "restaurant": "Gidan abinci, Madina",
+    "groceries": "Kayan abinci, Jidda",
+    "transport": "Sufuri, Makka",
+    "pharmacy": "Kantin magani, Madina"
+  },
+  "history": "Ma'amalolin kati",
+  "historyEmpty": "Babu biyan kuɗi da kati tukuna",
+  "physical": {
+    "title": "Nemi katin hannu",
+    "body": "Muna kwaikwayon ƙera kati da isar da shi. Ba a ƙera ko aika kati a zahiri ba.",
+    "line1": "Adireshi",
+    "line2": "Layi na 2 na adireshi (na zaɓi)",
+    "city": "Birni",
+    "state": "Jiha ko yanki (na zaɓi)",
+    "country": "Ƙasa",
+    "countries": {
+      "NG": "Najeriya",
+      "SA": "Saudiyya"
+    },
+    "submit": "Nemi katin gwaji"
+  },
+  "done": {
+    "virtual": "Katin intanet na gwaji ya shirya.",
+    "physical": "An nemi kati. Bi isarwar kwaikwayonsa a ƙasa."
+  },
+  "errors": {
+    "generic": "An sami matsala. Babu abin da ya canza. Da fatan a sake gwadawa.",
+    "cardExists": "Kuna da irin wannan katin tuni.",
+    "addressRequired": "Shigar da adireshi, birni da ƙasa.",
+    "notFound": "Ba mu sami wannan katin ba.",
+    "notActive": "Wannan katin ba ya aiki.",
+    "frozen": "An daskare wannan katin. Cire daskarewa don biya.",
+    "notDelivered": "Ba a kawo wannan katin ba tukuna.",
+    "deliveryComplete": "An riga an kammala isarwa.",
+    "invalidMerchant": "Zaɓi inda kuke biya.",
+    "amountInvalid": "Shigar da adadi fiye da sifili, misali 50",
+    "tooManyDecimals": "Adadin riyal zai iya samun wuraren goma 2 kawai",
+    "insufficient": "Riyal bai isa ba. Musanya naira tukuna.",
+    "limit": "Wannan ya wuce iyakar gwajin ku.",
+    "rateLimited": "Buƙatu sun yi yawa. Jira minti ɗaya sannan a sake gwadawa."
+  }
+}

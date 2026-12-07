@@ -8,7 +8,8 @@
   "description": {
     "demoDeposit": "Ego ngosi ({currency})",
     "exchange": "Mgbanwe {from} gaa na {to}",
-    "reversal": "Nweghachi {original_reference}"
+    "reversal": "Nweghachi {original_reference}",
+    "cardPayment": "Ịkwụ ụgwọ kaadị, {merchant}"
   },
   "types": {
     "deposit": "Ntinye ego",
@@ -47,6 +48,8 @@
     "date": "Ụbọchị na oge",
     "status": "Ọnọdụ",
     "demoNote": "Azụmahịa ule. Ọ dịghị ezigbo ego megharịrị. Kwuo ntụaka ma ị kpọtụrụ ndị nkwado.",
-    "exchanged": "Mgbanwe agwụla. Etinyela riyal n'akpa ego gị."
+    "exchanged": "Mgbanwe agwụla. Etinyela riyal n'akpa ego gị.",
+    "paid": "Ịkwụ ụgwọ kaadị ule agwụla.",
+    "card": "Kaadị"
   }
 }

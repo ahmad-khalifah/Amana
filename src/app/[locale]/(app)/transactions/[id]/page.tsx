@@ -1,4 +1,5 @@
 import { Suspense } from "react";
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getFormatter, getLocale, getTranslations, setRequestLocale } from "next-intl/server";
 import type { AppLocale } from "@/lib/i18n/config";
@@ -14,6 +15,7 @@ import { Card } from "@/components/ui/card";
 import { Skeleton } from "@/components/ui/feedback";
 import { FormMessage } from "@/components/forms/FormParts";
 import { displayRate } from "@/services/fx/quote";
+import { describeTransaction } from "@/components/wallet/TransactionRow";
 import { CopyButton } from "@/components/wallet/CopyButton";
 
 /** Transaction details (spec 4.8): reference, type, amount, currency, date and time, status, description. The URL segment is only known at request time, so the whole page (shell included) streams. */
@@ -43,7 +45,7 @@ async function Content({
 }) {
   setRequestLocale((await params).locale as AppLocale);
   const { id } = await params;
-  const { added, exchanged } = await searchParams;
+  const { added, exchanged, paid } = await searchParams;
   await requireCompletedViewer();
   const tx = await getTransaction(id);
   if (!tx) notFound();
@@ -54,7 +56,8 @@ async function Content({
     getFormatter(),
     getLocale() as Promise<AppLocale>,
   ]);
-  const description = tc.has(tx.descriptionKey) ? tc(tx.descriptionKey, tx.descriptionParams) : t(`types.${tx.type}`);
+  type Translate = Parameters<typeof describeTransaction>[0];
+  const description = describeTransaction(tc as unknown as Translate, tx);
   const p = tx.descriptionParams;
   const isExchange = tx.type === "exchange" && isCurrencyCode(p.from ?? "") && isCurrencyCode(p.to ?? "");
 
@@ -64,6 +67,7 @@ async function Content({
       <div className="flex max-w-2xl flex-col gap-6 px-5 pb-10 md:px-8">
         {added === "1" ? <FormMessage tone="info">{t("detail.added")}</FormMessage> : null}
         {exchanged === "1" ? <FormMessage tone="info">{t("detail.exchanged")}</FormMessage> : null}
+        {paid === "1" ? <FormMessage tone="info">{t("detail.paid")}</FormMessage> : null}
 
         <Card className="flex flex-col items-center gap-3 py-8 text-center">
           <p className="text-base text-muted-foreground">{description}</p>
@@ -111,6 +115,15 @@ async function Content({
                   </bdi>
                 </Row>
               </>
+            ) : null}
+            {tx.type === "card_payment" && p.card_last4 && p.card_id ? (
+              <Row label={t("detail.card")}>
+                <Link href={`/cards/${p.card_id}`} className="text-interactive underline">
+                  <bdi dir="ltr" className="tabular">
+                    •••• {p.card_last4}
+                  </bdi>
+                </Link>
+              </Row>
             ) : null}
             <Row label={t("detail.date")}>
               {format.dateTime(new Date(tx.createdAt), { dateStyle: "long", timeStyle: "short", timeZoneName: "short" })}

@@ -8,7 +8,8 @@
   "description": {
     "demoDeposit": "Demo funding ({currency})",
     "exchange": "Exchange {from} to {to}",
-    "reversal": "Reversal of {original_reference}"
+    "reversal": "Reversal of {original_reference}",
+    "cardPayment": "Card payment, {merchant}"
   },
   "types": {
     "deposit": "Deposit",
@@ -47,6 +48,8 @@
     "date": "Date and time",
     "status": "Status",
     "demoNote": "Demo transaction. No real money moved. Quote the reference if you contact support.",
-    "exchanged": "Exchange complete. Riyal added to your wallet."
+    "exchanged": "Exchange complete. Riyal added to your wallet.",
+    "paid": "Demo card payment complete.",
+    "card": "Card"
   }
 }

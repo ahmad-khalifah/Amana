@@ -10,8 +10,8 @@ select is(
   (select count(*) from pg_tables where schemaname = 'ledger' and not rowsecurity), 0::bigint,
   'every table in ledger has row level security enabled');
 select is(
-  (select count(*) from pg_tables where schemaname in ('public', 'ledger')), 21::bigint,
-  'the schema has 21 tables');
+  (select count(*) from pg_tables where schemaname in ('public', 'ledger')), 22::bigint,
+  'the schema has 22 tables (Phase 6 adds ledger.card_transactions)');
 
 select ok(not has_schema_privilege('anon', 'ledger', 'USAGE'), 'anon cannot use the ledger schema');
 select ok(not has_schema_privilege('authenticated', 'ledger', 'USAGE'), 'authenticated cannot use the ledger schema');
