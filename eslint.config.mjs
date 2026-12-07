@@ -25,6 +25,22 @@ const eslintConfig = defineConfig([
       ],
     },
   },
+  {
+    // CLAUDE.md: the service (secret) key is used only in src/services/** and src/lib/supabase/admin.ts.
+    files: ["src/**/*.{ts,tsx}"],
+    ignores: ["src/services/**", "src/lib/supabase/admin.ts"],
+    rules: {
+      "no-restricted-imports": [
+        "error",
+        {
+          paths: [
+            { name: "@/lib/supabase/admin", message: "The service key is only for src/services/**. Call a service function instead." },
+            { name: "@/lib/env.server", message: "Server secrets are only for src/services/** and src/lib/supabase/admin.ts." },
+          ],
+        },
+      ],
+    },
+  },
   globalIgnores([".next/**", "out/**", "build/**", "next-env.d.ts", "supabase/**", "scripts/**"]),
 ]);
 

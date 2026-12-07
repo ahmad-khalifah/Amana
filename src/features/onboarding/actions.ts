@@ -3,7 +3,7 @@
 import { redirect } from "next/navigation";
 import { z } from "zod";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
-import { createSupabaseServiceClient } from "@/lib/supabase/admin";
+import { completeOnboarding } from "@/services/onboarding";
 import { requireOnboardingStep } from "./state";
 import { DIAL_CODES, toE164, type DialCountry } from "./phone";
 import type { FieldErrors } from "@/features/auth/schemas";
@@ -75,9 +75,7 @@ export async function acceptTerms(_prev: StepState, form: FormData): Promise<Ste
   if (error) return { status: "error", message: stepMessage(error.message) };
 
   // Server-only step: opens the demo wallets and adds the one-off demo funding.
-  const { error: completeError } = await createSupabaseServiceClient().rpc("complete_onboarding", {
-    p_user_id: viewer.userId,
-  });
-  if (completeError) return { status: "error", message: "errors.generic" };
+  const completed = await completeOnboarding(viewer.userId);
+  if (!completed.ok) return { status: "error", message: "errors.generic" };
   redirect("/onboarding/done");
 }

@@ -46,3 +46,20 @@ for (const path of ["/home", "/wallet", "/profile", "/profile/security", "/suppo
     await expect(page).toHaveURL(/\/sign-in$/);
   });
 }
+
+test("pages send security headers and load without breaking the content policy", async ({ page }) => {
+  const violations: string[] = [];
+  page.on("console", (m) => {
+    if (m.type() === "error" && /Content Security Policy/i.test(m.text())) violations.push(m.text());
+  });
+  const res = await page.goto("/welcome");
+  const h = res!.headers();
+  expect(h["content-security-policy"]).toContain("frame-ancestors 'none'");
+  expect(h["content-security-policy"]).toContain("object-src 'none'");
+  expect(h["x-frame-options"]).toBe("DENY");
+  expect(h["x-content-type-options"]).toBe("nosniff");
+  expect(h["x-powered-by"]).toBeUndefined();
+  await page.goto("/sign-in");
+  await page.getByLabel("Email address").fill("someone@example.test");
+  expect(violations).toEqual([]);
+});
