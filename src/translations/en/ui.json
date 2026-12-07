@@ -1,0 +1,46 @@
+{
+  "nav": {
+    "label": "Main navigation",
+    "home": "Home",
+    "wallet": "Wallet",
+    "cards": "Cards",
+    "transactions": "Activity",
+    "profile": "Profile"
+  },
+  "actions": {
+    "continue": "Continue",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "close": "Close",
+    "retry": "Try again",
+    "addMoney": "Add money",
+    "exchange": "Exchange",
+    "save": "Save"
+  },
+  "states": {
+    "loading": "Loading",
+    "emptyTitle": "No transactions yet",
+    "emptyBody": "When you add money or pay with your card, it will appear here.",
+    "errorTitle": "We couldn't load this",
+    "errorBody": "Check your connection and try again."
+  },
+  "designSystem": {
+    "title": "Design system",
+    "intro": "Every building block of the Amana app, in the language you choose.",
+    "buttons": "Buttons",
+    "forms": "Forms",
+    "amountLabel": "Amount to exchange",
+    "amountHint": "Up to ₦5,000,000.00 per exchange",
+    "amountError": "Enter an amount, for example 25,000",
+    "cards": "Cards and balances",
+    "balanceLabel": "Riyal wallet",
+    "statuses": "Transaction statuses",
+    "feedback": "Feedback",
+    "dialogTitle": "Confirm exchange",
+    "dialogBody": "You will exchange naira for riyal at the rate shown. This is a demonstration; no real money moves.",
+    "toastSaved": "Saved",
+    "showToast": "Show a notification",
+    "openDialog": "Open a dialog",
+    "states": "Empty, loading and error states"
+  }
+}

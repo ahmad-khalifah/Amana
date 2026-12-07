@@ -2,7 +2,7 @@
 
 Cross-border money for African travellers, starting with Nigerians travelling to Saudi Arabia.
 
-**Status: Phase 1 (foundation), demo mode only.** Nothing in this repository moves real money.
+**Status: Phase 2 (design system), demo mode only.** Nothing in this repository moves real money.
 Balances, exchange rates, cards and identity checks are simulated and labelled as such.
 
 ## What Phase 1 contains
@@ -23,7 +23,7 @@ Balances, exchange rates, cards and identity checks are simulated and labelled a
 | Decision records | `docs/adr/` |
 | Setup guide | `docs/setup.md` |
 
-No customer screens yet: they start in Phase 3, after the Phase 2 design system.
+Phase 2 adds the design system: tokens, self-hosted fonts, components and the signed-in layout. Preview it at `/design-system` (not available in production). Customer screens start in Phase 3.
 
 ## Quick start
 

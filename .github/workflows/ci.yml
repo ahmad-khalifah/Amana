@@ -23,6 +23,10 @@ jobs:
       - run: pnpm lint
       - run: pnpm typecheck
       - run: pnpm test
+      - run: pnpm build
+      - run: pnpm test:e2e
+        env:
+          CI: "true"
 
   database:
     runs-on: ubuntu-latest
