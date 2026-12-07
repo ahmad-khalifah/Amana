@@ -305,7 +305,19 @@ test("admin: hidden from customers, MFA for staff, then the console", async ({ p
   await page.getByTestId("admin-transactions").getByRole("link").first().click();
   await expect(page.getByTestId("entries").locator("tbody tr")).toHaveCount(2);
   await expect(page.getByTestId("entries")).toContainText("Card settlement");
-  await page.getByRole("button", { name: "Reverse transaction" }).click();
+  const layout = await page.evaluate(() => {
+    const box = (el: Element | null) => (el ? Object.values(el.getBoundingClientRect().toJSON()).map(Math.round) : null);
+    const button = [...document.querySelectorAll("button")].filter((b) => b.textContent?.includes("Reverse transaction"));
+    return {
+      buttons: button.map(box),
+      reasons: [...document.querySelectorAll("#reason")].map(box),
+      hidden: [...document.querySelectorAll("#reason")].map((el) => getComputedStyle(el.closest("[hidden],[style*='display']") ?? el).display),
+      scrollWidth: document.documentElement.scrollWidth,
+      innerWidth,
+    };
+  });
+  console.log("REVERSE-LAYOUT", JSON.stringify(layout));
+  await page.getByRole("button", { name: "Reverse transaction" }).press("Enter");
   await expect(page.getByText("Give a reason of at least 10 characters and tick the confirmation.")).toBeVisible();
   await shot(page, "27-admin-transaction");
 
