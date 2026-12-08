@@ -34,5 +34,11 @@
     "expired": "Farashin ya ƙare kafin a tabbatar. Ba a musanya komai ba. Nemi sabon farashi.",
     "used": "An riga an yi amfani da wannan farashin.",
     "rateLimited": "Buƙatu sun yi yawa. Jira minti ɗaya sannan a sake gwadawa."
-  }
+  },
+  "youPay": "Za ka biya",
+  "youGet": "Za ka samu",
+  "rateFriendly": "1 SAR ≈ {amount}",
+  "keypad": "Allon lambobi",
+  "keyDelete": "Goge",
+  "keyDecimal": "Digon goma"
 }

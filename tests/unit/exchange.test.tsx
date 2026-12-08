@@ -36,6 +36,21 @@ describe("displayRate", () => {
   });
 });
 
+describe("pressKey", () => {
+  it("builds a grouped amount with at most two decimals", async () => {
+    const { pressKey } = await import("@/components/exchange/ExchangeForm");
+    let a = "";
+    for (const k of ["1", "0", "0", "0", "0", "0"]) a = pressKey(a, k);
+    expect(a).toBe("100,000");
+    for (const k of [".", "5", "0", "7"]) a = pressKey(a, k);
+    expect(a).toBe("100,000.50");
+    a = pressKey(a, "delete");
+    expect(a).toBe("100,000.5");
+    expect(pressKey("", ".")).toBe("0.");
+    expect(pressKey("0", "7")).toBe("7");
+  });
+});
+
 describe("ExchangeForm", () => {
   const props = { rate: "0.002500000000", feeFixedMinor: "50000", feePercentBps: 50, balanceMinor: "52500050" };
 
@@ -58,7 +73,8 @@ describe("ExchangeForm", () => {
   it("shows dashes for an amount it cannot read", () => {
     wrap(<ExchangeForm {...props} />);
     fireEvent.change(screen.getByLabelText("Amount in naira"), { target: { value: "abc" } });
-    expect(screen.getByTestId("estimate").textContent).not.toMatch(/\d/);
+    // The riyal you get, the fee and the total all fall back to a dash.
+    expect(screen.getAllByText("—")).toHaveLength(3);
   });
 });
 

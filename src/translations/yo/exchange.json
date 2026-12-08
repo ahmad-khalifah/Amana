@@ -34,5 +34,11 @@
     "expired": "Ìdíyelé parí kí o tó jẹ́rìí. A kò pààrọ̀ nǹkan kan. Gba ìdíyelé tuntun.",
     "used": "A ti lo ìdíyelé yìí tẹ́lẹ̀.",
     "rateLimited": "Ìbéèrè ti pọ̀ jù. Dúró fún ìṣẹ́jú kan kí o tún gbìyànjú."
-  }
+  },
+  "youPay": "O máa san",
+  "youGet": "O máa gbà",
+  "rateFriendly": "1 SAR ≈ {amount}",
+  "keypad": "Pátákó nọ́mbà",
+  "keyDelete": "Pa rẹ́",
+  "keyDecimal": "Àmì ìdá"
 }

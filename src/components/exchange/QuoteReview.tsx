@@ -43,8 +43,8 @@ export function QuoteReview({ quoteId, secondsLeft, idempotencyKey }: { quoteId:
         </>
       ) : (
         <>
-          <p className="flex items-center gap-2 text-base font-medium" data-testid="countdown">
-            <Timer aria-hidden className="size-5 text-bronze" />
+          <p className="flex items-center gap-2 self-start rounded-full bg-surface-muted px-3 py-1.5 text-sm font-semibold text-bronze" data-testid="countdown">
+            <Timer aria-hidden className="size-4" />
             {/* Announce only at the start and at 10 seconds, not every tick. */}
             <span aria-live={left === secondsLeft || left === 10 ? "polite" : "off"}>
               {t("exchange.review.heldFor", { time: mmss(left) })}
@@ -53,7 +53,7 @@ export function QuoteReview({ quoteId, secondsLeft, idempotencyKey }: { quoteId:
           <form action={confirm}>
             <input type="hidden" name="quoteId" value={quoteId} />
             <input type="hidden" name="idempotencyKey" value={idempotencyKey} />
-            <SubmitButton variant="accent" block>
+            <SubmitButton variant="accent" block className="h-14 text-base">
               {t("exchange.review.confirm")}
             </SubmitButton>
           </form>

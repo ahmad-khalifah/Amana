@@ -90,5 +90,8 @@
     "insufficient": "Riyal bai isa ba. Musanya naira tukuna.",
     "limit": "Wannan ya wuce iyakar gwajin ku.",
     "rateLimited": "Buƙatu sun yi yawa. Jira minti ɗaya sannan a sake gwadawa."
-  }
+  },
+  "controls": "Sarrafa kati",
+  "tryPayment": "Gwada biya",
+  "spends": "Yana kashewa"
 }

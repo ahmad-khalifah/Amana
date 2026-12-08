@@ -50,6 +50,10 @@
     "demoNote": "Ma'amalar gwaji ce. Babu kuɗi na gaske da ya motsa. Ambaci lambar shaida idan kun tuntuɓi tallafi.",
     "exchanged": "An kammala musaya. An saka riyal a walat ɗinku.",
     "paid": "An kammala biyan kuɗi da katin gwaji.",
-    "card": "Kati"
+    "card": "Kati",
+    "share": "Raba",
+    "shareText": "Rasidin gwaji na Amana: {description}, {amount}. Lamba {reference}.",
+    "problem": "Akwai matsala?",
+    "done": "Shi ke nan"
   }
 }

@@ -231,8 +231,8 @@ test("demo cards: virtual, physical delivery, freeze and payments", async ({ pag
   await expect(page.getByText("Your virtual demo card is ready.")).toBeVisible();
   const face = page.getByTestId("card-virtual");
   await expect(face).toHaveAttribute("data-status", "active");
-  await expect(face).toContainText(/•••• •••• •••• \d{4}/);
-  await expect(face).toContainText("••/••");
+  await expect(face).toContainText(/•••• \d{4}/);
+  await expect(face).not.toContainText(/\d{2}\/\d{2}/); // no expiry date on a demo card
   await expect(face).not.toContainText(/visa|mastercard/i);
   await fitsScreen(page);
   await shot(page, "20-card-virtual");

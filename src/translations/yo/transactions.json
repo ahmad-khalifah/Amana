@@ -50,6 +50,10 @@
     "demoNote": "Ìdúnàádúrà àdánwò ni. Kò sí owó gidi tó yí padà. Sọ nọ́mbà ìtọ́kasí tí o bá kàn sí ìrànlọ́wọ́.",
     "exchanged": "Pàṣípààrọ̀ ti parí. A ti fi riyal kún àpamọ́wọ́ rẹ.",
     "paid": "Ìsanwó káàdì àdánwò ti parí.",
-    "card": "Káàdì"
+    "card": "Káàdì",
+    "share": "Pín",
+    "shareText": "Ìwé-ẹ̀rí àṣefihàn Amana: {description}, {amount}. Nọ́mbà ìtọ́kasí {reference}.",
+    "problem": "Ṣé ohun kan kò tọ̀nà?",
+    "done": "Ó ti parí"
   }
 }
