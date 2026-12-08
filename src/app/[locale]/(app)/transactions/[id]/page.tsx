@@ -102,7 +102,8 @@ async function Content({
               ))}
             </p>
           ) : null}
-          {fresh ? null : <p className="text-sm text-[#c9d6cf]">{description}</p>}
+          {/* Just completed: the headline is the confirmation, so name the transaction here. */}
+          {fresh ? <p className="text-sm text-[#c9d6cf]">{description}</p> : null}
         </section>
 
         <div className="rounded-[1.5rem] bg-surface px-5 py-1 ring-1 ring-border">
