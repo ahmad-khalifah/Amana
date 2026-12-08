@@ -1,7 +1,7 @@
 import { Suspense } from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { LifeBuoy } from "lucide-react";
+import { Check, LifeBuoy } from "lucide-react";
 import { getFormatter, getLocale, getTranslations, setRequestLocale } from "next-intl/server";
 import type { AppLocale } from "@/lib/i18n/config";
 import { formatMoney } from "@/lib/money/money";
@@ -11,13 +11,11 @@ import { getTransaction } from "@/features/wallet/queries";
 import { AppShell, PageHeader } from "@/components/layout/AppShell";
 import { MoneyAmount } from "@/components/brand/MoneyAmount";
 import { StatusBadge } from "@/components/brand/StatusBadge";
-import { Badge } from "@/components/ui/badge";
-import { Card } from "@/components/ui/card";
 import { Skeleton } from "@/components/ui/feedback";
-import { FormMessage } from "@/components/forms/FormParts";
-import { displayRate } from "@/services/fx/quote";
+import { displayRate, quoteUnitInBaseMinor } from "@/services/fx/quote";
 import { describeTransaction } from "@/components/wallet/TransactionRow";
 import { CopyButton } from "@/components/wallet/CopyButton";
+import { ShareButton } from "@/components/wallet/ShareButton";
 
 /** Transaction details (spec 4.8): reference, type, amount, currency, date and time, status, description. The URL segment is only known at request time, so the whole page (shell included) streams. */
 export default function Page({ params, searchParams }: PageProps<"/[locale]/transactions/[id]">) {
@@ -30,9 +28,9 @@ export default function Page({ params, searchParams }: PageProps<"/[locale]/tran
 
 function Row({ label, children }: { label: string; children: React.ReactNode }) {
   return (
-    <div className="flex items-start justify-between gap-4 py-3">
+    <div className="flex items-start justify-between gap-4 border-b-2 border-dashed border-surface-muted py-3.5 last:border-b-0">
       <dt className="text-muted-foreground">{label}</dt>
-      <dd className="text-end font-medium">{children}</dd>
+      <dd className="flex flex-col items-end text-end font-semibold">{children}</dd>
     </div>
   );
 }
@@ -62,42 +60,57 @@ async function Content({
   const p = tx.descriptionParams;
   const isExchange = tx.type === "exchange" && isCurrencyCode(p.from ?? "") && isCurrencyCode(p.to ?? "");
 
+  // The headline amount: what arrived for an exchange, otherwise the first movement.
+  const hero = tx.movements.find((m) => m.netMinor > 0n && isExchange) ?? tx.movements[0];
+  const others = tx.movements.filter((m) => m !== hero);
+  const headline = added === "1" ? t("detail.added") : exchanged === "1" ? t("detail.exchanged") : paid === "1" ? t("detail.paid") : description;
+  const fresh = added === "1" || exchanged === "1" || paid === "1";
+  const shareText = t("detail.shareText", {
+    description,
+    amount: formatMoney(hero.netMinor < 0n ? -hero.netMinor : hero.netMinor, hero.currency, locale),
+    reference: tx.reference,
+  });
+  const outlined = "h-13 rounded-2xl border-2 border-primary text-sm font-semibold text-primary hover:bg-surface-muted";
+
   return (
     <AppShell active="transactions">
-      <PageHeader title={t("detail.title")} />
-      <div className="flex max-w-2xl flex-col gap-6 px-5 pb-10 md:px-8">
-        {added === "1" ? <FormMessage tone="info">{t("detail.added")}</FormMessage> : null}
-        {exchanged === "1" ? <FormMessage tone="info">{t("detail.exchanged")}</FormMessage> : null}
-        {paid === "1" ? <FormMessage tone="info">{t("detail.paid")}</FormMessage> : null}
-
-        <Card className="flex flex-col items-center gap-3 py-8 text-center">
-          <p className="text-base text-muted-foreground">{description}</p>
-          <div className="flex flex-col items-center gap-1">
-            {tx.movements.map((m) => (
-              <MoneyAmount key={m.currency} minor={m.netMinor} currency={m.currency} signed className="text-3xl font-semibold" />
-            ))}
+      <PageHeader title={t("detail.title")} back={{ href: "/transactions", label: tc("ui.nav.transactions") }} />
+      <div className="flex max-w-md flex-col gap-5 px-5 pb-10 md:px-8">
+        <section className="flex flex-col gap-4 rounded-[2rem] bg-primary px-6 py-6 text-primary-foreground">
+          <div className="flex items-center justify-between gap-3">
+            <span aria-hidden className="flex size-8 items-center justify-center rounded-full bg-gold text-cedar">
+              <Check className="size-[1.125rem]" strokeWidth={2.6} />
+            </span>
+            <span className="flex gap-2">
+              <StatusBadge status={tx.status} />
+              <span className="rounded-full bg-gold px-3 py-1 text-[11px] font-bold uppercase tracking-[0.04em] text-cedar">{t("detail.demo")}</span>
+            </span>
           </div>
-          <div className="flex flex-wrap justify-center gap-2">
-            <StatusBadge status={tx.status} />
-            <Badge tone="neutral">{t("detail.demo")}</Badge>
-          </div>
-        </Card>
+          <p role={fresh ? "status" : undefined} className="font-display text-base font-medium text-gold">
+            {headline}
+          </p>
+          <MoneyAmount
+            minor={hero.netMinor}
+            currency={hero.currency}
+            signed
+            className="block font-display text-[2.75rem] font-bold leading-none tracking-tight text-primary-foreground [overflow-wrap:anywhere] whitespace-normal"
+          />
+          {others.length ? (
+            <p className="text-sm text-[#c9d6cf]">
+              {others.map((m) => (
+                <MoneyAmount key={m.currency} minor={m.netMinor} currency={m.currency} signed className="me-3 text-[#c9d6cf]" />
+              ))}
+            </p>
+          ) : null}
+          {fresh ? null : <p className="text-sm text-[#c9d6cf]">{description}</p>}
+        </section>
 
-        <Card>
-          <dl className="flex flex-col divide-y divide-border" data-testid="receipt">
-            <Row label={t("detail.reference")}>
-              <span className="flex flex-col items-end">
-                <bdi dir="ltr" className="font-mono text-sm" data-testid="reference">
-                  {tx.reference}
-                </bdi>
-                <CopyButton value={tx.reference} label={t("detail.copy")} copiedLabel={t("detail.copied")} />
-              </span>
-            </Row>
+        <div className="rounded-[1.5rem] bg-surface px-5 py-1 ring-1 ring-border">
+          <dl className="flex flex-col" data-testid="receipt">
             <Row label={t("detail.type")}>{t(`types.${tx.type}`)}</Row>
             <Row label={t("detail.amount")}>
               <MoneyAmount minor={tx.primaryAmountMinor} currency={tx.primaryCurrency} />
             </Row>
-            <Row label={t("detail.currency")}>{tx.primaryCurrency}</Row>
             {isExchange ? (
               <>
                 <Row label={t("detail.received")}>
@@ -111,7 +124,12 @@ async function Content({
                   </bdi>
                 </Row>
                 <Row label={t("detail.rate")}>
-                  <bdi dir="ltr" className="tabular">
+                  {p.rate ? (
+                    <bdi className="tabular">
+                      {tc("exchange.rateFriendly", { amount: formatMoney(quoteUnitInBaseMinor(p.rate, p.from as "NGN"), p.from as "NGN", locale) })}
+                    </bdi>
+                  ) : null}
+                  <bdi dir="ltr" className="tabular text-xs font-normal text-muted-foreground">
                     1 {p.from} = {displayRate(p.rate ?? "")} {p.to}
                   </bdi>
                 </Row>
@@ -127,21 +145,34 @@ async function Content({
               </Row>
             ) : null}
             <Row label={t("detail.date")}>
-              {format.dateTime(new Date(tx.createdAt), { dateStyle: "long", timeStyle: "short", timeZoneName: "short" })}
+              {format.dateTime(new Date(tx.createdAt), { dateStyle: "medium", timeStyle: "short" })}
             </Row>
             <Row label={t("detail.status")}>
               <StatusBadge status={tx.status} />
             </Row>
+            <Row label={t("detail.reference")}>
+              <bdi dir="ltr" className="font-mono text-sm" data-testid="reference">
+                {tx.reference}
+              </bdi>
+              <CopyButton value={tx.reference} label={t("detail.copy")} copiedLabel={t("detail.copied")} />
+            </Row>
           </dl>
-          <p className="mt-3 text-sm text-muted-foreground">{t("detail.demoNote")}</p>
-        </Card>
-        <Link
-          href={`/support/new?category=transaction_issue&transaction=${tx.id}`}
-          className="inline-flex min-h-11 items-center gap-2 self-start text-base font-semibold text-interactive underline"
-          data-testid="report-problem"
-        >
-          <LifeBuoy aria-hidden className="size-5" />
-          {tc("support.report")}
+        </div>
+        <p className="px-1 text-xs text-muted-foreground">{t("detail.demoNote")}</p>
+
+        <div className="grid grid-cols-2 gap-2.5">
+          <ShareButton text={shareText} label={t("detail.share")} copiedLabel={t("detail.copied")} className={outlined} />
+          <Link
+            href={`/support/new?category=transaction_issue&transaction=${tx.id}`}
+            className={`flex items-center justify-center gap-2 px-2 text-center ${outlined}`}
+            data-testid="report-problem"
+          >
+            <LifeBuoy aria-hidden className="size-5 shrink-0" />
+            {t("detail.problem")}
+          </Link>
+        </div>
+        <Link href="/home" className="flex h-14 items-center justify-center rounded-full bg-primary font-display text-base font-semibold text-gold hover:bg-cedar">
+          {t("detail.done")}
         </Link>
       </div>
     </AppShell>

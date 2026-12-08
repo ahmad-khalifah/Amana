@@ -90,5 +90,8 @@
     "insufficient": "Not enough riyal. Exchange some naira first.",
     "limit": "This is above your demo limit.",
     "rateLimited": "Too many requests. Wait a minute and try again."
-  }
+  },
+  "controls": "Card controls",
+  "tryPayment": "Try a payment",
+  "spends": "Spends"
 }

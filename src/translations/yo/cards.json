@@ -90,5 +90,8 @@
     "insufficient": "Riyal kò tó. Pààrọ̀ náírà díẹ̀ ná.",
     "limit": "Èyí ju òpin àdánwò rẹ lọ.",
     "rateLimited": "Ìbéèrè ti pọ̀ jù. Dúró fún ìṣẹ́jú kan kí o tún gbìyànjú."
-  }
+  },
+  "controls": "Ìṣàkóso káàdì",
+  "tryPayment": "Dán ìsanwó wò",
+  "spends": "Ń ná"
 }

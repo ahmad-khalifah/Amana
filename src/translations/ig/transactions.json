@@ -50,6 +50,10 @@
     "demoNote": "Azụmahịa ule. Ọ dịghị ezigbo ego megharịrị. Kwuo ntụaka ma ị kpọtụrụ ndị nkwado.",
     "exchanged": "Mgbanwe agwụla. Etinyela riyal n'akpa ego gị.",
     "paid": "Ịkwụ ụgwọ kaadị ule agwụla.",
-    "card": "Kaadị"
+    "card": "Kaadị",
+    "share": "Kesaa",
+    "shareText": "Akwụkwọ nnata ngosi Amana: {description}, {amount}. Ntụaka {reference}.",
+    "problem": "Ihe ọ dị njọ?",
+    "done": "Emechaala"
   }
 }

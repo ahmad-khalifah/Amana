@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { computeQuote, parseRate, QuoteError } from "@/services/fx/quote";
+import { computeQuote, parseRate, QuoteError, quoteUnitInBaseMinor } from "@/services/fx/quote";
 
 describe("parseRate", () => {
   it("scales a decimal rate by 10^12", () => {
@@ -50,5 +50,16 @@ describe("computeQuote", () => {
   it("keeps full precision on very large amounts", () => {
     const { destinationMinor } = computeQuote({ base: "NGN", quote: "SAR", sourceMinor: 9_007_199_254_740_993n, rate: "0.0025", feeFixedMinor: 0n, feePercentBps: 0 });
     expect(destinationMinor).toBe(22_517_998_136_852n);
+  });
+});
+
+describe("quoteUnitInBaseMinor", () => {
+  it("turns riyal per naira into naira per riyal, in kobo", () => {
+    expect(quoteUnitInBaseMinor("0.0025", "NGN")).toBe(40000n);
+    expect(quoteUnitInBaseMinor("0.0024", "NGN")).toBe(41667n); // 416.666… rounds half up
+    expect(quoteUnitInBaseMinor("0.003", "NGN")).toBe(33333n);
+  });
+  it("rejects a rate that is not positive", () => {
+    expect(() => quoteUnitInBaseMinor("0", "NGN")).toThrow();
   });
 });

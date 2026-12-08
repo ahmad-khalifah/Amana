@@ -70,3 +70,14 @@ export function displayRate(rate: string): string {
   const s = rate.trim();
   return s.includes(".") ? s.replace(/\.?0+$/, "") : s;
 }
+
+/**
+ * How much base currency one unit of the quote currency costs, in base minor units, rounded
+ * half up: rate "0.0025" (SAR per NGN) -> 40000n kobo, shown as "1 SAR ≈ ₦400.00".
+ * For display only; quotes and postings always use the exact rate above.
+ */
+export function quoteUnitInBaseMinor(rate: string, base: CurrencyCode): bigint {
+  const scaled = parseRate(rate);
+  const numerator = RATE_FACTOR * 10n ** BigInt(minorUnitOf(base));
+  return (2n * numerator + scaled) / (2n * scaled);
+}

@@ -34,5 +34,11 @@
     "expired": "Ọnụego ahụ gwụrụ tupu i kwado. Agbanweghị ihe ọ bụla. Nweta ọnụego ọhụrụ.",
     "used": "E jirila ọnụego a mee ihe.",
     "rateLimited": "Arịrịọ adịla ọtụtụ. Chere otu nkeji wee nwaa ọzọ."
-  }
+  },
+  "youPay": "Ị ga-akwụ",
+  "youGet": "Ị ga-enweta",
+  "rateFriendly": "1 SAR ≈ {amount}",
+  "keypad": "Bọọdụ nọmba",
+  "keyDelete": "Hichapụ",
+  "keyDecimal": "Ntụpọ"
 }

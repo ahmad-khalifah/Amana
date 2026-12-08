@@ -90,5 +90,8 @@
     "insufficient": "Riyal ezughị. Buru ụzọ gbanwee naira.",
     "limit": "Nke a karịrị oke ule gị.",
     "rateLimited": "Arịrịọ adịla ọtụtụ. Chere otu nkeji wee nwaa ọzọ."
-  }
+  },
+  "controls": "Njikwa kaadị",
+  "tryPayment": "Nwalee ịkwụ ụgwọ",
+  "spends": "Na-emefu"
 }

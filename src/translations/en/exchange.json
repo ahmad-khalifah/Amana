@@ -34,5 +34,11 @@
     "expired": "The quote expired before you confirmed. Nothing was exchanged. Get a new quote.",
     "used": "This quote has already been used.",
     "rateLimited": "Too many requests. Wait a minute and try again."
-  }
+  },
+  "youPay": "You pay",
+  "youGet": "You get",
+  "rateFriendly": "1 SAR ≈ {amount}",
+  "keypad": "Number pad",
+  "keyDelete": "Delete",
+  "keyDecimal": "Decimal point"
 }

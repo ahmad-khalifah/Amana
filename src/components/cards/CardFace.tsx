@@ -1,14 +1,29 @@
 import { useTranslations } from "next-intl";
 import { Snowflake } from "lucide-react";
-import { LogoSymbol } from "@/components/brand/Logo";
+import { MoneyAmount } from "@/components/brand/MoneyAmount";
 import { cn } from "@/lib/utils";
 import type { CardView } from "@/features/cards/types";
 
 /**
- * The demo card. Shows only the four display digits, a placeholder where a real expiry date would
- * go, and "Demo card". No card-network name or logo: none has issued it.
+ * The demo card: emerald with gold rings, the Amana wordmark, "Demo" and the four display digits.
+ * No card-network name or logo and no expiry date: no card has been issued.
  */
-export function CardFace({ card, className }: { card: Pick<CardView, "type" | "status" | "last4">; className?: string }) {
+export function CardFace({
+  card,
+  holder,
+  spendableMinor,
+  masked = false,
+  className,
+}: {
+  card: Pick<CardView, "type" | "status" | "last4">;
+  /** The customer's name as it would be printed. */
+  holder?: string | null;
+  /** Riyal the card can spend, shown in the corner. */
+  spendableMinor?: bigint;
+  /** The "hide balances" privacy setting. */
+  masked?: boolean;
+  className?: string;
+}) {
   const t = useTranslations("cards");
   const frozen = card.status === "frozen";
   return (
@@ -16,38 +31,43 @@ export function CardFace({ card, className }: { card: Pick<CardView, "type" | "s
       data-testid={`card-${card.type}`}
       data-status={card.status}
       className={cn(
-        "relative flex aspect-[1.586] w-full max-w-sm flex-col justify-between overflow-hidden rounded-2xl bg-primary p-5 text-primary-foreground shadow-md",
+        "relative flex aspect-[1.586] w-full max-w-sm flex-col justify-between overflow-hidden rounded-[1.375rem] bg-primary p-5 text-primary-foreground ring-1 ring-oasis/60",
         frozen && "saturate-50",
         className,
       )}
     >
-      <LogoSymbol tone="reversed" className="absolute -bottom-12 -end-8 h-44 opacity-10" />
-      <div className="flex items-start justify-between">
-        <span className="text-lg font-semibold tracking-wide">AMANA</span>
-        <span className="rounded-full border border-gold/70 px-2.5 py-0.5 text-xs font-semibold uppercase text-gold">{t("demoLabel")}</span>
+      <span aria-hidden className="absolute -end-16 -top-16 size-56 rounded-full border border-gold/40" />
+      <span aria-hidden className="absolute -end-5 -top-5 size-36 rounded-full border border-gold/30" />
+      <div className="relative flex items-center justify-between gap-3">
+        <span className="font-display text-xl font-semibold tracking-wide text-gold">amana</span>
+        <span className="text-[11px] font-semibold uppercase tracking-[0.08em] text-[#c9d6cf]">
+          {t(`types.${card.type}`)} · {t("demoLabel")}
+        </span>
       </div>
       {frozen ? (
         <span className="absolute inset-x-0 top-1/2 flex -translate-y-1/2 items-center justify-center gap-2 text-base font-semibold">
           <Snowflake aria-hidden className="size-5" />
           {t("status.frozen")}
         </span>
-      ) : null}
-      <div className="flex flex-col gap-3">
-        <p className="tabular text-xl tracking-[0.15em]">
-          <span className="sr-only">{t("masked", { last4: card.last4 })}</span>
-          <bdi dir="ltr" aria-hidden>
-            •••• •••• •••• {card.last4}
-          </bdi>
-        </p>
-        <div className="flex items-end justify-between text-sm">
-          <span>{t(`types.${card.type}`)}</span>
-          <span className="flex flex-col items-end">
-            <span className="text-xs text-[#a9bdb3]">{t("expiry")}</span>
-            <bdi dir="ltr" className="tabular" aria-label={t("expiryPlaceholder")}>
-              ••/••
+      ) : (
+        <span aria-hidden className="relative h-8 w-11 rounded-md bg-gold/90" />
+      )}
+      <div className="relative flex items-end justify-between gap-3">
+        <div className="flex min-w-0 flex-col gap-1">
+          {holder ? <span className="truncate text-[11px] uppercase tracking-[0.08em] text-[#c9d6cf]">{holder}</span> : null}
+          <p className="tabular font-display text-xl tracking-[0.12em]">
+            <span className="sr-only">{t("masked", { last4: card.last4 })}</span>
+            <bdi dir="ltr" aria-hidden>
+              •••• {card.last4}
             </bdi>
-          </span>
+          </p>
         </div>
+        {spendableMinor !== undefined ? (
+          <span className="flex shrink-0 flex-col items-end text-[11px] text-[#c9d6cf]">
+            {t("spends")}
+            <MoneyAmount minor={spendableMinor} currency="SAR" masked={masked} className="text-sm font-semibold text-primary-foreground" />
+          </span>
+        ) : null}
       </div>
     </div>
   );

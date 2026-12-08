@@ -19,11 +19,11 @@ const wrap = (locale: string, messages: Record<string, unknown>, ui: React.React
   );
 
 describe("CardFace", () => {
-  it("shows only four display digits and a placeholder expiry", () => {
+  it("shows only four display digits and no expiry date", () => {
     const { container } = wrap("en", { cards: en }, <CardFace card={{ type: "virtual", status: "active", last4: "4821" }} />);
     const digits = (container.textContent ?? "").replace(/[^0-9]/g, "");
     expect(digits).toBe("48214821"); // once visible, once for screen readers ("Card ending 4821")
-    expect(container.textContent).toContain("••/••");
+    expect(container.textContent).not.toMatch(/\d{2}\/\d{2}/);
     expect(screen.getByText("Card ending 4821")).toBeTruthy();
   });
 
