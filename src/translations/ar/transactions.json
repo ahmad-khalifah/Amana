@@ -52,7 +52,7 @@
     "paid": "اكتملت الدفعة التجريبية بالبطاقة.",
     "card": "البطاقة",
     "share": "مشاركة",
-    "shareText": "إيصال تجريبي من أمانة: {description}، {amount}. المرجع {reference}.",
+    "shareText": "إيصال تجريبي من JAKAH: {description}، {amount}. المرجع {reference}.",
     "problem": "هل هناك مشكلة؟",
     "done": "تم"
   }

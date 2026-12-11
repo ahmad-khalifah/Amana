@@ -26,7 +26,7 @@
     "scan": "Scan this code with your authenticator app.",
     "qrAlt": "QR code for your authenticator app",
     "orKey": "Or enter this key by hand:",
-    "enterIntro": "Open your authenticator app and enter the 6-digit code for Amana.",
+    "enterIntro": "Open your authenticator app and enter the 6-digit code for JAKAH.",
     "code": "6-digit code",
     "verify": "Verify and continue",
     "errors": {
@@ -230,7 +230,7 @@
     "since": "Staff since",
     "revoke": "Remove",
     "grant": "Give someone a staff role",
-    "grantNote": "They need an Amana account first. They will set up two-step sign-in the first time they open the admin area.",
+    "grantNote": "They need an JAKAH account first. They will set up two-step sign-in the first time they open the admin area.",
     "role": "Role",
     "grantButton": "Give role",
     "granted": "Role given.",
@@ -249,7 +249,7 @@
     "generic": "Something went wrong. Nothing changed.",
     "ownSuperAdmin": "You can't remove your own super admin role.",
     "message": "Write a reply of 2 to 5,000 characters.",
-    "noSuchUser": "No Amana account uses that email.",
+    "noSuchUser": "No JAKAH account uses that email.",
     "rate": "Enter a rate greater than zero, with up to 12 decimal places.",
     "fee": "Enter a fixed fee in naira and a percentage between 0 and 1000 basis points."
   }

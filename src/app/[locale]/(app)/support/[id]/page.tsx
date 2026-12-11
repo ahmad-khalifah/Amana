@@ -13,7 +13,7 @@ import { Card } from "@/components/ui/card";
 import { Skeleton } from "@/components/ui/feedback";
 import { cn } from "@/lib/utils";
 
-/** One support conversation. Staff appear as "Amana support", never by name. */
+/** One support conversation. Staff appear as "JAKAH support", never by name. */
 export default function Ticket({ params, searchParams }: PageProps<"/[locale]/support/[id]">) {
   return (
     <Suspense fallback={<Skeleton className="m-5 h-96" />}>

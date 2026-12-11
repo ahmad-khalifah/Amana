@@ -95,7 +95,7 @@ async function Content({
               <h2 id="delivery-title" className="font-display text-base font-medium">
                 {t("delivery.title")}
               </h2>
-              <span className="text-xs font-semibold text-bronze">{t(`status.${card.status}`)}</span>
+              <span className="text-xs font-semibold text-umber">{t(`status.${card.status}`)}</span>
             </div>
             {card.delivery ? (
               <p className="text-sm">{t("delivery.address", { city: card.delivery.city, country: tc(card.delivery.country as "NG" | "SA") })}</p>

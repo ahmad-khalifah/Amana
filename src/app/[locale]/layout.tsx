@@ -6,19 +6,20 @@ import { routing } from "@/i18n/routing";
 import { directionOf } from "@/lib/i18n/config";
 import { DemoBanner } from "@/components/brand/DemoBanner";
 import { Toaster } from "@/components/ui/toaster";
-// Self-hosted variable fonts (no request to Google): Inter for Latin script, Readex Pro for Arabic.
+// Self-hosted variable fonts (no request to Google): Inter for text, Urbanist for display, Readex Pro for Arabic.
 import "@fontsource-variable/inter/wght.css";
+import "@fontsource-variable/urbanist/wght.css";
 import "@fontsource-variable/readex-pro/wght.css";
 import "../globals.css";
 
 export const metadata: Metadata = {
-  title: "Amana",
+  title: "JAKAH",
   description: "Cross-border money for African travellers.",
   icons: { icon: "/favicon.svg" },
 };
 
 export const viewport: Viewport = {
-  themeColor: "#0e3b2e",
+  themeColor: "#2b1b14",
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover",

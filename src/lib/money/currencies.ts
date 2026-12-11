@@ -1,5 +1,5 @@
 /**
- * Currencies Amana supports. Mirrors public.currencies in the database.
+ * Currencies JAKAH supports. Mirrors public.currencies in the database.
  * minorUnit = number of decimal places (NGN 2 = kobo, SAR 2 = halala).
  * Never assume 2: GCC currencies such as KWD and BHD use 3.
  */

@@ -24,7 +24,7 @@ async function Content() {
   return (
     <AuthLayout eyebrow={t("progress", { current: 6, total: 8 })} title={t("identity.title")} intro={t("identity.body")}>
       <div className="flex flex-col items-start gap-4 rounded-[var(--radius-card)] border border-border bg-surface p-5">
-        <ShieldCheck aria-hidden className="size-10 text-oasis" />
+        <ShieldCheck aria-hidden className="size-10 text-success" />
         <Badge tone="demo">{tc("demo.banner")}</Badge>
         <p className="text-base">{t("identity.demoNotice")}</p>
       </div>

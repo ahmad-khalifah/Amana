@@ -191,6 +191,9 @@ importers:
       '@fontsource-variable/readex-pro':
         specifier: ^5.3.0
         version: 5.3.0
+      '@fontsource-variable/urbanist':
+        specifier: ^5.3.1
+        version: 5.3.1
       '@supabase/ssr':
         specifier: ^0.12.7
         version: 0.12.7(@supabase/supabase-js@2.120.0)
@@ -452,6 +455,9 @@ packages:
 
   '@fontsource-variable/readex-pro@5.3.0':
     resolution: {integrity: sha512-ebrEcz8sjzQk92x6K3WtYzOgEKTIDe5D+iPqef0YYvPdqCfxzVkRgpsog5POX4sWa7e4wccCQ1IhmMuRka2hZg==}
+
+  '@fontsource-variable/urbanist@5.3.1':
+    resolution: {integrity: sha512-AFSOQIHZRTNhKOG1u8ci9E3aQW1kYQ7k7VaCU7zL4nLYL1wEB+LG6SYFpRFjmaBJjWS9pNNSzUrcUttRPG6MBA==}
 
   '@formatjs/fast-memoize@3.1.8':
     resolution: {integrity: sha512-Y9YFFfeBDkAWmLWD3LVNHbHlyELsP2lYRNoY6+QhtPh1/ujCiX5QYBzAqe0cWdkCxKVezHLt0qjWz1veEUV7UA==}
@@ -4185,6 +4191,8 @@ snapshots:
   '@fontsource-variable/inter@5.3.0': {}
 
   '@fontsource-variable/readex-pro@5.3.0': {}
+
+  '@fontsource-variable/urbanist@5.3.1': {}
 
   '@formatjs/fast-memoize@3.1.8': {}
 

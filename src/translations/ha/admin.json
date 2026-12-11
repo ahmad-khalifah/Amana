@@ -26,7 +26,7 @@
     "scan": "Duba wannan lambar da manhajar tantancewarku.",
     "qrAlt": "Lambar QR don manhajar tantancewarku",
     "orKey": "Ko shigar da wannan maɓalli da hannu:",
-    "enterIntro": "Buɗe manhajar tantancewarku kuma shigar da lambar Amana mai lambobi 6.",
+    "enterIntro": "Buɗe manhajar tantancewarku kuma shigar da lambar JAKAH mai lambobi 6.",
     "code": "Lamba mai lambobi 6",
     "verify": "Tabbatar kuma ci gaba",
     "errors": {
@@ -230,7 +230,7 @@
     "since": "Ma'aikaci tun",
     "revoke": "Cire",
     "grant": "Ba wani matsayin ma'aikaci",
-    "grantNote": "Dole su sami asusun Amana tukuna. Za su saita shiga mataki biyu a farkon lokacin da suka buɗe sashen gudanarwa.",
+    "grantNote": "Dole su sami asusun JAKAH tukuna. Za su saita shiga mataki biyu a farkon lokacin da suka buɗe sashen gudanarwa.",
     "role": "Matsayi",
     "grantButton": "Ba da matsayi",
     "granted": "An ba da matsayi.",
@@ -249,7 +249,7 @@
     "generic": "An sami matsala. Babu abin da ya canza.",
     "ownSuperAdmin": "Ba za ku iya cire babban matsayin gudanarwarku ba.",
     "message": "Rubuta amsa mai haruffa 2 zuwa 5,000.",
-    "noSuchUser": "Babu asusun Amana da ke amfani da wannan imel.",
+    "noSuchUser": "Babu asusun JAKAH da ke amfani da wannan imel.",
     "rate": "Shigar da farashi fiye da sifili, da wuraren goma har zuwa 12.",
     "fee": "Shigar da ƙayyadadden kuɗi a naira da kashi tsakanin maki 0 zuwa 1000."
   }

@@ -5,7 +5,7 @@
   "faq": {
     "demo": {
       "q": "Ṣé owó gidi ni èyí?",
-      "a": "Kò tíì jẹ́. Amana wà ní ipò àṣefihàn. Iye owó, oṣuwọn pàṣípààrọ̀ àti káàdì jẹ́ àfarawé, wọn kò sì ní iye owó. Kò sí owó gidi tó ń rìn."
+      "a": "Kò tíì jẹ́. JAKAH wà ní ipò àṣefihàn. Iye owó, oṣuwọn pàṣípààrọ̀ àti káàdì jẹ́ àfarawé, wọn kò sì ní iye owó. Kò sí owó gidi tó ń rìn."
     },
     "addMoney": {
       "q": "Báwo ni mo ṣe lè fi owó kún un?",
@@ -84,7 +84,7 @@
   },
   "ticket": {
     "you": "Ìwọ",
-    "support": "Àtìlẹ́yìn Amana",
+    "support": "Àtìlẹ́yìn JAKAH",
     "created": "A dúpẹ́. A ti gba ìfiránṣẹ́ rẹ, a ó sì dáhùn níbí.",
     "sent": "A ti fi ìfiránṣẹ́ ránṣẹ́.",
     "openTransaction": "Wo ìṣòwò náà",

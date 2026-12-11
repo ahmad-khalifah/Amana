@@ -12,10 +12,10 @@ export function WalletCard({ wallet, masked = false }: { wallet: WalletView; mas
     <Link
       href={`/wallet/${wallet.currency}`}
       data-testid={`wallet-${wallet.currency}`}
-      className="relative block overflow-hidden rounded-[var(--radius-card)] bg-primary p-5 text-primary-foreground hover:bg-cedar"
+      className="relative block overflow-hidden rounded-[var(--radius-card)] bg-primary p-5 text-primary-foreground hover:bg-cocoa-deep"
     >
-      <LogoSymbol tone="reversed" className="absolute -bottom-10 -end-6 h-36 opacity-10" />
-      <span className="flex items-center justify-between text-sm text-[#a9bdb3]">
+      <LogoSymbol tone="reversed" small className="absolute -bottom-12 -end-8 h-36 opacity-10" />
+      <span className="flex items-center justify-between text-sm text-[#c9b8a6]">
         {t(`names.${wallet.currency}`)}
         <ChevronRight aria-hidden className="size-5 rtl:-scale-x-100" />
       </span>

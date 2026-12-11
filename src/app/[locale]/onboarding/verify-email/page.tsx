@@ -22,7 +22,7 @@ async function Content() {
   const tp = await getTranslations("onboarding");
   return (
     <AuthLayout eyebrow={tp("progress", { current: 4, total: 8 })} title={t("title")} intro={t("body", { email: viewer.email })}>
-      <MailCheck aria-hidden className="size-14 text-oasis" />
+      <MailCheck aria-hidden className="size-14 text-success" />
       <ResendForm email={viewer.email} />
     </AuthLayout>
   );

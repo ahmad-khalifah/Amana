@@ -22,7 +22,7 @@ async function Content() {
   const t = await getTranslations("onboarding");
   return (
     <AuthLayout eyebrow={t("progress", { current: 8, total: 8 })} title={t("done.title")} intro={t("done.body")}>
-      <CircleCheck aria-hidden className="size-16 text-oasis" />
+      <CircleCheck aria-hidden className="size-16 text-success" />
       <p className="rounded-[var(--radius-control)] bg-surface-muted px-4 py-3 text-sm text-muted-foreground">{t("done.demoNote")}</p>
       <Button asChild block>
         <Link href="/home">{t("done.cta")}</Link>

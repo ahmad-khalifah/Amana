@@ -22,7 +22,7 @@ export function SignUpForm({ language }: { language: string }) {
         title={t("verify.title")}
         intro={t.rich("verify.body", { email: () => <bdi className="font-semibold text-foreground">{state.email}</bdi> })}
       >
-        <MailCheck aria-hidden className="size-14 text-oasis" />
+        <MailCheck aria-hidden className="size-14 text-success" />
         {resendState.message ? (
           <FormMessage tone={resendState.status === "error" ? "error" : "info"}>{t(resendState.message)}</FormMessage>
         ) : null}

@@ -17,7 +17,7 @@ const NAV: { key: NavKey; href: string; Icon: typeof House }[] = [
 
 /**
  * Signed-in layout: bottom tab bar on phones, side rail from 768px.
- * The active tab carries the gold dot, the app's one "yours" accent.
+ * The active tab carries the red dot, the app's one "yours" accent.
  */
 export function AppShell({ active, children }: { active: NavKey; children: React.ReactNode }) {
   const t = useTranslations("ui.nav");

@@ -52,7 +52,7 @@
     "paid": "Demo card payment complete.",
     "card": "Card",
     "share": "Share",
-    "shareText": "Amana demo receipt: {description}, {amount}. Reference {reference}.",
+    "shareText": "JAKAH demo receipt: {description}, {amount}. Reference {reference}.",
     "problem": "Something wrong?",
     "done": "Done"
   }

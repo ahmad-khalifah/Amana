@@ -1,43 +1,44 @@
 @import "tailwindcss";
 
 /*
- * Amana design tokens (ADR-0002, ADR-0010).
- * Brand colours come from the logo pack. Components use the semantic tokens below
+ * JAKAH design tokens (ADR-0002, ADR-0010; brand identity December 2026).
+ * Brand colours come from the JAKAH logo pack. Components use the semantic tokens below
  * (background, surface, primary...), never raw brand names, so a dark theme can be added later
- * by swapping values only.
+ * by swapping values only. Contrast notes: on sand, cocoa text is 14.1:1, stone 5.6:1, red-deep 5.7:1;
+ * white on Sokoto red is 4.5:1. Sokoto red itself is never used for small text.
  */
 @theme {
   /* Brand palette */
-  --color-emerald: #0e3b2e;
-  --color-cedar: #082a20;
-  --color-ivory: #f7f2e8;
-  --color-gold: #c6a15b;
-  --color-oasis: #1f6b52;
-  --color-sandstone: #e6dcc8;
-  --color-bronze: #7a5c22;
-  --color-terracotta: #a8462f;
+  --color-sokoto: #c4532f;
+  --color-red-deep: #9e3e1f;
+  --color-cocoa: #2b1b14;
+  --color-cocoa-deep: #1c110c;
+  --color-sand: #f4ecdf;
+  --color-ochre: #e0a040;
+  --color-stone: #6b5a4e;
+  --color-umber: #7a4a1e;
 
   /* Semantic tokens */
-  --color-background: #f7f2e8;
+  --color-background: #f4ecdf;
   --color-surface: #ffffff;
-  --color-surface-muted: #efe7d7;
-  --color-foreground: #082a20;
-  --color-muted-foreground: #4a5a53;
-  --color-border: #e6dcc8;
-  --color-primary: #0e3b2e;
-  --color-primary-foreground: #f7f2e8;
-  --color-interactive: #1f6b52;
-  --color-accent: #c6a15b;
-  --color-accent-foreground: #082a20;
-  --color-success: #1f6b52;
-  --color-warning: #7a5c22;
-  --color-danger: #a8462f;
+  --color-surface-muted: #efe4d2;
+  --color-foreground: #2b1b14;
+  --color-muted-foreground: #6b5a4e;
+  --color-border: #e8dcc8;
+  --color-primary: #2b1b14;
+  --color-primary-foreground: #f4ecdf;
+  --color-interactive: #9e3e1f;
+  --color-accent: #c4532f;
+  --color-accent-foreground: #ffffff;
+  --color-success: #2f6b4f;
+  --color-warning: #7a4a1e;
+  --color-danger: #a3261b;
   --color-danger-foreground: #ffffff;
-  --color-ring: #1f6b52;
+  --color-ring: #9e3e1f;
 
-  /* Type: Inter for Latin-script languages, Readex Pro for Arabic (ADR-0003) */
+  /* Type: Inter for Latin-script text, Urbanist for display, Readex Pro for Arabic (ADR-0003) */
   --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
-  --font-display: "Readex Pro Variable", "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Urbanist Variable", "Inter Variable", ui-sans-serif, system-ui, sans-serif;
 
   /* Shape */
   --radius-card: 1.25rem;
@@ -46,6 +47,12 @@
 
 :lang(ar) {
   --font-sans: "Readex Pro Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Readex Pro Variable", ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Urbanist has no Hausa hooked letters (ɓ ɗ ƙ ƴ), so Hausa headings and amounts use Inter. */
+:lang(ha) {
+  --font-display: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
 }
 
 html {

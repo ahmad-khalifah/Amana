@@ -69,7 +69,7 @@ export async function getMyTicket(id: string): Promise<TicketDetail | null> {
     relatedTransactionId: t.related_transaction_id,
     createdAt: t.created_at,
     updatedAt: t.updated_at,
-    // Staff names are not shown to customers; replies come from "Amana support".
+    // Staff names are not shown to customers; replies come from "JAKAH support".
     messages: messages.data.map((m) => ({ id: m.id, body: m.body, fromSupport: m.is_staff, createdAt: m.created_at })),
   };
 }

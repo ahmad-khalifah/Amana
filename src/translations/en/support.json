@@ -5,7 +5,7 @@
   "faq": {
     "demo": {
       "q": "Is this real money?",
-      "a": "Not yet. Amana is in demonstration mode. Balances, exchange rates and cards are simulated and have no cash value. No real money moves."
+      "a": "Not yet. JAKAH is in demonstration mode. Balances, exchange rates and cards are simulated and have no cash value. No real money moves."
     },
     "addMoney": {
       "q": "How do I add money?",
@@ -84,7 +84,7 @@
   },
   "ticket": {
     "you": "You",
-    "support": "Amana support",
+    "support": "JAKAH support",
     "created": "Thank you. We have your message and will reply here.",
     "sent": "Message sent.",
     "openTransaction": "View the transaction",
