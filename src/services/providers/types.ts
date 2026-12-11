@@ -21,7 +21,7 @@ export interface FxRateProvider {
 
 export interface CardIssuingProvider {
   readonly kind: ProviderKind;
-  /** Returns only a provider reference and the last four digits. Full card data never reaches Amana. */
+  /** Returns only a provider reference and the last four digits. Full card data never reaches JAKAH. */
   issueCard(input: { userId: string; walletId: string; type: "physical" | "virtual" }): Promise<{ providerReference: string; last4: string; fictional: true }>;
   setFrozen(providerReference: string, frozen: boolean): Promise<void>;
 }

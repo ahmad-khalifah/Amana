@@ -5,7 +5,7 @@ import { createSupabaseServerClient } from "@/lib/supabase/server";
 const ALLOWED_TYPES: EmailOtpType[] = ["email", "signup", "recovery", "email_change"];
 
 /**
- * Landing point for links in Amana emails (ADR-0011). Uses token_hash so a link works even when
+ * Landing point for links in JAKAH emails (ADR-0011). Uses token_hash so a link works even when
  * opened on a different device from the one used to sign up. Destinations are fixed by link type;
  * there is no "next" parameter, so the link cannot be turned into an open redirect.
  */

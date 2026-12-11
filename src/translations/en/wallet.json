@@ -15,7 +15,7 @@
   },
   "add": {
     "title": "Add money",
-    "body": "Add demo naira to try Amana. This is simulated funding; no bank account or card is charged.",
+    "body": "Add demo naira to try JAKAH. This is simulated funding; no bank account or card is charged.",
     "amount": "Amount in naira",
     "hint": "For example 25,000. Up to ₦5,000,000.00 at a time.",
     "submit": "Add demo money"

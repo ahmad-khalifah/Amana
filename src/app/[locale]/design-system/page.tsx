@@ -36,8 +36,8 @@ export default function DesignSystemPage({ params }: PageProps<"/[locale]/design
         <Section title={t("designSystem.cards")}>
           <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
             <div className="relative overflow-hidden rounded-[var(--radius-card)] bg-primary p-5 text-primary-foreground">
-              <LogoSymbol tone="reversed" className="absolute -bottom-10 -end-6 h-40 opacity-10" />
-              <p className="text-sm text-[#a9bdb3]">{t("designSystem.balanceLabel")}</p>
+              <LogoSymbol tone="reversed" small className="absolute -bottom-12 -end-8 h-40 opacity-10" />
+              <p className="text-sm text-[#c9b8a6]">{t("designSystem.balanceLabel")}</p>
               <p className="mt-1 text-4xl font-semibold">
                 <MoneyAmount minor={425000n} currency="SAR" />
               </p>
@@ -46,7 +46,7 @@ export default function DesignSystemPage({ params }: PageProps<"/[locale]/design
                   <Plus aria-hidden />
                   {t("actions.addMoney")}
                 </Button>
-                <Button variant="secondary" size="sm" className="border-ivory text-ivory hover:bg-white/10">
+                <Button variant="secondary" size="sm" className="border-sand text-sand hover:bg-white/10">
                   <ArrowLeftRight aria-hidden />
                   {t("actions.exchange")}
                 </Button>

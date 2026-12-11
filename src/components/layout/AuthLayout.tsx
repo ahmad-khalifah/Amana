@@ -23,7 +23,7 @@ export function AuthLayout({
       </header>
       <main className="mx-auto flex w-full max-w-md flex-1 flex-col gap-6 px-5 py-8">
         <div className="flex flex-col gap-2">
-          {eyebrow ? <p className="text-sm font-semibold text-bronze">{eyebrow}</p> : null}
+          {eyebrow ? <p className="text-sm font-semibold text-umber">{eyebrow}</p> : null}
           <h1 className="text-3xl font-semibold leading-tight">{title}</h1>
           {intro ? <div className="text-base text-muted-foreground">{intro}</div> : null}
         </div>

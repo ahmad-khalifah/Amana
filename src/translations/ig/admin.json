@@ -26,7 +26,7 @@
     "scan": "Jiri ngwa nkwenye gị nyochaa koodu a.",
     "qrAlt": "Koodu QR maka ngwa nkwenye gị",
     "orKey": "Ma ọ bụ tinye igodo a n'aka:",
-    "enterIntro": "Mepee ngwa nkwenye gị wee tinye koodu nọmba 6 maka Amana.",
+    "enterIntro": "Mepee ngwa nkwenye gị wee tinye koodu nọmba 6 maka JAKAH.",
     "code": "Koodu nọmba 6",
     "verify": "Kwado ma gaa n'ihu",
     "errors": {
@@ -230,7 +230,7 @@
     "since": "Onye ọrụ kemgbe",
     "revoke": "Wepụ",
     "grant": "Nye mmadụ ọrụ onye ọrụ",
-    "grantNote": "Ha ga-enwerịrị akaụntụ Amana. Ha ga-ahazi ịbanye nzọụkwụ abụọ oge mbụ ha mepere ngalaba nchịkwa.",
+    "grantNote": "Ha ga-enwerịrị akaụntụ JAKAH. Ha ga-ahazi ịbanye nzọụkwụ abụọ oge mbụ ha mepere ngalaba nchịkwa.",
     "role": "Ọrụ",
     "grantButton": "Nye ọrụ",
     "granted": "E nyela ọrụ.",
@@ -249,7 +249,7 @@
     "generic": "Ihe adịghị mma mere. Ọ dịghị ihe gbanwere.",
     "ownSuperAdmin": "Ị pụghị iwepụ ọrụ onye isi nchịkwa nke gị.",
     "message": "Dee nzaghachi nwere mkpụrụedemede 2 ruo 5,000.",
-    "noSuchUser": "Ọ dịghị akaụntụ Amana na-eji email ahụ.",
+    "noSuchUser": "Ọ dịghị akaụntụ JAKAH na-eji email ahụ.",
     "rate": "Tinye ọnụego karịrị efu, nwere ebe ntụpọ ruo 12.",
     "fee": "Tinye ụgwọ a kapịrị ọnụ na naira na pasentị n'etiti ntụpọ 0 ruo 1000."
   }

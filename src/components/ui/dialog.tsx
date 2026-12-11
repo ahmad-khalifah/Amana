@@ -21,7 +21,7 @@ export function DialogContent({
 }: React.ComponentProps<typeof DialogPrimitive.Content> & { closeLabel: string }) {
   return (
     <DialogPrimitive.Portal>
-      <DialogPrimitive.Overlay className="fixed inset-0 z-40 bg-cedar/50" />
+      <DialogPrimitive.Overlay className="fixed inset-0 z-40 bg-cocoa-deep/50" />
       <DialogPrimitive.Content
         className={cn(
           "fixed inset-x-0 bottom-0 z-50 max-h-[90dvh] overflow-y-auto rounded-t-[var(--radius-card)] bg-surface p-6 text-foreground shadow-xl",

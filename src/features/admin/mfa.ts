@@ -46,7 +46,7 @@ export async function startEnrolment(): Promise<MfaState> {
   for (const f of factors?.all ?? []) {
     if (f.factor_type === "totp" && f.status !== "verified") await supabase.auth.mfa.unenroll({ factorId: f.id });
   }
-  const { data, error } = await supabase.auth.mfa.enroll({ factorType: "totp", friendlyName: `Amana admin ${Date.now()}` });
+  const { data, error } = await supabase.auth.mfa.enroll({ factorType: "totp", friendlyName: `JAKAH admin ${Date.now()}` });
   if (error || !data) return { status: "error", error: "admin.mfa.errors.enrol" };
   return { status: "enrolling", factorId: data.id, qr: data.totp.qr_code, secret: data.totp.secret };
 }

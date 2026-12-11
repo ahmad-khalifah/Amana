@@ -57,7 +57,7 @@ async function Content({ params }: { params: PageProps<"/[locale]/wallet/[curren
             </Button>
           ) : (
             <div className="flex flex-col items-start gap-3">
-              <p className="text-sm text-[#d3ded8]">{t("sarByExchange")}</p>
+              <p className="text-sm text-[#d9ccbc]">{t("sarByExchange")}</p>
               <Button asChild variant="accent">
                 <Link href="/exchange">
                   <ArrowLeftRight aria-hidden className="rtl:-scale-x-100" />

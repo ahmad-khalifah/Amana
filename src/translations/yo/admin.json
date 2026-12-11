@@ -26,7 +26,7 @@
     "scan": "Ya kóòdù yìí pẹ̀lú ìṣàfilọ́lẹ̀ ìjẹ́rìísí rẹ.",
     "qrAlt": "Kóòdù QR fún ìṣàfilọ́lẹ̀ ìjẹ́rìísí rẹ",
     "orKey": "Tàbí tẹ kọ́kọ́rọ́ yìí sílẹ̀ fúnra rẹ:",
-    "enterIntro": "Ṣí ìṣàfilọ́lẹ̀ ìjẹ́rìísí rẹ kí o tẹ kóòdù oní-nọ́mbà 6 fún Amana.",
+    "enterIntro": "Ṣí ìṣàfilọ́lẹ̀ ìjẹ́rìísí rẹ kí o tẹ kóòdù oní-nọ́mbà 6 fún JAKAH.",
     "code": "Kóòdù oní-nọ́mbà 6",
     "verify": "Jẹ́rìí kí o tẹ̀síwájú",
     "errors": {
@@ -230,7 +230,7 @@
     "since": "Òṣìṣẹ́ láti",
     "revoke": "Yọ ọ́ kúrò",
     "grant": "Fún ẹnìkan ní ipa òṣìṣẹ́",
-    "grantNote": "Wọ́n gbọ́dọ̀ ní àkáǹtì Amana ná. Wọn yóò ṣètò ìwọlé onígbésẹ̀ méjì nígbà àkọ́kọ́ tí wọ́n bá ṣí apá alákòóso.",
+    "grantNote": "Wọ́n gbọ́dọ̀ ní àkáǹtì JAKAH ná. Wọn yóò ṣètò ìwọlé onígbésẹ̀ méjì nígbà àkọ́kọ́ tí wọ́n bá ṣí apá alákòóso.",
     "role": "Ipa",
     "grantButton": "Fún un ní ipa",
     "granted": "A ti fún un ní ipa.",
@@ -249,7 +249,7 @@
     "generic": "Ìṣòro kan wáyé. Kò sí ohun tó yí padà.",
     "ownSuperAdmin": "O kò lè yọ ipa alákòóso àgbà tìrẹ kúrò.",
     "message": "Kọ èsì tí ó ní lẹ́tà 2 sí 5,000.",
-    "noSuchUser": "Kò sí àkáǹtì Amana tó ń lo ímeèlì yẹn.",
+    "noSuchUser": "Kò sí àkáǹtì JAKAH tó ń lo ímeèlì yẹn.",
     "rate": "Tẹ ìdíyelé tó ju òdo lọ, pẹ̀lú ibi tó tó 12 lẹ́yìn àmì ìdá.",
     "fee": "Tẹ owó iṣẹ́ tó dúró ní náírà àti ìpín láàrin ojú-àmì 0 sí 1000."
   }

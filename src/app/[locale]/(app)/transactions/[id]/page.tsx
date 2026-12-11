@@ -78,15 +78,15 @@ async function Content({
       <div className="flex max-w-md flex-col gap-5 px-5 pb-10 md:px-8">
         <section className="flex flex-col gap-4 rounded-[2rem] bg-primary px-6 py-6 text-primary-foreground">
           <div className="flex items-center justify-between gap-3">
-            <span aria-hidden className="flex size-8 items-center justify-center rounded-full bg-gold text-cedar">
+            <span aria-hidden className="flex size-8 items-center justify-center rounded-full bg-ochre text-cocoa-deep">
               <Check className="size-[1.125rem]" strokeWidth={2.6} />
             </span>
             <span className="flex gap-2">
               <StatusBadge status={tx.status} />
-              <span className="rounded-full bg-gold px-3 py-1 text-[11px] font-bold uppercase tracking-[0.04em] text-cedar">{t("detail.demo")}</span>
+              <span className="rounded-full bg-ochre px-3 py-1 text-[11px] font-bold uppercase tracking-[0.04em] text-cocoa-deep">{t("detail.demo")}</span>
             </span>
           </div>
-          <p role={fresh ? "status" : undefined} className="font-display text-base font-medium text-gold">
+          <p role={fresh ? "status" : undefined} className="font-display text-base font-medium text-ochre">
             {headline}
           </p>
           <MoneyAmount
@@ -96,14 +96,14 @@ async function Content({
             className="block font-display text-[2.75rem] font-bold leading-none tracking-tight text-primary-foreground [overflow-wrap:anywhere] whitespace-normal"
           />
           {others.length ? (
-            <p className="text-sm text-[#c9d6cf]">
+            <p className="text-sm text-[#c9b8a6]">
               {others.map((m) => (
-                <MoneyAmount key={m.currency} minor={m.netMinor} currency={m.currency} signed className="me-3 text-[#c9d6cf]" />
+                <MoneyAmount key={m.currency} minor={m.netMinor} currency={m.currency} signed className="me-3 text-[#c9b8a6]" />
               ))}
             </p>
           ) : null}
           {/* Just completed: the headline is the confirmation, so name the transaction here. */}
-          {fresh ? <p className="text-sm text-[#c9d6cf]">{description}</p> : null}
+          {fresh ? <p className="text-sm text-[#c9b8a6]">{description}</p> : null}
         </section>
 
         <div className="rounded-[1.5rem] bg-surface px-5 py-1 ring-1 ring-border">
@@ -172,7 +172,7 @@ async function Content({
             {t("detail.problem")}
           </Link>
         </div>
-        <Link href="/home" className="flex h-14 items-center justify-center rounded-full bg-primary font-display text-base font-semibold text-gold hover:bg-cedar">
+        <Link href="/home" className="flex h-14 items-center justify-center rounded-full bg-primary font-display text-base font-semibold text-ochre hover:bg-cocoa-deep">
           {t("detail.done")}
         </Link>
       </div>

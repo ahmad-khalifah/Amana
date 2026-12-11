@@ -15,11 +15,11 @@ export default function Welcome({ params }: PageProps<"/[locale]/welcome">) {
   return (
     <main className="flex flex-1 flex-col">
       <section className="relative overflow-hidden bg-primary px-6 pb-10 pt-12 text-primary-foreground">
-        <LogoSymbol tone="reversed" className="absolute -bottom-16 -end-10 h-64 opacity-10" />
+        <LogoSymbol tone="reversed" small className="absolute -bottom-16 -end-10 h-64 opacity-10" />
         <div className="relative mx-auto flex max-w-md flex-col gap-5">
           <LogoSymbol tone="reversed" className="h-14" />
           <h1 className="text-3xl font-semibold leading-tight">{t("title")}</h1>
-          <p className="text-lg text-[#d3ded8]">{t("body")}</p>
+          <p className="text-lg text-[#d9ccbc]">{t("body")}</p>
         </div>
       </section>
       <section className="mx-auto flex w-full max-w-md flex-1 flex-col gap-6 px-6 py-8">

@@ -5,7 +5,7 @@
   "faq": {
     "demo": {
       "q": "Wannan kuɗi ne na gaske?",
-      "a": "Ba tukuna ba. Amana na cikin yanayin gwaji. Ma'auni, farashin canji da katuna kwaikwayo ne kuma ba su da darajar kuɗi. Babu kuɗi na gaske da ke motsawa."
+      "a": "Ba tukuna ba. JAKAH na cikin yanayin gwaji. Ma'auni, farashin canji da katuna kwaikwayo ne kuma ba su da darajar kuɗi. Babu kuɗi na gaske da ke motsawa."
     },
     "addMoney": {
       "q": "Ta yaya zan ƙara kuɗi?",
@@ -84,7 +84,7 @@
   },
   "ticket": {
     "you": "Kai",
-    "support": "Tallafin Amana",
+    "support": "Tallafin JAKAH",
     "created": "Mun gode. Mun karɓi saƙonka kuma za mu amsa a nan.",
     "sent": "An aika saƙo.",
     "openTransaction": "Duba ma'amalar",

@@ -1,11 +1,12 @@
 import { useTranslations } from "next-intl";
 import { Snowflake } from "lucide-react";
+import { Logo } from "@/components/brand/Logo";
 import { MoneyAmount } from "@/components/brand/MoneyAmount";
 import { cn } from "@/lib/utils";
 import type { CardView } from "@/features/cards/types";
 
 /**
- * The demo card: emerald with gold rings, the Amana wordmark, "Demo" and the four display digits.
+ * The demo card: cocoa with ochre rings, the JAKAH logo, "Demo" and the four display digits.
  * No card-network name or logo and no expiry date: no card has been issued.
  */
 export function CardFace({
@@ -31,16 +32,16 @@ export function CardFace({
       data-testid={`card-${card.type}`}
       data-status={card.status}
       className={cn(
-        "relative flex aspect-[1.586] w-full max-w-sm flex-col justify-between overflow-hidden rounded-[1.375rem] bg-primary p-5 text-primary-foreground ring-1 ring-oasis/60",
+        "relative flex aspect-[1.586] w-full max-w-sm flex-col justify-between overflow-hidden rounded-[1.375rem] bg-primary p-5 text-primary-foreground ring-1 ring-ochre/60",
         frozen && "saturate-50",
         className,
       )}
     >
-      <span aria-hidden className="absolute -end-16 -top-16 size-56 rounded-full border border-gold/40" />
-      <span aria-hidden className="absolute -end-5 -top-5 size-36 rounded-full border border-gold/30" />
+      <span aria-hidden className="absolute -end-16 -top-16 size-56 rounded-full border border-ochre/40" />
+      <span aria-hidden className="absolute -end-5 -top-5 size-36 rounded-full border border-ochre/30" />
       <div className="relative flex items-center justify-between gap-3">
-        <span className="font-display text-xl font-semibold tracking-wide text-gold">amana</span>
-        <span className="text-[11px] font-semibold uppercase tracking-[0.08em] text-[#c9d6cf]">
+        <Logo tone="reversed" className="h-6" />
+        <span className="text-[11px] font-semibold uppercase tracking-[0.08em] text-[#c9b8a6]">
           {t(`types.${card.type}`)} · {t("demoLabel")}
         </span>
       </div>
@@ -50,11 +51,11 @@ export function CardFace({
           {t("status.frozen")}
         </span>
       ) : (
-        <span aria-hidden className="relative h-8 w-11 rounded-md bg-gold/90" />
+        <span aria-hidden className="relative h-8 w-11 rounded-md bg-ochre/90" />
       )}
       <div className="relative flex items-end justify-between gap-3">
         <div className="flex min-w-0 flex-col gap-1">
-          {holder ? <span className="truncate text-[11px] uppercase tracking-[0.08em] text-[#c9d6cf]">{holder}</span> : null}
+          {holder ? <span className="truncate text-[11px] uppercase tracking-[0.08em] text-[#c9b8a6]">{holder}</span> : null}
           <p className="tabular font-display text-xl tracking-[0.12em]">
             <span className="sr-only">{t("masked", { last4: card.last4 })}</span>
             <bdi dir="ltr" aria-hidden>
@@ -63,7 +64,7 @@ export function CardFace({
           </p>
         </div>
         {spendableMinor !== undefined ? (
-          <span className="flex shrink-0 flex-col items-end text-[11px] text-[#c9d6cf]">
+          <span className="flex shrink-0 flex-col items-end text-[11px] text-[#c9b8a6]">
             {t("spends")}
             <MoneyAmount minor={spendableMinor} currency="SAR" masked={masked} className="text-sm font-semibold text-primary-foreground" />
           </span>
